@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:11:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:18:22 +0000</lastBuildDate>
+    <item>
+      <title>[devops] The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency</title>
+      <link>https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/lvmlc9</guid>
+      <pubDate>Sun, 29 Nov 2026 16:06:27 +0000</pubDate>
+    </item>
     <item>
       <title>Schneier: Recent outages have economic causes</title>
       <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>23 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>49 points, 11 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50685303</guid>
       <pubDate>Sun, 29 Nov 2026 05:35:06 +0000</pubDate>
     </item>
@@ -40,7 +47,7 @@
     <item>
       <title>Recent Outages Have Economic Causes</title>
       <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>6 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681383'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>7 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681383'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681383</guid>
       <pubDate>Sat, 28 Nov 2026 19:53:00 +0000</pubDate>
     </item>
@@ -223,7 +230,7 @@
     <item>
       <title>Microsoft declares 'Code Red' after historic outage, internal memos show</title>
       <link>https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/</link>
-      <description>258 points, 245 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>259 points, 245 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50631157</guid>
       <pubDate>Tue, 24 Nov 2026 17:07:41 +0000</pubDate>
     </item>
@@ -794,20 +801,6 @@
       <pubDate>Sun, 15 Nov 2026 19:43:24 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Floodtide – A Mac app updater with backups and rollback</title>
-      <link>https://bhopstudio.com/floodtide</link>
-      <description>2 points, 6 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50507881'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50507881</guid>
-      <pubDate>Sun, 15 Nov 2026 15:56:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Roll back a bad release from chat: rollbacks, restored variables and deploys</title>
-      <link>https://railyard.run/blog/rollback-release-from-chat/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50507825'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50507825</guid>
-      <pubDate>Sun, 15 Nov 2026 15:49:42 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Running a law firm on Free software (2026 edition)</title>
       <link>https://decoded.legal/blog/2026/11/running-a-law-firm-on-free-software-2026-edition/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezl1sa/running_law_firm_on_free_software_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -1298,13 +1291,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/myuake</guid>
       <pubDate>Fri, 18 Sep 2026 16:25:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[devops] Backups aren't simple</title>
-      <link>https://filipovski.net/2026/09/16/backups-arent-simple.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uwbgby/backups_aren_t_simple"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/uwbgby</guid>
-      <pubDate>Thu, 17 Sep 2026 07:48:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

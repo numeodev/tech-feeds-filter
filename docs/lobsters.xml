@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:11:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:18:22 +0000</lastBuildDate>
+    <item>
+      <title>[devops] The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency</title>
+      <link>https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/lvmlc9</guid>
+      <pubDate>Sun, 29 Nov 2026 16:06:27 +0000</pubDate>
+    </item>
     <item>
       <title>[vcs] BugStage - Git web server and discussions board for single-maintainers</title>
       <link>https://bugstage.dev</link>
@@ -857,13 +864,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/myuake</guid>
       <pubDate>Fri, 18 Sep 2026 16:25:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[devops] Backups aren't simple</title>
-      <link>https://filipovski.net/2026/09/16/backups-arent-simple.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uwbgby/backups_aren_t_simple"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/uwbgby</guid>
-      <pubDate>Thu, 17 Sep 2026 07:48:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
