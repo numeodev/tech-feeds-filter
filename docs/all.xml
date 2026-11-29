@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:56:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:11:51 +0000</lastBuildDate>
+    <item>
+      <title>Schneier: Recent outages have economic causes</title>
+      <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
+      <description>23 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50685303</guid>
+      <pubDate>Sun, 29 Nov 2026 05:35:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] BugStage - Git web server and discussions board for single-maintainers</title>
+      <link>https://bugstage.dev</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/eri4yk</guid>
+      <pubDate>Sun, 29 Nov 2026 03:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Memory Tagging Extension (MTE) exploit mitigation for Mastodon</title>
       <link>https://yawn.net/blog/mte-for-mastodon/</link>
@@ -19,14 +33,14 @@
     <item>
       <title>Tech's outage problem needs maintenance, not conspiracy theories</title>
       <link>https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180</link>
-      <description>8 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>10 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681390</guid>
       <pubDate>Sat, 28 Nov 2026 19:53:31 +0000</pubDate>
     </item>
     <item>
       <title>Recent Outages Have Economic Causes</title>
       <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681383'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681383'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681383</guid>
       <pubDate>Sat, 28 Nov 2026 19:53:00 +0000</pubDate>
     </item>
@@ -48,7 +62,7 @@
     <item>
       <title>Spotify September 29 Outage Incident Report</title>
       <link>https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50677866'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50677866'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50677866</guid>
       <pubDate>Sat, 28 Nov 2026 14:09:58 +0000</pubDate>
     </item>
@@ -1213,13 +1227,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/plcgps/anthropic_s_scion_is_heavily_inspired_by"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/plcgps</guid>
       <pubDate>Wed, 14 Oct 2026 20:56:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Making git hooks visible in fish shell</title>
-      <link>https://offby1.website/posts/making-git-hooks-visible-in-fish-shell.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/k8z2q4/making_git_hooks_visible_fish_shell"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/k8z2q4</guid>
-      <pubDate>Wed, 14 Oct 2026 19:58:23 +0000</pubDate>
     </item>
     <item>
       <title>[practices] What Do We Do When We Read The Code?</title>
