@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:19:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:56:05 +0000</lastBuildDate>
+    <item>
+      <title>[security] Memory Tagging Extension (MTE) exploit mitigation for Mastodon</title>
+      <link>https://yawn.net/blog/mte-for-mastodon/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/r2bzy3</guid>
+      <pubDate>Sat, 28 Nov 2026 19:57:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tech's outage problem needs maintenance, not conspiracy theories</title>
+      <link>https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180</link>
+      <description>8 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681390</guid>
+      <pubDate>Sat, 28 Nov 2026 19:53:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Recent Outages Have Economic Causes</title>
+      <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681383'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681383</guid>
+      <pubDate>Sat, 28 Nov 2026 19:53:00 +0000</pubDate>
+    </item>
     <item>
       <title>[security] ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers</title>
       <link>https://orcaresist.org/index.html</link>
@@ -608,20 +629,6 @@
       <pubDate>Thu, 19 Nov 2026 01:26:37 +0000</pubDate>
     </item>
     <item>
-      <title>Major tech outages in 6 days: timelines and reported causes</title>
-      <link>https://pressaudit.org/f/community/posts/seven-major-tech-outages-in-six-days-timelines-and-reported-causes-b6bea6c4</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50554164'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50554164</guid>
-      <pubDate>Thu, 19 Nov 2026 00:07:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Canadians impacted by Microsoft outage could soon join new class-action lawsuit</title>
-      <link>https://www.blogto.com/city/2026/11/microsoft-outage-class-action-lawsuit-canada/</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50552456'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50552456</guid>
-      <pubDate>Wed, 18 Nov 2026 21:36:44 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] Upcoming Critical PHP Security Release (18 Nov 2026)</title>
       <link>https://www.php.net/index.php#2026-11-18-1</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr0hkw/upcoming_critical_php_security_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -717,13 +724,6 @@
       <pubDate>Tue, 17 Nov 2026 17:40:32 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Critical Red Hat Quay Flaw Lets Attackers Read and Overwrite All Private Container Images in a Registry</title>
-      <link>https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qmofba/critical_red_hat_quay_flaw_lets_attackers"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/qmofba</guid>
-      <pubDate>Tue, 17 Nov 2026 14:38:24 +0000</pubDate>
-    </item>
-    <item>
       <title>Simple Postmortem Tool</title>
       <link>https://www.probablybrokeit.com/</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50529217'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -792,13 +792,6 @@
       <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50507825'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50507825</guid>
       <pubDate>Sun, 15 Nov 2026 15:49:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: WendyOS, Linux for robots with USB-C deployment and rollback updates</title>
-      <link>https://docs.wendy.dev/latest/getting-started/app/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50502531'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50502531</guid>
-      <pubDate>Sun, 15 Nov 2026 00:18:17 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Running a law firm on Free software (2026 edition)</title>

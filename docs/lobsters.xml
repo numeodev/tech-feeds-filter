@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:19:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:56:05 +0000</lastBuildDate>
+    <item>
+      <title>[security] Memory Tagging Extension (MTE) exploit mitigation for Mastodon</title>
+      <link>https://yawn.net/blog/mte-for-mastodon/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/r2bzy3</guid>
+      <pubDate>Sat, 28 Nov 2026 19:57:07 +0000</pubDate>
+    </item>
     <item>
       <title>[security] ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers</title>
       <link>https://orcaresist.org/index.html</link>
@@ -330,13 +337,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xu4ajj/phrack_73"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/xu4ajj</guid>
       <pubDate>Tue, 17 Nov 2026 17:40:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Critical Red Hat Quay Flaw Lets Attackers Read and Overwrite All Private Container Images in a Registry</title>
-      <link>https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qmofba/critical_red_hat_quay_flaw_lets_attackers"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/qmofba</guid>
-      <pubDate>Tue, 17 Nov 2026 14:38:24 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Veil</title>
