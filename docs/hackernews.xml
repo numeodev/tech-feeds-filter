@@ -8,18 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:18:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:30:34 +0000</lastBuildDate>
+    <item>
+      <title>Spotify September Outage: What we learnt</title>
+      <link>https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50690227'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50690227</guid>
+      <pubDate>Sun, 29 Nov 2026 17:44:53 +0000</pubDate>
+    </item>
     <item>
       <title>Schneier: Recent outages have economic causes</title>
       <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>49 points, 11 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>51 points, 11 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50685303</guid>
       <pubDate>Sun, 29 Nov 2026 05:35:06 +0000</pubDate>
     </item>
     <item>
       <title>Tech's outage problem needs maintenance, not conspiracy theories</title>
       <link>https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180</link>
-      <description>10 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>11 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681390</guid>
       <pubDate>Sat, 28 Nov 2026 19:53:31 +0000</pubDate>
     </item>
@@ -367,13 +374,6 @@
       <pubDate>Thu, 19 Nov 2026 17:16:34 +0000</pubDate>
     </item>
     <item>
-      <title>Outage Chaos: When Tech Is Too Big to Fail</title>
-      <link>https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50561327'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50561327</guid>
-      <pubDate>Thu, 19 Nov 2026 15:25:56 +0000</pubDate>
-    </item>
-    <item>
       <title>Launch HN: Maritime (YC F26) – A managed cloud for production AI agents</title>
       <link>https://news.ycombinator.com/item?id=50549188</link>
       <description>60 points, 70 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50549188'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -428,13 +428,6 @@
       <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50514500'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50514500</guid>
       <pubDate>Mon, 16 Nov 2026 05:56:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>No Free Lunch, No Free Rollback: Where Agents Need Engineers</title>
-      <link>https://dorcohen.dev/posts/no-free-lunch-no-free-rollback/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50509985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50509985</guid>
-      <pubDate>Sun, 15 Nov 2026 19:43:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:18:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:30:36 +0000</lastBuildDate>
+    <item>
+      <title>[distributed, practices] If you want failover to work, use it often</title>
+      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ofk8po</guid>
+      <pubDate>Sun, 29 Nov 2026 18:55:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spotify September Outage: What we learnt</title>
+      <link>https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50690227'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50690227</guid>
+      <pubDate>Sun, 29 Nov 2026 17:44:53 +0000</pubDate>
+    </item>
     <item>
       <title>[devops] The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency</title>
       <link>https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency</link>
@@ -19,7 +33,7 @@
     <item>
       <title>Schneier: Recent outages have economic causes</title>
       <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>49 points, 11 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>51 points, 11 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50685303</guid>
       <pubDate>Sun, 29 Nov 2026 05:35:06 +0000</pubDate>
     </item>
@@ -40,7 +54,7 @@
     <item>
       <title>Tech's outage problem needs maintenance, not conspiracy theories</title>
       <link>https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180</link>
-      <description>10 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>11 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681390</guid>
       <pubDate>Sat, 28 Nov 2026 19:53:31 +0000</pubDate>
     </item>
@@ -593,13 +607,6 @@
       <pubDate>Thu, 19 Nov 2026 17:16:34 +0000</pubDate>
     </item>
     <item>
-      <title>Outage Chaos: When Tech Is Too Big to Fail</title>
-      <link>https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50561327'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50561327</guid>
-      <pubDate>Thu, 19 Nov 2026 15:25:56 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Design for Understandability</title>
       <link>https://jschuster.org/blog/2026/11/19/design-for-understandability/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qsrnot/design_for_understandability"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -792,13 +799,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hgicaq/please_implement_quorum_database"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/hgicaq</guid>
       <pubDate>Sun, 15 Nov 2026 22:44:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>No Free Lunch, No Free Rollback: Where Agents Need Engineers</title>
-      <link>https://dorcohen.dev/posts/no-free-lunch-no-free-rollback/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50509985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50509985</guid>
-      <pubDate>Sun, 15 Nov 2026 19:43:24 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Running a law firm on Free software (2026 edition)</title>
@@ -1187,7 +1187,7 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Thu, 15 Oct 2026 14:42:12 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed, vcs] Everyone is doing Git on S3 wrong</title>
+      <title>[vcs] Everyone is doing Git on S3 wrong</title>
       <link>https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ydo1wi/everyone_is_doing_git_on_s3_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ydo1wi</guid>
@@ -1220,13 +1220,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/plcgps/anthropic_s_scion_is_heavily_inspired_by"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/plcgps</guid>
       <pubDate>Wed, 14 Oct 2026 20:56:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] What Do We Do When We Read The Code?</title>
-      <link>https://okayfail.com/2026/what-do-we-do-when-we-read-the-code.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/inl9co/what_do_we_do_when_we_read_code"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/inl9co</guid>
-      <pubDate>Wed, 14 Oct 2026 17:50:22 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>

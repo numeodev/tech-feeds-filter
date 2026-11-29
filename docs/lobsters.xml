@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:18:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:30:36 +0000</lastBuildDate>
+    <item>
+      <title>[distributed, practices] If you want failover to work, use it often</title>
+      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ofk8po</guid>
+      <pubDate>Sun, 29 Nov 2026 18:55:41 +0000</pubDate>
+    </item>
     <item>
       <title>[devops] The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency</title>
       <link>https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency</link>
@@ -760,7 +767,7 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Thu, 15 Oct 2026 14:42:12 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed, vcs] Everyone is doing Git on S3 wrong</title>
+      <title>[vcs] Everyone is doing Git on S3 wrong</title>
       <link>https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ydo1wi/everyone_is_doing_git_on_s3_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ydo1wi</guid>
@@ -793,13 +800,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/plcgps/anthropic_s_scion_is_heavily_inspired_by"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/plcgps</guid>
       <pubDate>Wed, 14 Oct 2026 20:56:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] What Do We Do When We Read The Code?</title>
-      <link>https://okayfail.com/2026/what-do-we-do-when-we-read-the-code.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/inl9co/what_do_we_do_when_we_read_code"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/inl9co</guid>
-      <pubDate>Wed, 14 Oct 2026 17:50:22 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>
