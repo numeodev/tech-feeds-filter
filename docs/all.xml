@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:47:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:07:44 +0000</lastBuildDate>
+    <item>
+      <title>100% Incremental Rollback Netcode (Easel Dec 2026 Update)</title>
+      <link>https://easel.games/blog/2026-dec-update</link>
+      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50710678'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50710678</guid>
+      <pubDate>Tue, 01 Dec 2026 04:11:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Can Retries Cause an Outage? [video]</title>
+      <link>https://www.youtube.com/shorts/d77qK6ixJ-U</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50708068'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50708068</guid>
+      <pubDate>Mon, 30 Nov 2026 23:15:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Update: Google Antigravity ACP "custom-agent" reverts 4x price increase</title>
+      <link>https://news.ycombinator.com/item?id=50706920</link>
+      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706920'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50706920</guid>
+      <pubDate>Mon, 30 Nov 2026 21:45:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: PrepHabit – fact-checked log of cyberattacks, outages, AI disruptions</title>
+      <link>https://prephabit.com/whats-happening</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706193'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50706193</guid>
+      <pubDate>Mon, 30 Nov 2026 20:53:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outages and digital pandemics: Preventing the next digital crisis</title>
+      <link>https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50703287'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50703287</guid>
+      <pubDate>Mon, 30 Nov 2026 17:52:57 +0000</pubDate>
+    </item>
     <item>
       <title>[security] usb2shell: Root on Linux from a USB Plug-In</title>
       <link>https://www.usb2shell.com/</link>
@@ -26,7 +61,7 @@
     <item>
       <title>Show HN: FleetML – canary rollouts and automatic rollback for on-device ML</title>
       <link>https://fleetml.dev/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50702360'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50702360'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50702360</guid>
       <pubDate>Mon, 30 Nov 2026 16:56:19 +0000</pubDate>
     </item>
@@ -61,7 +96,7 @@
     <item>
       <title>Schneier: Recent outages have economic causes</title>
       <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>56 points, 11 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>56 points, 12 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50685303</guid>
       <pubDate>Sun, 29 Nov 2026 05:35:06 +0000</pubDate>
     </item>
@@ -181,7 +216,7 @@
     <item>
       <title>Mozilla makes the rounded Nova UI mandatory from Dec 8, and can't be reverted</title>
       <link>https://connect.mozilla.org/t5/discussions/firefox-s-new-design-your-feedback-and-what-s-changing-in/m-p/147462/highlight/true#M61083</link>
-      <description>42 points, 14 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50649926'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>43 points, 14 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50649926'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50649926</guid>
       <pubDate>Thu, 26 Nov 2026 00:50:30 +0000</pubDate>
     </item>
@@ -286,7 +321,7 @@
     <item>
       <title>Why are so many services using email magic links for login?</title>
       <link>https://news.ycombinator.com/item?id=50625996</link>
-      <description>21 points, 20 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50625996'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>21 points, 21 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50625996'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50625996</guid>
       <pubDate>Tue, 24 Nov 2026 09:53:26 +0000</pubDate>
     </item>
@@ -614,20 +649,6 @@
       <pubDate>Thu, 19 Nov 2026 18:31:55 +0000</pubDate>
     </item>
     <item>
-      <title>US using outages to manufacture consent for continued war</title>
-      <link>https://www.express.co.uk/news/world/2267083/iran-behind-us-tech-outages</link>
-      <description>18 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50563647'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50563647</guid>
-      <pubDate>Thu, 19 Nov 2026 18:05:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacks, AI or just overdue updates – why have there been so many outages?</title>
-      <link>https://www.bbc.com/news/articles/c6z0kly2lll7o</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50563577'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50563577</guid>
-      <pubDate>Thu, 19 Nov 2026 18:01:46 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Design for Understandability</title>
       <link>https://jschuster.org/blog/2026/11/19/design-for-understandability/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qsrnot/design_for_understandability"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -687,7 +708,7 @@
     <item>
       <title>Launch HN: Maritime (YC F26) – A managed cloud for production AI agents</title>
       <link>https://news.ycombinator.com/item?id=50549188</link>
-      <description>60 points, 70 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50549188'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>60 points, 71 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50549188'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50549188</guid>
       <pubDate>Wed, 18 Nov 2026 17:26:28 +0000</pubDate>
     </item>
@@ -764,13 +785,6 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50529217'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50529217</guid>
       <pubDate>Tue, 17 Nov 2026 09:20:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Post-Incident Report Is Up for the Exchange Online Outage</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1xxiasy/microsoft_postincident_report_is_up_for_the/</link>
-      <description>8 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50527889'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50527889</guid>
-      <pubDate>Tue, 17 Nov 2026 05:47:52 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Veil</title>
