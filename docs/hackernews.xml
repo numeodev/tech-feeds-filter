@@ -8,7 +8,56 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:19:52 +0000</lastBuildDate>
+    <item>
+      <title>Lengthy Outages Hit Insurers Allstate and Prudential</title>
+      <link>https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html</link>
+      <description>4 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50724813'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50724813</guid>
+      <pubDate>Wed, 02 Dec 2026 03:57:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Why is coding "solved", but AI hasn't conquered the software world yet?</title>
+      <link>https://news.ycombinator.com/item?id=50723971</link>
+      <description>5 points, 7 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723971'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723971</guid>
+      <pubDate>Wed, 02 Dec 2026 01:49:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oracle Cloud Outage: Multiple Services – US East (Ashburn)</title>
+      <link>https://ocistatus.oraclecloud.com/#/incidents/ocid1.oraclecloudincident.oc1.phx.amaaaaaavwew44aa4lurjdbzv5wjdavxqegna7d6vpgptsd46ahjqeivnpra</link>
+      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723489'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723489</guid>
+      <pubDate>Wed, 02 Dec 2026 00:50:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Dial AI Coding Agent</title>
+      <link>https://dial.rootatlas.dev/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50722072'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50722072</guid>
+      <pubDate>Tue, 01 Dec 2026 22:38:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver</title>
+      <link>https://github.com/stageproof/stageproof</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50721854'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50721854</guid>
+      <pubDate>Tue, 01 Dec 2026 22:18:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenGov Experiencing Major Outages Across Multiple Services</title>
+      <link>https://www.opengovstatus.com</link>
+      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50718136'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50718136</guid>
+      <pubDate>Tue, 01 Dec 2026 17:38:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>More Blatant FAA Fraud</title>
+      <link>https://news.ycombinator.com/item?id=50718066</link>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50718066'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50718066</guid>
+      <pubDate>Tue, 01 Dec 2026 17:34:11 +0000</pubDate>
+    </item>
     <item>
       <title>100% Incremental Rollback Netcode (Easel Dec 2026 Update)</title>
       <link>https://easel.games/blog/2026-dec-update</link>
@@ -26,7 +75,7 @@
     <item>
       <title>Update: Google Antigravity ACP "custom-agent" reverts 4x price increase</title>
       <link>https://news.ycombinator.com/item?id=50706920</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706920'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706920'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50706920</guid>
       <pubDate>Mon, 30 Nov 2026 21:45:55 +0000</pubDate>
     </item>
@@ -75,7 +124,7 @@
     <item>
       <title>Tech's outage problem needs maintenance, not conspiracy theories</title>
       <link>https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180</link>
-      <description>11 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>12 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50681390'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50681390</guid>
       <pubDate>Sat, 28 Nov 2026 19:53:31 +0000</pubDate>
     </item>
@@ -194,14 +243,14 @@
     <item>
       <title>Microsoft declares 'Code Red' after historic outage, internal memos show</title>
       <link>https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/</link>
-      <description>259 points, 245 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>260 points, 245 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50631157</guid>
       <pubDate>Tue, 24 Nov 2026 17:07:41 +0000</pubDate>
     </item>
     <item>
       <title>Why are so many services using email magic links for login?</title>
       <link>https://news.ycombinator.com/item?id=50625996</link>
-      <description>21 points, 21 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50625996'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>21 points, 23 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50625996'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50625996</guid>
       <pubDate>Tue, 24 Nov 2026 09:53:26 +0000</pubDate>
     </item>
@@ -332,13 +381,6 @@
       <pubDate>Fri, 20 Nov 2026 16:59:53 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: HyprMac: Keyboard-driven tiling window manager for macOS</title>
-      <link>https://hyprmac.app/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50575755'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50575755</guid>
-      <pubDate>Fri, 20 Nov 2026 15:10:53 +0000</pubDate>
-    </item>
-    <item>
       <title>Outage Chaos: Who Turned Off All the Computer?</title>
       <link>https://www.eff.org/deeplinks/2026/11/outage-chaos-who-turned-all-computer</link>
       <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50573220'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -360,41 +402,6 @@
       <pubDate>Fri, 20 Nov 2026 10:26:01 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft 365 outage of 12 and 13 November 2026</title>
-      <link>https://www.365fanatic.com/m365-outage-12-november-2026/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50571654'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50571654</guid>
-      <pubDate>Fri, 20 Nov 2026 08:15:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft's outage should terrify every enterprise – InfoWorld</title>
-      <link>https://www.infoworld.com/article/4249394/microsofts-outage-should-terrify-every-enterprise.html</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50571328'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50571328</guid>
-      <pubDate>Fri, 20 Nov 2026 07:30:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump ousts cyber director after tech outages spark criticism</title>
-      <link>https://www.reuters.com/world/us/white-house-national-cyber-director-cairncross-leaving-his-post-axios-reports-2026-11-19/</link>
-      <description>5 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50569598'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50569598</guid>
-      <pubDate>Fri, 20 Nov 2026 02:55:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Palo Alto Networks CEO on the network outages through major companies</title>
-      <link>https://finance.yahoo.com/technology/article/palo-alto-networks-ceo-just-dropped-a-truth-bomb-on-the-network-outages-sweeping-through-major-companies-101129581.html</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50568753'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50568753</guid>
-      <pubDate>Fri, 20 Nov 2026 00:50:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to tell a cyberattack from a plain old outage</title>
-      <link>https://www.wired.com/story/how-to-tell-if-its-a-cyberattack-or-just-an-outage/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50565554'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50565554</guid>
-      <pubDate>Thu, 19 Nov 2026 20:05:24 +0000</pubDate>
-    </item>
-    <item>
       <title>Anatomy of an AI-driven attack: Bitrise security incident report</title>
       <link>https://bitrise.io/artex-incident-report</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50564098'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -414,27 +421,6 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50546792'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50546792</guid>
       <pubDate>Wed, 18 Nov 2026 14:34:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft disabled API permissions seemingly overnight</title>
-      <link>https://news.ycombinator.com/item?id=50541430</link>
-      <description>4 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50541430'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50541430</guid>
-      <pubDate>Wed, 18 Nov 2026 03:17:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Preliminary Post Incident Report for Microsoft 365</title>
-      <link>https://dreamstation.systems/miscStuff/20261115PreliminaryPostIncidentReportForMicrosoft365.docx</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50537821'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50537821</guid>
-      <pubDate>Tue, 17 Nov 2026 20:37:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simple Postmortem Tool</title>
-      <link>https://www.probablybrokeit.com/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50529217'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50529217</guid>
-      <pubDate>Tue, 17 Nov 2026 09:20:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

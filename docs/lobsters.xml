@@ -8,7 +8,53 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:07:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:19:53 +0000</lastBuildDate>
+    <item>
+      <title>[devops, security] Advent of Sysadmin 2026</title>
+      <link>https://sadservers.com/advent2026</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7fwlip/advent_sysadmin_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/7fwlip</guid>
+      <pubDate>Wed, 02 Dec 2026 00:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] DuckDB Scales: DuckDB for the Long-Tail of Workloads</title>
+      <link>https://ducklabs.com/news/2026/12/01/duckdb-scales</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/aqpucu</guid>
+      <pubDate>Tue, 01 Dec 2026 17:50:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] The Big List of Slop</title>
+      <link>https://ohadravid.github.io/posts/2026-11-list-of-slop/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5kmyma/big_list_slop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/5kmyma</guid>
+      <pubDate>Tue, 01 Dec 2026 15:42:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] age and post-quantum cryptography</title>
+      <link>https://age-encryption.org/pq-warning</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/r3jksp</guid>
+      <pubDate>Tue, 01 Dec 2026 14:56:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Advent of CVE - 24 daily security puzzles on a 100% static site</title>
+      <link>https://adventofcve.com/</link>
+      <description>&lt;p&gt;I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24.&lt;/p&gt;
+&lt;p&gt;Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (runc, Kubernetes, etc.), AI infrastructure (Ollama, model proxies), and "Signal vs. Noise" (real-world scanner triage like enterprise RPM backports or unreachable kernel modules). Day 00 (Warm-Up) and Day 01 (Shellshock) are live now.&lt;/p&gt;
+&lt;p&gt;A few design choices I wanted to share:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;100% static (Vite + TypeScript + vanilla CSS) on GitHub Pages with no backend, no login, and no public leaderboard. Progress lives in localStorage on the honor system (with export/import).&lt;/li&gt;
+&lt;li&gt;To avoid leaking future doors or plaintext answers in a public repo, upcoming YAML definitions live in a private content repo checked out by a daily GitHub Actions cron (00:07 UTC + backup at 00:37 UTC). Only days &amp;lt;= today (UTC) are bundled.&lt;/li&gt;
+&lt;li&gt;At build time, answers are stripped into salted SHA-256 verification hashes, multiple-choice options are deterministically shuffled, Part 2 is AES-256-GCM encrypted using a key derived from Part 1's answer, and the Debrief is encrypted using Part 2's answer (decrypted client-side via WebCrypto). Obviously a determined person can still brute-force a small choice space in DevTools, hence the honor system, but it prevents casual spoilers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source (with Day 00 as a local working example): &lt;a href="https://github.com/e-minguez/advent-of-cve" rel="ugc"&gt;https://github.com/e-minguez/advent-of-cve&lt;/a&gt;
+Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/advent-of-cve" rel="ugc"&gt;https://hackweek.opensuse.org/26/projects/advent-of-cve&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Transparency note: I built this iteratively with AI tooling (Gemini 4 Neon and Claude Opus 5.5) during Hack Week, and I plan to keep polishing the UX and adding doors throughout the week. Feedback, bug reports, or favorite CVE ideas are very welcome!&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/zlooiq/advent_cve_24_daily_security_puzzles_on"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/zlooiq</guid>
+      <pubDate>Tue, 01 Dec 2026 09:14:30 +0000</pubDate>
+    </item>
     <item>
       <title>[security] usb2shell: Root on Linux from a USB Plug-In</title>
       <link>https://www.usb2shell.com/</link>
@@ -321,14 +367,7 @@
       <pubDate>Wed, 18 Nov 2026 15:28:56 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Java4Shell is a reason to use Java</title>
-      <link>https://mccue.dev/pages/11-18-26-java4shell</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/a1uff5/java4shell_is_reason_use_java"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/a1uff5</guid>
-      <pubDate>Wed, 18 Nov 2026 14:21:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices, security] Windows 11 collects data on which coding agents and dev tools you use</title>
+      <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>
       <link>https://xusheng.dev/posts/windows-coding-agent-telemetry/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cwxmdw/windows_11_collects_data_on_which_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/cwxmdw</guid>
@@ -351,13 +390,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bjmwt6/stacked_diffs_with_maiao"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/bjmwt6</guid>
       <pubDate>Wed, 18 Nov 2026 06:43:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Vx32: Lightweight User-level Sandboxing on the x86 (2008)</title>
-      <link>https://pdos.csail.mit.edu/papers/vx32:usenix08.pdf</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ov04jq/vx32_lightweight_user_level_sandboxing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ov04jq</guid>
-      <pubDate>Tue, 17 Nov 2026 22:49:01 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Veil</title>
@@ -760,13 +792,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Thu, 15 Oct 2026 19:43:19 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed] End-to-end encrypted relays for OCapN</title>
-      <link>https://spritely.institute/news/end-to-end-encrypted-relays-for-ocapn.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yxnovw/end_end_encrypted_relays_for_ocapn"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/yxnovw</guid>
-      <pubDate>Thu, 15 Oct 2026 14:42:12 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Everyone is doing Git on S3 wrong</title>
       <link>https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ydo1wi/everyone_is_doing_git_on_s3_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -781,7 +806,7 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Thu, 15 Oct 2026 08:34:35 +0000</pubDate>
     </item>
     <item>
-      <title>[practices, vcs] Haxy on Haxy</title>
+      <title>[vcs] Haxy on Haxy</title>
       <link>https://try.haxy.net/haxy:haxy</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bcaopz/haxy_on_haxy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/bcaopz</guid>
@@ -857,13 +882,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yfz406/secure_vms_for_kubernetes_hardening_kata"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/yfz406</guid>
       <pubDate>Sat, 19 Sep 2026 17:11:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>[devops] awesome-tunneling: List of tunneling software and services</title>
-      <link>https://github.com/anderspitman/awesome-tunneling</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/myuake</guid>
-      <pubDate>Fri, 18 Sep 2026 16:25:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
