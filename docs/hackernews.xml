@@ -8,18 +8,81 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:19:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:28:41 +0000</lastBuildDate>
+    <item>
+      <title>Trump administration blames contractor L3Harris for air traffic outage</title>
+      <link>https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50738560'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50738560</guid>
+      <pubDate>Thu, 03 Dec 2026 00:02:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Safely set up swap and zswap on Linux, with rollback</title>
+      <link>https://github.com/ashot0907/RamPlus</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50736119'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50736119</guid>
+      <pubDate>Wed, 02 Dec 2026 21:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wells Fargo reportedly hit by outage, affecting customer access</title>
+      <link>https://twitter.com/InsiderWire/status/2128188693680722180</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50734630'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50734630</guid>
+      <pubDate>Wed, 02 Dec 2026 19:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Keeper Outage: Passwrd Mnger,App Login,Acct Access,Paswrd Vault, Ect</title>
+      <link>https://sundayguardianlive.com/trending/keeper-outage-today-is-keeper-down-in-the-us-users-report-password-manager-app-login-account-access-password-vault-and-security-service-issues-check-latest-downdetector-status-330873/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50734437'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50734437</guid>
+      <pubDate>Wed, 02 Dec 2026 19:23:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kagi Us-East4 Outage</title>
+      <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
+      <description>103 points, 36 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50733106</guid>
+      <pubDate>Wed, 02 Dec 2026 18:17:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kagi Us-East4 Outage</title>
+      <link>https://status.kagi.com/cmx6fthdw0bzr1bp7ivh2eb8w</link>
+      <description>4 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50732965'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50732965</guid>
+      <pubDate>Wed, 02 Dec 2026 18:07:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Nexus – Local runtime for AI agents with checkpoint rollback</title>
+      <link>https://github.com/ysunyang4/Nexus</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50729862'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50729862</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases</title>
+      <link>https://keyfern.com/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50729129'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50729129</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>FAA's root cause analysis of nationwide ground stop may neglect bigger problem</title>
+      <link>https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/</link>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50727714'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50727714</guid>
+      <pubDate>Wed, 02 Dec 2026 11:15:07 +0000</pubDate>
+    </item>
     <item>
       <title>Lengthy Outages Hit Insurers Allstate and Prudential</title>
       <link>https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html</link>
-      <description>4 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50724813'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50724813'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50724813</guid>
       <pubDate>Wed, 02 Dec 2026 03:57:30 +0000</pubDate>
     </item>
     <item>
       <title>Ask HN: Why is coding "solved", but AI hasn't conquered the software world yet?</title>
       <link>https://news.ycombinator.com/item?id=50723971</link>
-      <description>5 points, 7 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723971'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 8 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723971'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723971</guid>
       <pubDate>Wed, 02 Dec 2026 01:49:45 +0000</pubDate>
     </item>
@@ -33,14 +96,14 @@
     <item>
       <title>Show HN: Dial AI Coding Agent</title>
       <link>https://dial.rootatlas.dev/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50722072'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50722072'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50722072</guid>
       <pubDate>Tue, 01 Dec 2026 22:38:36 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver</title>
       <link>https://github.com/stageproof/stageproof</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50721854'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50721854'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50721854</guid>
       <pubDate>Tue, 01 Dec 2026 22:18:50 +0000</pubDate>
     </item>
@@ -243,7 +306,7 @@
     <item>
       <title>Microsoft declares 'Code Red' after historic outage, internal memos show</title>
       <link>https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/</link>
-      <description>260 points, 245 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>260 points, 246 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50631157</guid>
       <pubDate>Tue, 24 Nov 2026 17:07:41 +0000</pubDate>
     </item>
@@ -274,13 +337,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50610755'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50610755</guid>
       <pubDate>Mon, 23 Nov 2026 12:30:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Markdown reader / editor and PDF annotations, EBooks, Agent Integration</title>
-      <link>https://blog.etherpk.com/etherpk-can-now-work-as-a-general-purpose-markdown-editor</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50610374'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50610374</guid>
-      <pubDate>Mon, 23 Nov 2026 11:40:07 +0000</pubDate>
     </item>
     <item>
       <title>Microsoft 365 Outage – Post Incident Report [pdf]</title>
@@ -374,53 +430,11 @@
       <pubDate>Fri, 20 Nov 2026 23:25:53 +0000</pubDate>
     </item>
     <item>
-      <title>Don't blame cyber-attacks for recent outages. The real villain is the US economy</title>
-      <link>https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50577910'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50577910</guid>
-      <pubDate>Fri, 20 Nov 2026 16:59:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Outage Chaos: Who Turned Off All the Computer?</title>
-      <link>https://www.eff.org/deeplinks/2026/11/outage-chaos-who-turned-all-computer</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50573220'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50573220</guid>
-      <pubDate>Fri, 20 Nov 2026 11:28:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>US National Cyber Director fired after series of outages</title>
-      <link>https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50572732'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50572732</guid>
-      <pubDate>Fri, 20 Nov 2026 10:29:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tech outages have fueled a blackout panic – and a prepping boom</title>
-      <link>https://www.nbcnews.com/news/us-news/tech-outages-doomsday-panic-stockpiling-supplies-monetizing-content-rcna610187</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50572707'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50572707</guid>
-      <pubDate>Fri, 20 Nov 2026 10:26:01 +0000</pubDate>
-    </item>
-    <item>
       <title>Anatomy of an AI-driven attack: Bitrise security incident report</title>
       <link>https://bitrise.io/artex-incident-report</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50564098'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50564098</guid>
       <pubDate>Thu, 19 Nov 2026 18:31:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Launch HN: Maritime (YC F26) – A managed cloud for production AI agents</title>
-      <link>https://news.ycombinator.com/item?id=50549188</link>
-      <description>60 points, 71 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50549188'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50549188</guid>
-      <pubDate>Wed, 18 Nov 2026 17:26:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Synthesizing Rollback Systems for Safer Agents</title>
-      <link>https://www.basis.ai/blog/undo-for-agents/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50546792'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50546792</guid>
-      <pubDate>Wed, 18 Nov 2026 14:34:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

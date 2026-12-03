@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:19:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:28:42 +0000</lastBuildDate>
+    <item>
+      <title>[security] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/mvjmqo</guid>
+      <pubDate>Wed, 02 Dec 2026 22:25:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ysw16u</guid>
+      <pubDate>Wed, 02 Dec 2026 16:29:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] Continuwuity v26.11.0</title>
+      <link>https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qn9kvg</guid>
+      <pubDate>Wed, 02 Dec 2026 13:26:41 +0000</pubDate>
+    </item>
     <item>
       <title>[devops, security] Advent of Sysadmin 2026</title>
       <link>https://sadservers.com/advent2026</link>
@@ -351,20 +372,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsmtyg/security_advisories_multiple"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/hsmtyg</guid>
       <pubDate>Thu, 19 Nov 2026 01:26:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Upcoming Critical PHP Security Release (18 Nov 2026)</title>
-      <link>https://www.php.net/index.php#2026-11-18-1</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr0hkw/upcoming_critical_php_security_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/zr0hkw</guid>
-      <pubDate>Wed, 18 Nov 2026 19:44:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] nginx2root</title>
-      <link>https://xint.io/blog/nginx2root-remote-code-execution</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wj2svg/nginx2root"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/wj2svg</guid>
-      <pubDate>Wed, 18 Nov 2026 15:28:56 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>
@@ -741,13 +748,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/17bp4z/your_ai_agent_fixed_bug_what_else_did_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/17bp4z</guid>
       <pubDate>Wed, 21 Oct 2026 16:07:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] Jepsen: Orkes Conductor 5.3.2</title>
-      <link>https://jepsen.io/analyses/orkes-conductor-5.3.2</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/42zgmq/jepsen_orkes_conductor_5_3_2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/42zgmq</guid>
-      <pubDate>Tue, 20 Oct 2026 13:14:54 +0000</pubDate>
     </item>
     <item>
       <title>[practices] What requirements don't you have?</title>
