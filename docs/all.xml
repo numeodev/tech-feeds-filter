@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:28:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:55:00 +0000</lastBuildDate>
+    <item>
+      <title>[distributed] workerd — Self-hosted Distributed Durable Objects</title>
+      <link>https://workerd.dev/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7agpby/workerd_self_hosted_distributed_durable"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/7agpby</guid>
+      <pubDate>Thu, 03 Dec 2026 21:27:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Get notified when an outage happens</title>
+      <link>https://pushout.app/@outages</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50752706'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50752706</guid>
+      <pubDate>Thu, 03 Dec 2026 21:27:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Delta Air Lines hit by second technology outage in two weeks</title>
+      <link>https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50747978'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50747978</guid>
+      <pubDate>Thu, 03 Dec 2026 16:11:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>BNY eaccountservices.com multi-day outage impacts GM, Toyota, MetLife, others</title>
+      <link>https://www.reddit.com/r/GeneralMotors/comments/1yb2pt9/comment/19tj16d9fhn0j/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50746361'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50746361</guid>
+      <pubDate>Thu, 03 Dec 2026 14:36:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra</title>
+      <link>https://locally.build/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50746036'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50746036</guid>
+      <pubDate>Thu, 03 Dec 2026 14:17:12 +0000</pubDate>
+    </item>
     <item>
       <title>Trump administration blames contractor L3Harris for air traffic outage</title>
       <link>https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87</link>
@@ -47,14 +82,14 @@
     <item>
       <title>Kagi Us-East4 Outage</title>
       <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
-      <description>103 points, 36 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>106 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50733106</guid>
       <pubDate>Wed, 02 Dec 2026 18:17:12 +0000</pubDate>
     </item>
     <item>
       <title>Kagi Us-East4 Outage</title>
       <link>https://status.kagi.com/cmx6fthdw0bzr1bp7ivh2eb8w</link>
-      <description>4 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50732965'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50732965'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50732965</guid>
       <pubDate>Wed, 02 Dec 2026 18:07:45 +0000</pubDate>
     </item>
@@ -470,13 +505,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <pubDate>Tue, 24 Nov 2026 23:52:41 +0000</pubDate>
     </item>
     <item>
-      <title>Vagrant License Change Reverted</title>
-      <link>https://github.com/hashicorp/vagrant/commit/ab4fc5e3db1bd215ded614add4a26a81c7b5cbeb</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50634979'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50634979</guid>
-      <pubDate>Tue, 24 Nov 2026 21:27:24 +0000</pubDate>
-    </item>
-    <item>
       <title>Microsoft declares 'Code Red' after historic outage, internal memos show</title>
       <link>https://www.ctvnews.ca/sci-tech/article/microsoft-declares-code-red-after-historic-outage-internal-memos-show-reuters-exclusive/</link>
       <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50633414'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -688,25 +716,11 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <pubDate>Sat, 21 Nov 2026 10:09:19 +0000</pubDate>
     </item>
     <item>
-      <title>Why so many critical tech outages are happening all at once</title>
-      <link>https://www.scientificamerican.com/article/why-so-many-critical-tech-outages-are-happening-all-at-once/</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50585896'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50585896</guid>
-      <pubDate>Sat, 21 Nov 2026 04:17:50 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Scaling Git horizontally: how we moved beyond Multi-Raft</title>
       <link>https://enroute.sh/blog/scaling-horizontally-how-we-moved-beyond-multi-raft</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/79x708/scaling_git_horizontally_how_we_moved"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/79x708</guid>
       <pubDate>Sat, 21 Nov 2026 04:14:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>White House removes cyber-security chief after series of tech outages</title>
-      <link>https://www.bbc.com/news/articles/cwz0k3nn5p5mo</link>
-      <description>10 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50583826'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50583826</guid>
-      <pubDate>Fri, 20 Nov 2026 23:25:53 +0000</pubDate>
     </item>
     <item>
       <title>[security] Crafting Targeted MP4 Fuzzers</title>
@@ -742,13 +756,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bkvpzd/mercurius_zero_trust_network_native"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/bkvpzd</guid>
       <pubDate>Thu, 19 Nov 2026 18:37:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anatomy of an AI-driven attack: Bitrise security incident report</title>
-      <link>https://bitrise.io/artex-incident-report</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50564098'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50564098</guid>
-      <pubDate>Thu, 19 Nov 2026 18:31:55 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Design for Understandability</title>
@@ -1147,13 +1154,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/tu5ynp</guid>
       <pubDate>Thu, 22 Oct 2026 16:30:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] The bridge to agent-scale Git infrastructure</title>
-      <link>https://github.blog/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nxvfjx/bridge_agent_scale_git_infrastructure"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/nxvfjx</guid>
-      <pubDate>Thu, 22 Oct 2026 12:24:15 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Security Disclosure: Wednesday October 21st</title>
