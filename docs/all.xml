@@ -8,13 +8,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:31:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:53:40 +0000</lastBuildDate>
     <item>
-      <title>[security] Cybersecurity for Web Apps In 2027</title>
-      <link>https://www.speedshop.co/blog/cybersecurity-and-ai/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/paurak/cybersecurity_for_web_apps_2027"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/paurak</guid>
-      <pubDate>Fri, 04 Dec 2026 12:32:27 +0000</pubDate>
+      <title>[security] Post-Quantum Cryptography, Explained</title>
+      <link>https://pqc101.com/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fxm22a/post_quantum_cryptography_explained"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/fxm22a</guid>
+      <pubDate>Fri, 04 Dec 2026 22:40:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed, security] A Statement on Replacing Ed25519, and on Quantum-Secure polyproto</title>
+      <link>https://polyproto.org/blog/2026/12/04/pqc-situation</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/uir4sf</guid>
+      <pubDate>Fri, 04 Dec 2026 21:51:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta</title>
+      <link>https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/3uef4o</guid>
+      <pubDate>Fri, 04 Dec 2026 21:30:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Post-Quantum GitHub SSH</title>
+      <link>https://bauer.codes/post/2026/12/post-quantum-github-ssh/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xibh7v/post_quantum_github_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/xibh7v</guid>
+      <pubDate>Fri, 04 Dec 2026 20:34:00 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
@@ -96,7 +117,7 @@
     <item>
       <title>Kagi Us-East4 Outage</title>
       <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
-      <description>107 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>108 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50733106</guid>
       <pubDate>Wed, 02 Dec 2026 18:17:12 +0000</pubDate>
     </item>
@@ -218,24 +239,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/r3jksp</guid>
       <pubDate>Tue, 01 Dec 2026 14:56:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Advent of CVE - 24 daily security puzzles on a 100% static site</title>
-      <link>https://adventofcve.com/</link>
-      <description>&lt;p&gt;I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24.&lt;/p&gt;
-&lt;p&gt;Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (runc, Kubernetes, etc.), AI infrastructure (Ollama, model proxies), and "Signal vs. Noise" (real-world scanner triage like enterprise RPM backports or unreachable kernel modules). Day 00 (Warm-Up) and Day 01 (Shellshock) are live now.&lt;/p&gt;
-&lt;p&gt;A few design choices I wanted to share:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;100% static (Vite + TypeScript + vanilla CSS) on GitHub Pages with no backend, no login, and no public leaderboard. Progress lives in localStorage on the honor system (with export/import).&lt;/li&gt;
-&lt;li&gt;To avoid leaking future doors or plaintext answers in a public repo, upcoming YAML definitions live in a private content repo checked out by a daily GitHub Actions cron (00:07 UTC + backup at 00:37 UTC). Only days &amp;lt;= today (UTC) are bundled.&lt;/li&gt;
-&lt;li&gt;At build time, answers are stripped into salted SHA-256 verification hashes, multiple-choice options are deterministically shuffled, Part 2 is AES-256-GCM encrypted using a key derived from Part 1's answer, and the Debrief is encrypted using Part 2's answer (decrypted client-side via WebCrypto). Obviously a determined person can still brute-force a small choice space in DevTools, hence the honor system, but it prevents casual spoilers.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Source (with Day 00 as a local working example): &lt;a href="https://github.com/e-minguez/advent-of-cve" rel="ugc"&gt;https://github.com/e-minguez/advent-of-cve&lt;/a&gt;
-Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/advent-of-cve" rel="ugc"&gt;https://hackweek.opensuse.org/26/projects/advent-of-cve&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Transparency note: I built this iteratively with AI tooling (Gemini 4 Neon and Claude Opus 5.5) during Hack Week, and I plan to keep polishing the UX and adding doors throughout the week. Feedback, bug reports, or favorite CVE ideas are very welcome!&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/zlooiq/advent_cve_24_daily_security_puzzles_on"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/zlooiq</guid>
-      <pubDate>Tue, 01 Dec 2026 09:14:30 +0000</pubDate>
     </item>
     <item>
       <title>100% Incremental Rollback Netcode (Easel Dec 2026 Update)</title>
@@ -772,13 +775,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <pubDate>Thu, 19 Nov 2026 13:07:34 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Ruby2Shell (GHSA-34m4-m9fh-gqp5)</title>
-      <link>https://verialabs.com/ruby2shell/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/usdf7t/ruby2shell_ghsa_34m4_m9fh_gqp5"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/usdf7t</guid>
-      <pubDate>Thu, 19 Nov 2026 10:50:28 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Validating a High-Performance Cloud Object Store with Lightweight Formal Methods</title>
       <link>https://dl.acm.org/doi/10.1145/3830418.3843899</link>
       <description>&lt;p&gt;Abstract: We report on our experience validating S3 Express One Zone, a high-performance Amazon S3 storage class launched in November 2023. We focused on its distributed metadata index, which implements a hierarchical namespace using distributed transactions. We check strong consistency and durability under crashes, network delays, and timeouts. Building on our prior work on lightweight formal methods, we combined executable reference models with property-based testing and stateless model checking. Applying these techniques to a production distributed system required three new techniques: a white-box approach to checking serializability; compositional validation of the data and control planes; and long-running canaries that use reference models to check correctness across deployments. We extended Shuttle, our open-source stateless checker, to support a production async Rust runtime and failure injection, including cancelled operations and timeouts. Our main finding is that this approach is sustainable at engineering scale. After launch, the engineering team took ownership of models and test infrastructure, increasing its share of validation commits from 41% to 84% and independently extending the models for conditional writes, object append, and atomic rename, with little involvement from the formal methods team.&lt;/p&gt;
@@ -799,13 +795,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/akg5in/traffic_mix_matters"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/akg5in</guid>
       <pubDate>Thu, 19 Nov 2026 07:33:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Incidents in the news</title>
-      <link>https://surfingcomplexity.blog/2026/11/18/incidents-in-the-news/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gpqw7o/incidents_news"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/gpqw7o</guid>
-      <pubDate>Thu, 19 Nov 2026 01:45:23 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>
@@ -1140,13 +1129,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hq3tu8/railway_preliminary_report_oct_21st"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/hq3tu8</guid>
       <pubDate>Fri, 23 Oct 2026 18:35:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] UUIDv7 doesn't have the properties you think it does</title>
-      <link>https://alexsci.com/blog/uuidv7-is-weird/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kcyzco/uuidv7_doesn_t_have_properties_you_think"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/kcyzco</guid>
-      <pubDate>Fri, 23 Oct 2026 01:22:17 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Expose only share links of a private service with caddy</title>
