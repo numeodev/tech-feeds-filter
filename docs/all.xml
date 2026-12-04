@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:31:48 +0000</lastBuildDate>
+    <item>
+      <title>[security] Cybersecurity for Web Apps In 2027</title>
+      <link>https://www.speedshop.co/blog/cybersecurity-and-ai/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/paurak/cybersecurity_for_web_apps_2027"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/paurak</guid>
+      <pubDate>Fri, 04 Dec 2026 12:32:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
+      <link>https://github.com/oliver-zehentleitner/maity</link>
+      <description>2 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50759243'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50759243</guid>
+      <pubDate>Fri, 04 Dec 2026 11:08:25 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] workerd — Self-hosted Distributed Durable Objects</title>
       <link>https://workerd.dev/</link>
@@ -82,7 +96,7 @@
     <item>
       <title>Kagi Us-East4 Outage</title>
       <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
-      <description>106 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>107 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50733106</guid>
       <pubDate>Wed, 02 Dec 2026 18:17:12 +0000</pubDate>
     </item>
@@ -430,7 +444,7 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
     <item>
       <title>Mozilla makes the rounded Nova UI mandatory from Dec 8, and can't be reverted</title>
       <link>https://connect.mozilla.org/t5/discussions/firefox-s-new-design-your-feedback-and-what-s-changing-in/m-p/147462/highlight/true#M61083</link>
-      <description>43 points, 14 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50649926'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>44 points, 14 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50649926'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50649926</guid>
       <pubDate>Thu, 26 Nov 2026 00:50:30 +0000</pubDate>
     </item>
@@ -681,13 +695,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <pubDate>Sat, 21 Nov 2026 16:57:15 +0000</pubDate>
     </item>
     <item>
-      <title>LibreOffice maker asks why there was no backup plan following the M365 outage</title>
-      <link>https://www.techradar.com/pro/we-ask-whether-you-are-now-willing-to-listen-libreoffice-maker-asks-political-organizations-why-there-was-no-backup-plan-following-the-major-microsoft-365-outage</link>
-      <description>10 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50590050'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50590050</guid>
-      <pubDate>Sat, 21 Nov 2026 15:17:47 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] TODOs JJ Style</title>
       <link>https://bwc9876.dev/blog/jj_todo/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qxzs4y/todos_jj_style"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -799,13 +806,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gpqw7o/incidents_news"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gpqw7o</guid>
       <pubDate>Thu, 19 Nov 2026 01:45:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Security advisories: multiple vulnerabilities in Regexp and String case conversion</title>
-      <link>https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsmtyg/security_advisories_multiple"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/hsmtyg</guid>
-      <pubDate>Thu, 19 Nov 2026 01:26:37 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>

@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:31:47 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
+      <link>https://github.com/oliver-zehentleitner/maity</link>
+      <description>2 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50759243'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50759243</guid>
+      <pubDate>Fri, 04 Dec 2026 11:08:25 +0000</pubDate>
+    </item>
     <item>
       <title>Get notified when an outage happens</title>
       <link>https://pushout.app/@outages</link>
@@ -68,7 +75,7 @@
     <item>
       <title>Kagi Us-East4 Outage</title>
       <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
-      <description>106 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>107 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50733106</guid>
       <pubDate>Wed, 02 Dec 2026 18:17:12 +0000</pubDate>
     </item>
@@ -271,7 +278,7 @@
     <item>
       <title>Mozilla makes the rounded Nova UI mandatory from Dec 8, and can't be reverted</title>
       <link>https://connect.mozilla.org/t5/discussions/firefox-s-new-design-your-feedback-and-what-s-changing-in/m-p/147462/highlight/true#M61083</link>
-      <description>43 points, 14 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50649926'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>44 points, 14 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50649926'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50649926</guid>
       <pubDate>Thu, 26 Nov 2026 00:50:30 +0000</pubDate>
     </item>
@@ -421,13 +428,6 @@
       <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50592872'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50592872</guid>
       <pubDate>Sat, 21 Nov 2026 19:41:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>LibreOffice maker asks why there was no backup plan following the M365 outage</title>
-      <link>https://www.techradar.com/pro/we-ask-whether-you-are-now-willing-to-listen-libreoffice-maker-asks-political-organizations-why-there-was-no-backup-plan-following-the-major-microsoft-365-outage</link>
-      <description>10 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50590050'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50590050</guid>
-      <pubDate>Sat, 21 Nov 2026 15:17:47 +0000</pubDate>
     </item>
     <item>
       <title>Microsoft 365 outage of 12 Nov 2026: Post Incident Report [pdf]</title>

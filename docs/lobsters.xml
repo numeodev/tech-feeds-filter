@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:31:48 +0000</lastBuildDate>
+    <item>
+      <title>[security] Cybersecurity for Web Apps In 2027</title>
+      <link>https://www.speedshop.co/blog/cybersecurity-and-ai/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/paurak/cybersecurity_for_web_apps_2027"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/paurak</guid>
+      <pubDate>Fri, 04 Dec 2026 12:32:27 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] workerd — Self-hosted Distributed Durable Objects</title>
       <link>https://workerd.dev/</link>
@@ -372,13 +379,6 @@ Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/ad
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gpqw7o/incidents_news"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gpqw7o</guid>
       <pubDate>Thu, 19 Nov 2026 01:45:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Security advisories: multiple vulnerabilities in Regexp and String case conversion</title>
-      <link>https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsmtyg/security_advisories_multiple"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/hsmtyg</guid>
-      <pubDate>Thu, 19 Nov 2026 01:26:37 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>
