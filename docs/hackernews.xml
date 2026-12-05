@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:06:19 +0000</lastBuildDate>
+    <item>
+      <title>Update on American Bar Association website outage</title>
+      <link>https://www.americanbar.org/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50775027'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50775027</guid>
+      <pubDate>Sat, 05 Dec 2026 16:20:55 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
       <link>https://github.com/oliver-zehentleitner/maity</link>
@@ -407,27 +414,6 @@
       <description>1 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50600244'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50600244</guid>
       <pubDate>Sun, 22 Nov 2026 14:53:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Are all of these outages a coincidence – or a glimpse of our AI future?</title>
-      <link>https://tech.yahoo.com/general/article/are-all-of-these-outages-a-coincidence--or-a-glimpse-of-our-ai-future-210035788.html</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50593191'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50593191</guid>
-      <pubDate>Sat, 21 Nov 2026 20:14:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tech Outages Are Only the Beginning. A.I. Will Bring More Disruptions</title>
-      <link>https://www.nytimes.com/2026/11/21/us/politics/tech-outages-ai-disruptions.html</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50592872'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50592872</guid>
-      <pubDate>Sat, 21 Nov 2026 19:41:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft 365 outage of 12 Nov 2026: Post Incident Report [pdf]</title>
-      <link>https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50589876'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50589876</guid>
-      <pubDate>Sat, 21 Nov 2026 15:00:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

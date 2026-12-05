@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:57:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:06:20 +0000</lastBuildDate>
     <item>
-      <title>[security] Post-Quantum Cryptography, Explained</title>
-      <link>https://pqc101.com/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fxm22a/post_quantum_cryptography_explained"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fxm22a</guid>
-      <pubDate>Fri, 04 Dec 2026 22:40:05 +0000</pubDate>
+      <title>[security] My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/zr7ndo</guid>
+      <pubDate>Sat, 05 Dec 2026 13:59:52 +0000</pubDate>
     </item>
     <item>
       <title>[distributed, security] A Statement on Replacing Ed25519, and on Quantum-Secure polyproto</title>

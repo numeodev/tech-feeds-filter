@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:57:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:06:20 +0000</lastBuildDate>
     <item>
-      <title>[security] Post-Quantum Cryptography, Explained</title>
-      <link>https://pqc101.com/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fxm22a/post_quantum_cryptography_explained"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fxm22a</guid>
-      <pubDate>Fri, 04 Dec 2026 22:40:05 +0000</pubDate>
+      <title>Update on American Bar Association website outage</title>
+      <link>https://www.americanbar.org/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50775027'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50775027</guid>
+      <pubDate>Sat, 05 Dec 2026 16:20:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/zr7ndo</guid>
+      <pubDate>Sat, 05 Dec 2026 13:59:52 +0000</pubDate>
     </item>
     <item>
       <title>[distributed, security] A Statement on Replacing Ed25519, and on Quantum-Secure polyproto</title>
@@ -670,20 +677,6 @@
       <pubDate>Sun, 22 Nov 2026 00:52:23 +0000</pubDate>
     </item>
     <item>
-      <title>Are all of these outages a coincidence – or a glimpse of our AI future?</title>
-      <link>https://tech.yahoo.com/general/article/are-all-of-these-outages-a-coincidence--or-a-glimpse-of-our-ai-future-210035788.html</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50593191'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50593191</guid>
-      <pubDate>Sat, 21 Nov 2026 20:14:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tech Outages Are Only the Beginning. A.I. Will Bring More Disruptions</title>
-      <link>https://www.nytimes.com/2026/11/21/us/politics/tech-outages-ai-disruptions.html</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50592872'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50592872</guid>
-      <pubDate>Sat, 21 Nov 2026 19:41:46 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] How 2 Security Research (MLG)</title>
       <link>https://www.youtube.com/watch?v=dXQ_9WN6KLQ</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/emymet/how_2_security_research_mlg"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -696,13 +689,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qxzs4y/todos_jj_style"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/qxzs4y</guid>
       <pubDate>Sat, 21 Nov 2026 15:17:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft 365 outage of 12 Nov 2026: Post Incident Report [pdf]</title>
-      <link>https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50589876'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50589876</guid>
-      <pubDate>Sat, 21 Nov 2026 15:00:36 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Microsoft 365 Outage - Post Incident Report</title>
