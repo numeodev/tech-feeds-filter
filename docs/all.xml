@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:06:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:52:36 +0000</lastBuildDate>
+    <item>
+      <title>[practices] Why we fail to build software</title>
+      <link>https://www.youtube.com/watch?v=vwCx2FraWYg</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q13ncs/why_we_fail_build_software"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/q13ncs</guid>
+      <pubDate>Sat, 05 Dec 2026 22:41:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[devops] NixOS deployment tool Colmena 0.6.0 released</title>
+      <link>https://discourse.nixos.org/t/colmena-0-6-0-released/81681</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/z7o2fl</guid>
+      <pubDate>Sat, 05 Dec 2026 21:54:51 +0000</pubDate>
+    </item>
     <item>
       <title>Update on American Bar Association website outage</title>
       <link>https://www.americanbar.org/</link>
@@ -24,25 +38,11 @@
       <pubDate>Sat, 05 Dec 2026 13:59:52 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed, security] A Statement on Replacing Ed25519, and on Quantum-Secure polyproto</title>
-      <link>https://polyproto.org/blog/2026/12/04/pqc-situation</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/uir4sf</guid>
-      <pubDate>Fri, 04 Dec 2026 21:51:50 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta</title>
       <link>https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/3uef4o</guid>
       <pubDate>Fri, 04 Dec 2026 21:30:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Post-Quantum GitHub SSH</title>
-      <link>https://bauer.codes/post/2026/12/post-quantum-github-ssh/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xibh7v/post_quantum_github_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/xibh7v</guid>
-      <pubDate>Fri, 04 Dec 2026 20:34:00 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
@@ -754,6 +754,13 @@
       <pubDate>Thu, 19 Nov 2026 13:07:34 +0000</pubDate>
     </item>
     <item>
+      <title>[security] Ruby2Shell (GHSA-34m4-m9fh-gqp5)</title>
+      <link>https://verialabs.com/ruby2shell/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/usdf7t/ruby2shell_ghsa_34m4_m9fh_gqp5"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/usdf7t</guid>
+      <pubDate>Thu, 19 Nov 2026 10:50:28 +0000</pubDate>
+    </item>
+    <item>
       <title>[distributed] Validating a High-Performance Cloud Object Store with Lightweight Formal Methods</title>
       <link>https://dl.acm.org/doi/10.1145/3830418.3843899</link>
       <description>&lt;p&gt;Abstract: We report on our experience validating S3 Express One Zone, a high-performance Amazon S3 storage class launched in November 2023. We focused on its distributed metadata index, which implements a hierarchical namespace using distributed transactions. We check strong consistency and durability under crashes, network delays, and timeouts. Building on our prior work on lightweight formal methods, we combined executable reference models with property-based testing and stateless model checking. Applying these techniques to a production distributed system required three new techniques: a white-box approach to checking serializability; compositional validation of the data and control planes; and long-running canaries that use reference models to check correctness across deployments. We extended Shuttle, our open-source stateless checker, to support a production async Rust runtime and failure injection, including cancelled operations and timeouts. Our main finding is that this approach is sustainable at engineering scale. After launch, the engineering team took ownership of models and test infrastructure, increasing its share of validation commits from 41% to 84% and independently extending the models for conditional writes, object append, and atomic rename, with little involvement from the formal methods team.&lt;/p&gt;
@@ -774,6 +781,13 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/akg5in/traffic_mix_matters"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/akg5in</guid>
       <pubDate>Thu, 19 Nov 2026 07:33:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Incidents in the news</title>
+      <link>https://surfingcomplexity.blog/2026/11/18/incidents-in-the-news/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gpqw7o/incidents_news"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/gpqw7o</guid>
+      <pubDate>Thu, 19 Nov 2026 01:45:23 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>
@@ -1110,6 +1124,13 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Fri, 23 Oct 2026 18:35:24 +0000</pubDate>
     </item>
     <item>
+      <title>[distributed] UUIDv7 doesn't have the properties you think it does</title>
+      <link>https://alexsci.com/blog/uuidv7-is-weird/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kcyzco/uuidv7_doesn_t_have_properties_you_think"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/kcyzco</guid>
+      <pubDate>Fri, 23 Oct 2026 01:22:17 +0000</pubDate>
+    </item>
+    <item>
       <title>[devops] Expose only share links of a private service with caddy</title>
       <link>https://dataswamp.org/~solene/2026-10-21-caddy-forward-auth-public-share-links.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -1187,13 +1208,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Thu, 15 Oct 2026 09:07:04 +0000</pubDate>
     </item>
     <item>
-      <title>[practices] Mods of Production - Agentic Bricoleurs, Slopensource and the Decentralisation of Software</title>
-      <link>https://reincantamentox.substack.com/p/drop-58-mods-of-production</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gxchrx/mods_production_agentic_bricoleurs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/gxchrx</guid>
-      <pubDate>Thu, 15 Oct 2026 08:34:35 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Haxy on Haxy</title>
       <link>https://try.haxy.net/haxy:haxy</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bcaopz/haxy_on_haxy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -1263,13 +1277,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
 &lt;p&gt;&lt;a href="https://lobste.rs/s/rndct1/introducing_luxir"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/rndct1</guid>
       <pubDate>Tue, 22 Sep 2026 15:15:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[devops] Secure VMs for Kubernetes: Hardening Kata containers</title>
-      <link>https://srcreigh.ca/posts/auditable-kata/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yfz406/secure_vms_for_kubernetes_hardening_kata"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/yfz406</guid>
-      <pubDate>Sat, 19 Sep 2026 17:11:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
