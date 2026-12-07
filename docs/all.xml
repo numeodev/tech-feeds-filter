@@ -8,11 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:36:48 +0000</lastBuildDate>
+    <item>
+      <title>Ask HN: Is Facebook Marketplace Down?</title>
+      <link>https://news.ycombinator.com/item?id=50789612</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50789612'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50789612</guid>
+      <pubDate>Mon, 07 Dec 2026 00:49:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>IRS Identity Protection PIN System: Two month outage starting Nov 15 ("planned")</title>
+      <link>https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin</link>
+      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50788416'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50788416</guid>
+      <pubDate>Sun, 06 Dec 2026 22:17:01 +0000</pubDate>
+    </item>
     <item>
       <title>Were Nov outages insider companies updating cryptography?</title>
       <link>https://news.ycombinator.com/item?id=50782906</link>
-      <description>9 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50782906</guid>
       <pubDate>Sun, 06 Dec 2026 11:09:45 +0000</pubDate>
     </item>
@@ -618,27 +632,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rvvt6x/de_fanging_dangerous_triggers_github"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/rvvt6x</guid>
       <pubDate>Mon, 23 Nov 2026 03:02:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>USDA Confirms Cyberthreat on Loan Software Amid Widespread Systems Outages</title>
-      <link>https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/19/usda-loan-software-systems-face-amid</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50606261'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50606261</guid>
-      <pubDate>Mon, 23 Nov 2026 01:22:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS got hit by an outage too. You didn't hear about it</title>
-      <link>https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511</link>
-      <description>66 points, 6 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50603730'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50603730</guid>
-      <pubDate>Sun, 22 Nov 2026 20:50:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: CVE craziness – are you on a path to burnout?</title>
-      <link>https://news.ycombinator.com/item?id=50603705</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50603705'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50603705</guid>
-      <pubDate>Sun, 22 Nov 2026 20:47:18 +0000</pubDate>
     </item>
     <item>
       <title>[security] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced</title>
