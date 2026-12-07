@@ -8,25 +8,32 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:36:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:45:09 +0000</lastBuildDate>
     <item>
-      <title>Ask HN: Is Facebook Marketplace Down?</title>
-      <link>https://news.ycombinator.com/item?id=50789612</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50789612'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50789612</guid>
-      <pubDate>Mon, 07 Dec 2026 00:49:13 +0000</pubDate>
+      <title>[security] Yes, P-256 is probably cooked</title>
+      <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/vjmkx5</guid>
+      <pubDate>Mon, 07 Dec 2026 10:03:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] A Wave of Data Leaks in Japan Comes From a Single Marketing Tool</title>
+      <link>https://unseen-japan.com/karte-data-leak-japan-banks/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/w8bjt1/wave_data_leaks_japan_comes_from_single"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/w8bjt1</guid>
+      <pubDate>Mon, 07 Dec 2026 08:44:45 +0000</pubDate>
     </item>
     <item>
       <title>IRS Identity Protection PIN System: Two month outage starting Nov 15 ("planned")</title>
       <link>https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin</link>
-      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50788416'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>7 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50788416'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50788416</guid>
       <pubDate>Sun, 06 Dec 2026 22:17:01 +0000</pubDate>
     </item>
     <item>
       <title>Were Nov outages insider companies updating cryptography?</title>
       <link>https://news.ycombinator.com/item?id=50782906</link>
-      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>13 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50782906</guid>
       <pubDate>Sun, 06 Dec 2026 11:09:45 +0000</pubDate>
     </item>
@@ -620,13 +627,6 @@
       <pubDate>Mon, 23 Nov 2026 07:46:17 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft 365 Outage – Post Incident Report [pdf]</title>
-      <link>https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50608303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50608303</guid>
-      <pubDate>Mon, 23 Nov 2026 06:47:54 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] De-fanging dangerous triggers in GitHub Actions across an organization</title>
       <link>https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rvvt6x/de_fanging_dangerous_triggers_github"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -726,13 +726,6 @@
       <pubDate>Thu, 19 Nov 2026 13:07:34 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Ruby2Shell (GHSA-34m4-m9fh-gqp5)</title>
-      <link>https://verialabs.com/ruby2shell/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/usdf7t/ruby2shell_ghsa_34m4_m9fh_gqp5"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/usdf7t</guid>
-      <pubDate>Thu, 19 Nov 2026 10:50:28 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Validating a High-Performance Cloud Object Store with Lightweight Formal Methods</title>
       <link>https://dl.acm.org/doi/10.1145/3830418.3843899</link>
       <description>&lt;p&gt;Abstract: We report on our experience validating S3 Express One Zone, a high-performance Amazon S3 storage class launched in November 2023. We focused on its distributed metadata index, which implements a hierarchical namespace using distributed transactions. We check strong consistency and durability under crashes, network delays, and timeouts. Building on our prior work on lightweight formal methods, we combined executable reference models with property-based testing and stateless model checking. Applying these techniques to a production distributed system required three new techniques: a white-box approach to checking serializability; compositional validation of the data and control planes; and long-running canaries that use reference models to check correctness across deployments. We extended Shuttle, our open-source stateless checker, to support a production async Rust runtime and failure injection, including cancelled operations and timeouts. Our main finding is that this approach is sustainable at engineering scale. After launch, the engineering team took ownership of models and test infrastructure, increasing its share of validation commits from 41% to 84% and independently extending the models for conditional writes, object append, and atomic rename, with little involvement from the formal methods team.&lt;/p&gt;
@@ -753,13 +746,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/akg5in/traffic_mix_matters"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/akg5in</guid>
       <pubDate>Thu, 19 Nov 2026 07:33:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Incidents in the news</title>
-      <link>https://surfingcomplexity.blog/2026/11/18/incidents-in-the-news/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gpqw7o/incidents_news"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/gpqw7o</guid>
-      <pubDate>Thu, 19 Nov 2026 01:45:23 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Windows 11 collects data on which coding agents and dev tools you use</title>
