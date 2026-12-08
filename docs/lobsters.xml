@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:29:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:48:08 +0000</lastBuildDate>
     <item>
-      <title>[security] Practical recommendations from the NSA cryptography advisory</title>
-      <link>https://hashman.ca/nsa-advisory/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/htwgu1/practical_recommendations_from_nsa"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/htwgu1</guid>
-      <pubDate>Tue, 08 Dec 2026 04:37:20 +0000</pubDate>
+      <title>[distributed] Incident Report: Ingestion Outage</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/trcolx/incident_report_ingestion_outage"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/trcolx</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:19 +0000</pubDate>
     </item>
     <item>
       <title>[security] Finding a zero-day RCE in Zoom's custom video codec</title>
@@ -64,13 +64,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/umppdv/economics_be_damned"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/umppdv</guid>
       <pubDate>Mon, 07 Dec 2026 11:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Yes, P-256 is probably cooked</title>
-      <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/vjmkx5</guid>
-      <pubDate>Mon, 07 Dec 2026 10:03:24 +0000</pubDate>
     </item>
     <item>
       <title>[security] A Wave of Data Leaks in Japan Comes From a Single Marketing Tool</title>
@@ -317,6 +310,20 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zorlwr/on_self_healing_code_obvious_issue_2023"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/zorlwr</guid>
       <pubDate>Mon, 23 Nov 2026 07:46:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] De-fanging dangerous triggers in GitHub Actions across an organization</title>
+      <link>https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rvvt6x/de_fanging_dangerous_triggers_github"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/rvvt6x</guid>
+      <pubDate>Mon, 23 Nov 2026 03:02:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced</title>
+      <link>https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/32rhzb/researcher_plants_2m_canaries_into_ai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/32rhzb</guid>
+      <pubDate>Sun, 22 Nov 2026 02:03:46 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] TODOs JJ Style</title>
@@ -729,13 +736,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hq3tu8/railway_preliminary_report_oct_21st"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/hq3tu8</guid>
       <pubDate>Fri, 23 Oct 2026 18:35:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] UUIDv7 doesn't have the properties you think it does</title>
-      <link>https://alexsci.com/blog/uuidv7-is-weird/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kcyzco/uuidv7_doesn_t_have_properties_you_think"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/kcyzco</guid>
-      <pubDate>Fri, 23 Oct 2026 01:22:17 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Expose only share links of a private service with caddy</title>

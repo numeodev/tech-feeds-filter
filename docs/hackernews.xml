@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:29:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:48:07 +0000</lastBuildDate>
+    <item>
+      <title>Ask HN: Is anyone else concerned about online banking these days?</title>
+      <link>https://news.ycombinator.com/item?id=50814968</link>
+      <description>1 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50814968'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50814968</guid>
+      <pubDate>Tue, 08 Dec 2026 21:37:21 +0000</pubDate>
+    </item>
     <item>
       <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
       <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>262 points, 140 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>347 points, 221 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
@@ -26,7 +33,7 @@
     <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
       <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <description>7 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>8 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50799664</guid>
       <pubDate>Mon, 07 Dec 2026 19:49:56 +0000</pubDate>
     </item>
@@ -220,13 +227,6 @@
       <pubDate>Mon, 30 Nov 2026 23:15:21 +0000</pubDate>
     </item>
     <item>
-      <title>Update: Google Antigravity ACP "custom-agent" reverts 4x price increase</title>
-      <link>https://news.ycombinator.com/item?id=50706920</link>
-      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706920'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50706920</guid>
-      <pubDate>Mon, 30 Nov 2026 21:45:55 +0000</pubDate>
-    </item>
-    <item>
       <title>Show HN: PrepHabit – fact-checked log of cyberattacks, outages, AI disruptions</title>
       <link>https://prephabit.com/whats-happening</link>
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706193'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -358,20 +358,6 @@
       <description>4 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50636667'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50636667</guid>
       <pubDate>Wed, 25 Nov 2026 00:05:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft declares 'Code Red' after historic outage, internal memos show</title>
-      <link>https://www.ctvnews.ca/sci-tech/article/microsoft-declares-code-red-after-historic-outage-internal-memos-show-reuters-exclusive/</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50633414'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50633414</guid>
-      <pubDate>Tue, 24 Nov 2026 19:40:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft declares 'Code Red' after historic outage, internal memos show</title>
-      <link>https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/</link>
-      <description>260 points, 246 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50631157</guid>
-      <pubDate>Tue, 24 Nov 2026 17:07:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
