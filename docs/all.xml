@@ -8,7 +8,77 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:11:03 +0000</lastBuildDate>
+    <item>
+      <title>[security] Is 256-bit ECC broken? A running timeline with notes and commentary</title>
+      <link>https://christophetd.fr/cryptopocalypse/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/1byfgo/is_256_bit_ecc_broken_running_timeline"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/1byfgo</guid>
+      <pubDate>Mon, 07 Dec 2026 23:46:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>&gt;24 Hour outage on Granicus (US Gov websites, esp municpal)</title>
+      <link>https://status.granicus.com</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50802133'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50802133</guid>
+      <pubDate>Mon, 07 Dec 2026 23:26:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Unprivileged Linux TCP port hijack (CVE-2026-143532)</title>
+      <link>https://agus.red/writeups/tcp-port-hijack/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/cwtdvk</guid>
+      <pubDate>Mon, 07 Dec 2026 22:03:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies</title>
+      <link>https://arxiv.org/abs/2612.07426</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/9m3mpu</guid>
+      <pubDate>Mon, 07 Dec 2026 21:41:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <description>7 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50799664</guid>
+      <pubDate>Mon, 07 Dec 2026 19:49:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent Batch – Cut coding-agent multi-file refactor tokens with rollback</title>
+      <link>https://github.com/nick353/agent-batch-skill</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50797878'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50797878</guid>
+      <pubDate>Mon, 07 Dec 2026 17:29:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Security incident follow-up</title>
+      <link>https://hex.pm/blog/security-incident-follow-up</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kyajp0/security_incident_follow_up"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/kyajp0</guid>
+      <pubDate>Mon, 07 Dec 2026 16:25:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] Document Everything</title>
+      <link>https://gracefulliberty.com/articles/document-everything/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y9vqdq/document_everything"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/y9vqdq</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] How I Found an RCE on www.google.com</title>
+      <link>https://simonkoeck.com/writeups/google-formbox-django-template-rce</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/nfuztb</guid>
+      <pubDate>Mon, 07 Dec 2026 11:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] Economics be damned</title>
+      <link>https://blog.happyfellow.dev/economics-be-damned/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/umppdv/economics_be_damned"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/umppdv</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:16 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Yes, P-256 is probably cooked</title>
       <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
@@ -585,13 +655,6 @@
       <pubDate>Mon, 23 Nov 2026 20:57:00 +0000</pubDate>
     </item>
     <item>
-      <title>US intelligence chief predicts more tech outages as systems undergo upgrades</title>
-      <link>https://www.reuters.com/business/finance/us-intelligence-chief-predicts-more-tech-outages-systems-undergo-upgrades-2026-11-22/</link>
-      <description>11 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50617510'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50617510</guid>
-      <pubDate>Mon, 23 Nov 2026 19:18:35 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Sneakernet</title>
       <link>https://sneakernet.eu/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pdecff/sneakernet"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -604,13 +667,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gtc9rg/held_together_by_spare_time_reviving_wiki"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gtc9rg</guid>
       <pubDate>Mon, 23 Nov 2026 15:16:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>What the IT Outage Cluster Reveals</title>
-      <link>https://spectrum.ieee.org/it-outage</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50610755'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50610755</guid>
-      <pubDate>Mon, 23 Nov 2026 12:30:04 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Quality IMAP, Part 2: Mailbox Concurrency</title>
@@ -634,28 +690,6 @@
       <pubDate>Mon, 23 Nov 2026 03:02:13 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced</title>
-      <link>https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/32rhzb/researcher_plants_2m_canaries_into_ai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/32rhzb</guid>
-      <pubDate>Sun, 22 Nov 2026 02:03:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] GhostScript CVE 2026-125396: "Upload2Shell"</title>
-      <link>https://pwn.ai/upload2shell/research.html</link>
-      <description>&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/cve-2026-125396" rel="ugc"&gt;Here's the NVD page for the CVE with some additional useful context&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/n5i1ds/ghostscript_cve_2026_125396"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/n5i1ds</guid>
-      <pubDate>Sun, 22 Nov 2026 00:52:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] How 2 Security Research (MLG)</title>
-      <link>https://www.youtube.com/watch?v=dXQ_9WN6KLQ</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/emymet/how_2_security_research_mlg"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/emymet</guid>
-      <pubDate>Sat, 21 Nov 2026 16:57:15 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] TODOs JJ Style</title>
       <link>https://bwc9876.dev/blog/jj_todo/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qxzs4y/todos_jj_style"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -670,25 +704,11 @@
       <pubDate>Sat, 21 Nov 2026 12:22:47 +0000</pubDate>
     </item>
     <item>
-      <title>[security] GnuPG Security Advisory for GPGME (T8557,CVE-2026-129975)</title>
-      <link>https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vxokkj/gnupg_security_advisory_for_gpgme_t8557"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/vxokkj</guid>
-      <pubDate>Sat, 21 Nov 2026 10:09:19 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Scaling Git horizontally: how we moved beyond Multi-Raft</title>
       <link>https://enroute.sh/blog/scaling-horizontally-how-we-moved-beyond-multi-raft</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/79x708/scaling_git_horizontally_how_we_moved"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/79x708</guid>
       <pubDate>Sat, 21 Nov 2026 04:14:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Crafting Targeted MP4 Fuzzers</title>
-      <link>https://atredis.com/blog/2026/11/16/crafting-targeted-mp4-fuzzers/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yd2dkh/crafting_targeted_mp4_fuzzers"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/yd2dkh</guid>
-      <pubDate>Fri, 20 Nov 2026 10:52:02 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Announcing jj-musubi: live sync for Jujutsu</title>
@@ -1122,20 +1142,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nuepys/what_requirements_don_t_you_have"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/nuepys</guid>
       <pubDate>Mon, 19 Oct 2026 02:59:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] Speeding up code review with `small-change`</title>
-      <link>https://lethain.com/small-changes/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/opyxtm/speeding_up_code_review_with_small_change"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/opyxtm</guid>
-      <pubDate>Mon, 19 Oct 2026 00:38:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] Developing for Debugging (2025)</title>
-      <link>https://www.davepacheco.net/blog/2025/developing-for-debugging-dns-propagation/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/a0og2j/developing_for_debugging_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/a0og2j</guid>
-      <pubDate>Sat, 17 Oct 2026 07:21:14 +0000</pubDate>
     </item>
     <item>
       <title>[devops] My self-hosted infrastructure with Incus OS</title>
