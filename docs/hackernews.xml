@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:11:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:29:03 +0000</lastBuildDate>
+    <item>
+      <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
+      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+      <description>262 points, 140 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
+      <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
+    </item>
     <item>
       <title>&gt;24 Hour outage on Granicus (US Gov websites, esp municpal)</title>
       <link>https://status.granicus.com</link>
@@ -40,7 +47,7 @@
     <item>
       <title>Were Nov outages insider companies updating cryptography?</title>
       <link>https://news.ycombinator.com/item?id=50782906</link>
-      <description>13 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>14 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50782906</guid>
       <pubDate>Sun, 06 Dec 2026 11:09:45 +0000</pubDate>
     </item>
@@ -365,20 +372,6 @@
       <description>260 points, 246 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50631157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50631157</guid>
       <pubDate>Tue, 24 Nov 2026 17:07:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why are so many services using email magic links for login?</title>
-      <link>https://news.ycombinator.com/item?id=50625996</link>
-      <description>21 points, 23 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50625996'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50625996</guid>
-      <pubDate>Tue, 24 Nov 2026 09:53:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Gal – local-first agent runtime with per-call permissions and rollback</title>
-      <link>https://agent-home.ai/index.html</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50621748'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50621748</guid>
-      <pubDate>Tue, 24 Nov 2026 00:31:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

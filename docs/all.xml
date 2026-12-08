@@ -8,13 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:11:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:29:04 +0000</lastBuildDate>
     <item>
-      <title>[security] Is 256-bit ECC broken? A running timeline with notes and commentary</title>
-      <link>https://christophetd.fr/cryptopocalypse/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/1byfgo/is_256_bit_ecc_broken_running_timeline"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/1byfgo</guid>
-      <pubDate>Mon, 07 Dec 2026 23:46:18 +0000</pubDate>
+      <title>[security] Practical recommendations from the NSA cryptography advisory</title>
+      <link>https://hashman.ca/nsa-advisory/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/htwgu1/practical_recommendations_from_nsa"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/htwgu1</guid>
+      <pubDate>Tue, 08 Dec 2026 04:37:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
+      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+      <description>262 points, 140 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
+      <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Finding a zero-day RCE in Zoom's custom video codec</title>
+      <link>https://mrbruh.com/zoom/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/8fy0mt</guid>
+      <pubDate>Tue, 08 Dec 2026 01:29:41 +0000</pubDate>
     </item>
     <item>
       <title>&gt;24 Hour outage on Granicus (US Gov websites, esp municpal)</title>
@@ -103,7 +117,7 @@
     <item>
       <title>Were Nov outages insider companies updating cryptography?</title>
       <link>https://news.ycombinator.com/item?id=50782906</link>
-      <description>13 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>14 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50782906</guid>
       <pubDate>Sun, 06 Dec 2026 11:09:45 +0000</pubDate>
     </item>
@@ -634,20 +648,6 @@
       <pubDate>Tue, 24 Nov 2026 14:06:14 +0000</pubDate>
     </item>
     <item>
-      <title>Why are so many services using email magic links for login?</title>
-      <link>https://news.ycombinator.com/item?id=50625996</link>
-      <description>21 points, 23 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50625996'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50625996</guid>
-      <pubDate>Tue, 24 Nov 2026 09:53:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Gal – local-first agent runtime with per-call permissions and rollback</title>
-      <link>https://agent-home.ai/index.html</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50621748'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50621748</guid>
-      <pubDate>Tue, 24 Nov 2026 00:31:31 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] Bluetooth2Shell: One tap of pairing is all it takes</title>
       <link>https://bluetooth2shell.com/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ik6f4o/bluetooth2shell_one_tap_pairing_is_all_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -681,13 +681,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zorlwr/on_self_healing_code_obvious_issue_2023"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/zorlwr</guid>
       <pubDate>Mon, 23 Nov 2026 07:46:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] De-fanging dangerous triggers in GitHub Actions across an organization</title>
-      <link>https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rvvt6x/de_fanging_dangerous_triggers_github"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/rvvt6x</guid>
-      <pubDate>Mon, 23 Nov 2026 03:02:13 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] TODOs JJ Style</title>
