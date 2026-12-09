@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:56:00 +0000</lastBuildDate>
+    <item>
+      <title>[security] Why UUIDs won't protect your secrets</title>
+      <link>https://alexsci.com/blog/uuids-and-idor/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ficuzz</guid>
+      <pubDate>Wed, 09 Dec 2026 22:17:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] What type of UUID should I use? (2025)</title>
+      <link>https://owl.billpg.com/what-type-of-uuid-should-i-use/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qvajns</guid>
+      <pubDate>Wed, 09 Dec 2026 22:11:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Et tu .NET?</title>
+      <link>https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uq89wc/et_tu_net"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/uq89wc</guid>
+      <pubDate>Wed, 09 Dec 2026 20:45:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] What is your personal infosec setup?</title>
+      <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
+      <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/l9iu1f</guid>
+      <pubDate>Wed, 09 Dec 2026 10:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] NemesIIS: The Path to RCE in Microsoft IIS</title>
+      <link>https://www.slcyber.io/research/nemesiis-writeup</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/dqqbh4</guid>
+      <pubDate>Wed, 09 Dec 2026 08:15:30 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] Incident Report: Ingestion Outage</title>
       <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
@@ -277,13 +312,6 @@
       <pubDate>Tue, 24 Nov 2026 14:06:14 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Bluetooth2Shell: One tap of pairing is all it takes</title>
-      <link>https://bluetooth2shell.com/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ik6f4o/bluetooth2shell_one_tap_pairing_is_all_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ik6f4o</guid>
-      <pubDate>Mon, 23 Nov 2026 20:57:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Sneakernet</title>
       <link>https://sneakernet.eu/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pdecff/sneakernet"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -303,27 +331,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lnpwpu/quality_imap_part_2_mailbox_concurrency"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/lnpwpu</guid>
       <pubDate>Mon, 23 Nov 2026 11:05:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] On self-healing code and the obvious issue (2023)</title>
-      <link>https://gynvael.coldwind.pl/?id=766</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zorlwr/on_self_healing_code_obvious_issue_2023"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/zorlwr</guid>
-      <pubDate>Mon, 23 Nov 2026 07:46:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] De-fanging dangerous triggers in GitHub Actions across an organization</title>
-      <link>https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rvvt6x/de_fanging_dangerous_triggers_github"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/rvvt6x</guid>
-      <pubDate>Mon, 23 Nov 2026 03:02:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced</title>
-      <link>https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/32rhzb/researcher_plants_2m_canaries_into_ai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/32rhzb</guid>
-      <pubDate>Sun, 22 Nov 2026 02:03:46 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] TODOs JJ Style</title>
@@ -714,14 +721,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/x1s5oq/ai_skills_are_worthless_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/x1s5oq</guid>
       <pubDate>Mon, 26 Oct 2026 00:23:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] A vision for a next-generation timeline</title>
-      <link>https://media.ccc.de/v/matrix-conference-2026-99070-a-vision-for-a-next-generation-timeline</link>
-      <description>&lt;p&gt;Slides: &lt;a href="https://cfp.2026.matrix.org/media/matrix-conference-2026/submissions/WRGTRX/resources/sli_ZZVyXQu.pdf" rel="ugc"&gt;https://cfp.2026.matrix.org/media/matrix-conference-2026/submissions/WRGTRX/resources/sli_ZZVyXQu.pdf&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/jdczl6/vision_for_next_generation_timeline"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/jdczl6</guid>
-      <pubDate>Sun, 25 Oct 2026 15:03:10 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The Polyglot's Dilemma: Conformance Testing a Dozen Specs in as Many Languages</title>

@@ -8,7 +8,49 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:20:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:55:59 +0000</lastBuildDate>
+    <item>
+      <title>Incident Ingestion Outage</title>
+      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50828031'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50828031</guid>
+      <pubDate>Wed, 09 Dec 2026 20:03:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Causal Analysis based on System Theory (akin to root cause analysis)</title>
+      <link>https://causal-analysis-based-on-system-theory.github.io/en-001/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50827568'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50827568</guid>
+      <pubDate>Wed, 09 Dec 2026 19:33:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Americans locked out of retirement accounts as major 401(k) provider long outage</title>
+      <link>https://finance.yahoo.com/markets/options/articles/americans-locked-retirement-accounts-major-114152419.html</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50824697'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50824697</guid>
+      <pubDate>Wed, 09 Dec 2026 16:28:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Advent of Outages, fix one broken system a day in the browser</title>
+      <link>https://petalformllc.com/apps/infrasim/advent/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50822352'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50822352</guid>
+      <pubDate>Wed, 09 Dec 2026 13:31:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: How concerned should we actually be?</title>
+      <link>https://news.ycombinator.com/item?id=50822157</link>
+      <description>2 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50822157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50822157</guid>
+      <pubDate>Wed, 09 Dec 2026 13:10:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Australia Bank internet banking outage</title>
+      <link>https://www.nab.com.au/help-support/service-disruption</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50819983'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50819983</guid>
+      <pubDate>Wed, 09 Dec 2026 08:17:53 +0000</pubDate>
+    </item>
     <item>
       <title>Ask HN: Is anyone else concerned about online banking these days?</title>
       <link>https://news.ycombinator.com/item?id=50814968</link>
@@ -19,7 +61,7 @@
     <item>
       <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
       <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>353 points, 223 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>358 points, 227 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
@@ -33,7 +75,7 @@
     <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
       <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <description>8 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>9 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50799664</guid>
       <pubDate>Mon, 07 Dec 2026 19:49:56 +0000</pubDate>
     </item>
@@ -309,27 +351,6 @@
       <description>13 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50651786'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50651786</guid>
       <pubDate>Thu, 26 Nov 2026 05:23:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Allstate suffers multi-day tech outage ahead of Thanksgiving</title>
-      <link>https://finance.yahoo.com/technology/articles/allstate-suffers-multi-day-tech-150837653.html</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50646430'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50646430</guid>
-      <pubDate>Wed, 25 Nov 2026 19:38:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>When Downdetector Warns of an Outage, Some Hear It Crying Wolf</title>
-      <link>https://www.nytimes.com/2026/11/19/technology/downdetector-tech-outages-microsoft-chase-apple.html</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50645854'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50645854</guid>
-      <pubDate>Wed, 25 Nov 2026 18:46:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Coldcard Seed-Generation Incident: Postmortem [pdf]</title>
-      <link>https://blog.coinkite.com/reports/coldcard-seed-generation-incident-postmortem-2026-11-23.pdf</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50642315'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50642315</guid>
-      <pubDate>Wed, 25 Nov 2026 13:52:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
