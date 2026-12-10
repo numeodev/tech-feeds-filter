@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:56:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:58:49 +0000</lastBuildDate>
+    <item>
+      <title>Is Outlook down? Microsoft reports Outlook outage, email errors</title>
+      <link>https://mashable.com/tech/microsoft-outlook-outage-dec-9</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50835135'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50835135</guid>
+      <pubDate>Thu, 10 Dec 2026 08:09:41 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Why UUIDs won't protect your secrets</title>
       <link>https://alexsci.com/blog/uuids-and-idor/</link>
@@ -89,7 +96,7 @@
     <item>
       <title>Ask HN: Is anyone else concerned about online banking these days?</title>
       <link>https://news.ycombinator.com/item?id=50814968</link>
-      <description>2 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50814968'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50814968'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50814968</guid>
       <pubDate>Tue, 08 Dec 2026 21:37:21 +0000</pubDate>
     </item>
@@ -604,20 +611,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3lkriu/ansible_fails_waiting_for_privilege"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/3lkriu</guid>
       <pubDate>Thu, 26 Nov 2026 09:45:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft declared "code red", fews days after their outage</title>
-      <link>https://finance.yahoo.com/markets/article/microsoft-declares-a-code-red-in-the-middle-of-a-patchpocalypse-193740712.html</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50652288'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50652288</guid>
-      <pubDate>Thu, 26 Nov 2026 06:51:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>EFF: Outage Chaos: When Tech Is Too Big to Fail</title>
-      <link>https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail</link>
-      <description>13 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50651786'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50651786</guid>
-      <pubDate>Thu, 26 Nov 2026 05:23:48 +0000</pubDate>
     </item>
     <item>
       <title>[security] Slow Ubuntu security response times</title>
