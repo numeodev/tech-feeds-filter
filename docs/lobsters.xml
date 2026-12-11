@@ -8,7 +8,70 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:10:50 +0000</lastBuildDate>
+    <item>
+      <title>[security] GitLab Pushes a Prompt Injection to Every Instance</title>
+      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ujrfur</guid>
+      <pubDate>Fri, 11 Dec 2026 04:04:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Blue Collar Security in the Quantum Age</title>
+      <link>https://fly.io/blog/post-quantum-blue-collar-security/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pbjnym/blue_collar_security_quantum_age"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/pbjnym</guid>
+      <pubDate>Thu, 10 Dec 2026 22:56:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] The More Dependencies, the Better</title>
+      <link>https://home.expurple.me/posts/the-more-dependencies-the-better/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/6iac9q/more_dependencies_better"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/6iac9q</guid>
+      <pubDate>Thu, 10 Dec 2026 21:06:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems</title>
+      <link>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/bxl8wi</guid>
+      <pubDate>Thu, 10 Dec 2026 19:51:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] Load shedding: how we protect ingestion from one customer</title>
+      <link>https://www.honeybadger.io/blog/load-shedding/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/nd3xs1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:17:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] CertCheck: Firefox extension to quickly identify websites using ECC P-256</title>
+      <link>https://addons.mozilla.org/en-US/firefox/addon/certchecker/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/eed84d</guid>
+      <pubDate>Thu, 10 Dec 2026 16:16:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod</title>
+      <link>https://lava.security/blog/runpod-security-vulnerability</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/cuvqr5</guid>
+      <pubDate>Thu, 10 Dec 2026 15:22:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Unpatched critical vulnerabilities in orjson</title>
+      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ovxbaa</guid>
+      <pubDate>Thu, 10 Dec 2026 15:16:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] libexpat and Sorona.xyz are not on the same team</title>
+      <link>https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/dybvkn</guid>
+      <pubDate>Thu, 10 Dec 2026 13:45:45 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Why UUIDs won't protect your secrets</title>
       <link>https://alexsci.com/blog/uuids-and-idor/</link>
@@ -192,18 +255,29 @@
       <pubDate>Tue, 01 Dec 2026 14:56:05 +0000</pubDate>
     </item>
     <item>
+      <title>[security] Advent of CVE - 24 daily security puzzles on a 100% static site</title>
+      <link>https://adventofcve.com/</link>
+      <description>&lt;p&gt;I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24.&lt;/p&gt;
+&lt;p&gt;Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (runc, Kubernetes, etc.), AI infrastructure (Ollama, model proxies), and "Signal vs. Noise" (real-world scanner triage like enterprise RPM backports or unreachable kernel modules). Day 00 (Warm-Up) and Day 01 (Shellshock) are live now.&lt;/p&gt;
+&lt;p&gt;A few design choices I wanted to share:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;100% static (Vite + TypeScript + vanilla CSS) on GitHub Pages with no backend, no login, and no public leaderboard. Progress lives in localStorage on the honor system (with export/import).&lt;/li&gt;
+&lt;li&gt;To avoid leaking future doors or plaintext answers in a public repo, upcoming YAML definitions live in a private content repo checked out by a daily GitHub Actions cron (00:07 UTC + backup at 00:37 UTC). Only days &amp;lt;= today (UTC) are bundled.&lt;/li&gt;
+&lt;li&gt;At build time, answers are stripped into salted SHA-256 verification hashes, multiple-choice options are deterministically shuffled, Part 2 is AES-256-GCM encrypted using a key derived from Part 1's answer, and the Debrief is encrypted using Part 2's answer (decrypted client-side via WebCrypto). Obviously a determined person can still brute-force a small choice space in DevTools, hence the honor system, but it prevents casual spoilers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Source (with Day 00 as a local working example): &lt;a href="https://github.com/e-minguez/advent-of-cve" rel="ugc"&gt;https://github.com/e-minguez/advent-of-cve&lt;/a&gt;
+Hack Week project page: &lt;a href="https://hackweek.opensuse.org/26/projects/advent-of-cve" rel="ugc"&gt;https://hackweek.opensuse.org/26/projects/advent-of-cve&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Transparency note: I built this iteratively with AI tooling (Gemini 4 Neon and Claude Opus 5.5) during Hack Week, and I plan to keep polishing the UX and adding doors throughout the week. Feedback, bug reports, or favorite CVE ideas are very welcome!&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/zlooiq/advent_cve_24_daily_security_puzzles_on"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/zlooiq</guid>
+      <pubDate>Tue, 01 Dec 2026 09:14:30 +0000</pubDate>
+    </item>
+    <item>
       <title>[security] usb2shell: Root on Linux from a USB Plug-In</title>
       <link>https://www.usb2shell.com/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/mwpze1</guid>
       <pubDate>Mon, 30 Nov 2026 17:34:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] How Immutable is Your Immutable Root of Trust?</title>
-      <link>https://danielmangum.com/posts/how-immutable-rot/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/f3putv</guid>
-      <pubDate>Mon, 30 Nov 2026 17:21:22 +0000</pubDate>
     </item>
     <item>
       <title>[distributed, practices] If you want failover to work, use it often</title>
@@ -225,21 +299,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/eri4yk</guid>
       <pubDate>Sun, 29 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Memory Tagging Extension (MTE) exploit mitigation for Mastodon</title>
-      <link>https://yawn.net/blog/mte-for-mastodon/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/r2bzy3</guid>
-      <pubDate>Sat, 28 Nov 2026 19:57:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers</title>
-      <link>https://orcaresist.org/index.html</link>
-      <description>&lt;p&gt;A platform set up by former members of No Tech for Apartheid EU, where workers in tech can disclose relevant information about their companies' complicity in militarization, genocide, violation of human rights, and privacy violation of citizens.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/8slbeg</guid>
-      <pubDate>Sat, 28 Nov 2026 19:03:30 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Spotify September Outage: What we learnt</title>
@@ -275,41 +334,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3lkriu/ansible_fails_waiting_for_privilege"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/3lkriu</guid>
       <pubDate>Thu, 26 Nov 2026 09:45:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Slow Ubuntu security response times</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/11/25/9</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wzlzlh/slow_ubuntu_security_response_times"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/wzlzlh</guid>
-      <pubDate>Wed, 25 Nov 2026 20:10:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Update on a security incident involving 1Password’s backend systems</title>
-      <link>https://1password.com/blog/update-on-nov-2026-security-incident</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/aulbi2/update_on_security_incident_involving"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/aulbi2</guid>
-      <pubDate>Wed, 25 Nov 2026 17:43:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Taking over US Treasury subdomains for $3 each</title>
-      <link>https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ogxwpi/taking_over_us_treasury_subdomains_for_3"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ogxwpi</guid>
-      <pubDate>Wed, 25 Nov 2026 10:27:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] From formal verification to bug-finding in CHERIoT</title>
-      <link>https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/khb1yv</guid>
-      <pubDate>Tue, 24 Nov 2026 23:52:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] iTerm2 Arbitrary Command Execution via Kitty Image Protocol APC Response Injection</title>
-      <link>https://ii4gsp.github.io/iterm2-rce/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/j66n8x/iterm2_arbitrary_command_execution_via"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/j66n8x</guid>
-      <pubDate>Tue, 24 Nov 2026 14:06:14 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Sneakernet</title>
@@ -667,7 +691,7 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Sat, 31 Oct 2026 16:29:45 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed, vcs] The federated code forge</title>
+      <title>[vcs] The federated code forge</title>
       <link>https://tangled.org/blog/forge/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ukj8mm/federated_code_forge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ukj8mm</guid>
@@ -763,13 +787,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/17bp4z/your_ai_agent_fixed_bug_what_else_did_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/17bp4z</guid>
       <pubDate>Wed, 21 Oct 2026 16:07:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] What requirements don't you have?</title>
-      <link>https://www.seangoedecke.com/what-requirements-dont-you-have/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nuepys/what_requirements_don_t_you_have"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/nuepys</guid>
-      <pubDate>Mon, 19 Oct 2026 02:59:07 +0000</pubDate>
     </item>
     <item>
       <title>[devops] My self-hosted infrastructure with Incus OS</title>

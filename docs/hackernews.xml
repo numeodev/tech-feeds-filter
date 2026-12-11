@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:58:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:10:49 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)</title>
+      <link>https://modakmmo.com/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50847903'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50847903</guid>
+      <pubDate>Fri, 11 Dec 2026 02:48:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Allstate's website glitch follows major tech outage</title>
+      <link>https://www.chicagobusiness.com/news/ccb-allstate-website-offline-20261210/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50846279'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50846279</guid>
+      <pubDate>Thu, 10 Dec 2026 23:30:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mercury.com money movement outage (day 3)</title>
+      <link>https://status.mercury.com</link>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50843366'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50843366</guid>
+      <pubDate>Thu, 10 Dec 2026 19:52:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub – Dec 10th 2026 outage</title>
+      <link>https://news.ycombinator.com/item?id=50839855</link>
+      <description>20 points, 12 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50839855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50839855</guid>
+      <pubDate>Thu, 10 Dec 2026 15:50:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>SSH-tx: change sshd and firewall rules over SSH with server-side auto-rollback</title>
+      <link>https://github.com/manassesbinga/ssh-tx</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50836812'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50836812</guid>
+      <pubDate>Thu, 10 Dec 2026 11:37:06 +0000</pubDate>
+    </item>
     <item>
       <title>Is Outlook down? Microsoft reports Outlook outage, email errors</title>
       <link>https://mashable.com/tech/microsoft-outlook-outage-dec-9</link>
@@ -68,7 +103,7 @@
     <item>
       <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
       <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>358 points, 227 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>360 points, 228 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
