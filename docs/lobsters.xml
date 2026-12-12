@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:35:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:37:13 +0000</lastBuildDate>
+    <item>
+      <title>[practices] From MLIR Primitives to LLVM Commit Access</title>
+      <link>https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/n3tafo</guid>
+      <pubDate>Sat, 12 Dec 2026 06:14:37 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Sony's Camera BootROM Backdoor</title>
       <link>https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html</link>
@@ -734,13 +741,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/x1s5oq/ai_skills_are_worthless_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/x1s5oq</guid>
       <pubDate>Mon, 26 Oct 2026 00:23:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] The Polyglot's Dilemma: Conformance Testing a Dozen Specs in as Many Languages</title>
-      <link>https://emptysqua.re/blog/polyglots-dilemma/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gzpdsk/polyglot_s_dilemma_conformance_testing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/gzpdsk</guid>
-      <pubDate>Sat, 24 Oct 2026 16:59:53 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Preliminary Report: Oct 21st Security Incident</title>

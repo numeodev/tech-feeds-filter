@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:35:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:37:13 +0000</lastBuildDate>
+    <item>
+      <title>[practices] From MLIR Primitives to LLVM Commit Access</title>
+      <link>https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/n3tafo</guid>
+      <pubDate>Sat, 12 Dec 2026 06:14:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Companies disclose 401(k) disruptions as Principal Financial outage drags on</title>
+      <link>https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/</link>
+      <description>7 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50861280'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50861280</guid>
+      <pubDate>Sat, 12 Dec 2026 00:37:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>ExamSoft cyber incident and exam platform outage</title>
+      <link>https://dysruptionhub.com/incidents/profiles/examsoft-2026-01/</link>
+      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50859782'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50859782</guid>
+      <pubDate>Fri, 11 Dec 2026 21:50:57 +0000</pubDate>
+    </item>
     <item>
       <title>FCC Amateur Radio License Processing Outage</title>
       <link>https://www.arrl.org/news/fcc-amateur-radio-license-processing-delays</link>
@@ -243,7 +264,7 @@
     <item>
       <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
       <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>360 points, 228 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>361 points, 228 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
@@ -1098,13 +1119,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/x1s5oq/ai_skills_are_worthless_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/x1s5oq</guid>
       <pubDate>Mon, 26 Oct 2026 00:23:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] The Polyglot's Dilemma: Conformance Testing a Dozen Specs in as Many Languages</title>
-      <link>https://emptysqua.re/blog/polyglots-dilemma/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gzpdsk/polyglot_s_dilemma_conformance_testing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/gzpdsk</guid>
-      <pubDate>Sat, 24 Oct 2026 16:59:53 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Preliminary Report: Oct 21st Security Incident</title>
