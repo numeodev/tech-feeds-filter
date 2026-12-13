@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:33:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:39:36 +0000</lastBuildDate>
+    <item>
+      <title>[security] MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/jcu79h</guid>
+      <pubDate>Sun, 13 Dec 2026 07:51:39 +0000</pubDate>
+    </item>
     <item>
       <title>[security] SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</title>
       <link>https://subjective.work/blog/saenguine/en.html</link>
@@ -246,13 +253,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/mvjmqo</guid>
       <pubDate>Wed, 02 Dec 2026 22:25:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ysw16u</guid>
-      <pubDate>Wed, 02 Dec 2026 16:29:47 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Continuwuity v26.11.0</title>

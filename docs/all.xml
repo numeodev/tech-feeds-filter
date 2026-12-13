@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:33:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:39:36 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Forkrail, Open-source Vercel alternative for hosting websites</title>
+      <link>https://www.forkrail.com/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50875948'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50875948</guid>
+      <pubDate>Sun, 13 Dec 2026 13:04:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/jcu79h</guid>
+      <pubDate>Sun, 13 Dec 2026 07:51:39 +0000</pubDate>
+    </item>
     <item>
       <title>[security] SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</title>
       <link>https://subjective.work/blog/saenguine/en.html</link>
@@ -493,13 +507,6 @@
       <pubDate>Wed, 02 Dec 2026 18:07:45 +0000</pubDate>
     </item>
     <item>
-      <title>[security] NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ysw16u</guid>
-      <pubDate>Wed, 02 Dec 2026 16:29:47 +0000</pubDate>
-    </item>
-    <item>
       <title>Show HN: Nexus – Local runtime for AI agents with checkpoint rollback</title>
       <link>https://github.com/ysunyang4/Nexus</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50729862'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -633,25 +640,11 @@
       <pubDate>Sun, 29 Nov 2026 18:55:41 +0000</pubDate>
     </item>
     <item>
-      <title>Spotify September Outage: What we learnt</title>
-      <link>https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50690227'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50690227</guid>
-      <pubDate>Sun, 29 Nov 2026 17:44:53 +0000</pubDate>
-    </item>
-    <item>
       <title>[devops] The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency</title>
       <link>https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/lvmlc9</guid>
       <pubDate>Sun, 29 Nov 2026 16:06:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Schneier: Recent outages have economic causes</title>
-      <link>https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html</link>
-      <description>56 points, 12 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50685303'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50685303</guid>
-      <pubDate>Sun, 29 Nov 2026 05:35:06 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] BugStage - Git web server and discussions board for single-maintainers</title>
