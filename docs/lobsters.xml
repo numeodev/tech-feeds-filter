@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:37:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:33:10 +0000</lastBuildDate>
+    <item>
+      <title>[security] SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</title>
+      <link>https://subjective.work/blog/saenguine/en.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/enevyf</guid>
+      <pubDate>Sat, 12 Dec 2026 23:29:40 +0000</pubDate>
+    </item>
     <item>
       <title>[practices] From MLIR Primitives to LLVM Commit Access</title>
       <link>https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/</link>
@@ -255,7 +262,7 @@
       <pubDate>Wed, 02 Dec 2026 13:26:41 +0000</pubDate>
     </item>
     <item>
-      <title>[devops, security] Advent of Sysadmin 2026</title>
+      <title>[devops] Advent of Sysadmin 2026</title>
       <link>https://sadservers.com/advent2026</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7fwlip/advent_sysadmin_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/7fwlip</guid>
