@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:39:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:23:22 +0000</lastBuildDate>
     <item>
       <title>[security] MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</title>
       <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>

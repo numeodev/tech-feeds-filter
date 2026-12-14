@@ -8,7 +8,56 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:39:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:23:22 +0000</lastBuildDate>
+    <item>
+      <title>IndiGo flights cancelled as Microsoft outage disrupts airline systems</title>
+      <link>https://scroll.in/latest/1097726/over-160-indigo-flights-cancelled-as-microsoft-outage-disrupts-airline-systems</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50886235'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50886235</guid>
+      <pubDate>Mon, 14 Dec 2026 06:35:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ongoing Outage on Facebook, WhatsApp and Instagram</title>
+      <link>https://www.ynetnews.com/tech-and-digital/article/rys3oxpxmx</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50885968'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50885968</guid>
+      <pubDate>Mon, 14 Dec 2026 06:02:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations</title>
+      <link>https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a</link>
+      <description>17 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50884948'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50884948</guid>
+      <pubDate>Mon, 14 Dec 2026 03:53:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Azure outage: IndiGo cancels 281 flights</title>
+      <link>https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/microsoft-outage-indigo-flight-status-cancels-several-services-adjusts-schedule-govt-monitoring-situation/articleshow/136712797.cms?from=mdr</link>
+      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50884937'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50884937</guid>
+      <pubDate>Mon, 14 Dec 2026 03:52:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Indian aviation impacted by Microsoft outage</title>
+      <link>https://twitter.com/IndiGo6E/status/2132212277801787800</link>
+      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50881515'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50881515</guid>
+      <pubDate>Sun, 13 Dec 2026 21:25:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Giant 401(k) Provider's Tech Outage Has Blocked Customer Access for Nine Days</title>
+      <link>https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50881511'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50881511</guid>
+      <pubDate>Sun, 13 Dec 2026 21:25:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Global Azure Outage</title>
+      <link>https://azure.status.microsoft/en-us/status</link>
+      <description>245 points, 56 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880412</guid>
+      <pubDate>Sun, 13 Dec 2026 19:57:19 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Forkrail, Open-source Vercel alternative for hosting websites</title>
       <link>https://www.forkrail.com/</link>
@@ -617,13 +666,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706193'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50706193</guid>
       <pubDate>Mon, 30 Nov 2026 20:53:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Outages and digital pandemics: Preventing the next digital crisis</title>
-      <link>https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50703287'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50703287</guid>
-      <pubDate>Mon, 30 Nov 2026 17:52:57 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: FleetML – canary rollouts and automatic rollback for on-device ML</title>
