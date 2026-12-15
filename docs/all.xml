@@ -8,11 +8,46 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:23:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:54:17 +0000</lastBuildDate>
+    <item>
+      <title>[security] RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key</title>
+      <link>https://rustsec.org/advisories/RUSTSEC-2026-0675.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/noud6m</guid>
+      <pubDate>Mon, 14 Dec 2026 23:01:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Kill Your Darlings: Your Network Edge Needs to Go</title>
+      <link>https://taggart-tech.com/edge/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/6rpqex</guid>
+      <pubDate>Mon, 14 Dec 2026 22:52:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] RFD 801 Technical Review at Oxide</title>
+      <link>https://rfd.shared.oxide.computer/rfd/0801</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/eyhqyo</guid>
+      <pubDate>Mon, 14 Dec 2026 20:18:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Breaks Its Own Cloud Again: Azure Storage Outage Hits a Dozen Services</title>
+      <link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
+      <description>8 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50888975'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50888975</guid>
+      <pubDate>Mon, 14 Dec 2026 12:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] Analyzing the Buildkite incident on Nov 11, 2026</title>
+      <link>https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/b8yhoi</guid>
+      <pubDate>Mon, 14 Dec 2026 08:23:27 +0000</pubDate>
+    </item>
     <item>
       <title>IndiGo flights cancelled as Microsoft outage disrupts airline systems</title>
       <link>https://scroll.in/latest/1097726/over-160-indigo-flights-cancelled-as-microsoft-outage-disrupts-airline-systems</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50886235'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50886235'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50886235</guid>
       <pubDate>Mon, 14 Dec 2026 06:35:08 +0000</pubDate>
     </item>
@@ -26,7 +61,7 @@
     <item>
       <title>Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations</title>
       <link>https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a</link>
-      <description>17 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50884948'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>23 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50884948'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50884948</guid>
       <pubDate>Mon, 14 Dec 2026 03:53:43 +0000</pubDate>
     </item>
@@ -47,14 +82,14 @@
     <item>
       <title>A Giant 401(k) Provider's Tech Outage Has Blocked Customer Access for Nine Days</title>
       <link>https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50881511'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50881511'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50881511</guid>
       <pubDate>Sun, 13 Dec 2026 21:25:22 +0000</pubDate>
     </item>
     <item>
       <title>Global Azure Outage</title>
       <link>https://azure.status.microsoft/en-us/status</link>
-      <description>245 points, 56 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>267 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880412</guid>
       <pubDate>Sun, 13 Dec 2026 19:57:19 +0000</pubDate>
     </item>
@@ -204,13 +239,6 @@
       <description>20 points, 13 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50839855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50839855</guid>
       <pubDate>Thu, 10 Dec 2026 15:50:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod</title>
-      <link>https://lava.security/blog/runpod-security-vulnerability</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/cuvqr5</guid>
-      <pubDate>Thu, 10 Dec 2026 15:22:32 +0000</pubDate>
     </item>
     <item>
       <title>[security] Unpatched critical vulnerabilities in orjson</title>
@@ -514,13 +542,6 @@
       <pubDate>Thu, 03 Dec 2026 00:02:05 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
-      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/mvjmqo</guid>
-      <pubDate>Wed, 02 Dec 2026 22:25:01 +0000</pubDate>
-    </item>
-    <item>
       <title>Safely set up swap and zswap on Linux, with rollback</title>
       <link>https://github.com/ashot0907/RamPlus</link>
       <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50736119'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -645,34 +666,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5kmyma/big_list_slop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/5kmyma</guid>
       <pubDate>Tue, 01 Dec 2026 15:42:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>100% Incremental Rollback Netcode (Easel Dec 2026 Update)</title>
-      <link>https://easel.games/blog/2026-dec-update</link>
-      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50710678'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50710678</guid>
-      <pubDate>Tue, 01 Dec 2026 04:11:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Can Retries Cause an Outage? [video]</title>
-      <link>https://www.youtube.com/shorts/d77qK6ixJ-U</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50708068'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50708068</guid>
-      <pubDate>Mon, 30 Nov 2026 23:15:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: PrepHabit – fact-checked log of cyberattacks, outages, AI disruptions</title>
-      <link>https://prephabit.com/whats-happening</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50706193'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50706193</guid>
-      <pubDate>Mon, 30 Nov 2026 20:53:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: FleetML – canary rollouts and automatic rollback for on-device ML</title>
-      <link>https://fleetml.dev/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50702360'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50702360</guid>
-      <pubDate>Mon, 30 Nov 2026 16:56:19 +0000</pubDate>
     </item>
     <item>
       <title>[distributed, practices] If you want failover to work, use it often</title>
@@ -1126,20 +1119,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gqo17p/little_bit_slope_makes_up_for_lot_y"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gqo17p</guid>
       <pubDate>Wed, 28 Oct 2026 10:56:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] Aggro is the Foundation (2022)</title>
-      <link>https://radimentary.wordpress.com/2022/11/07/aggro-is-the-foundation/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lh8nvx/aggro_is_foundation_2022"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/lh8nvx</guid>
-      <pubDate>Mon, 26 Oct 2026 13:21:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] “AI Skills” are worthless in 2026</title>
-      <link>https://fishbowl.pastiche.org/2026/10/26/ai-skills</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/x1s5oq/ai_skills_are_worthless_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/x1s5oq</guid>
-      <pubDate>Mon, 26 Oct 2026 00:23:42 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Preliminary Report: Oct 21st Security Incident</title>
