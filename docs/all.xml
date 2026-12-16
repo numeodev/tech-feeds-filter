@@ -8,7 +8,49 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:59:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:32:27 +0000</lastBuildDate>
+    <item>
+      <title>[security] Own Your Phone initiative</title>
+      <link>https://www.ownyourphone.org/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/m1joiz</guid>
+      <pubDate>Wed, 16 Dec 2026 19:08:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions</title>
+      <link>https://github.com/vmskonakanchi/stepci</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50923297'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50923297</guid>
+      <pubDate>Wed, 16 Dec 2026 18:02:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Resy experiencing global outage due to suspicious activity</title>
+      <link>https://status.resy.com/</link>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50922163'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50922163</guid>
+      <pubDate>Wed, 16 Dec 2026 16:48:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Testpilot – Run CI on your own Macs, PCs and Linux boxes, any Git host</title>
+      <link>https://github.com/testpilot-ci/testpilot</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
+      <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Fund for Project Maintainers to Make Security Patches</title>
+      <link>https://www.herodevs.com/sustainability-fund</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/9pq9yh</guid>
+      <pubDate>Wed, 16 Dec 2026 15:15:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+</title>
+      <link>https://www.cybrsecmedia.com/ibms-hashicorp-locks-cloud-customers-out-for-fifth-day-after-breach/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50919969'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50919969</guid>
+      <pubDate>Wed, 16 Dec 2026 14:14:55 +0000</pubDate>
+    </item>
     <item>
       <title>Allstate Blames Service Outage on AI Cyber Attack</title>
       <link>https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/</link>
@@ -40,7 +82,7 @@
     <item>
       <title>Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor</title>
       <link>https://github.com/aamirabid-org/isolyn</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50909334</guid>
       <pubDate>Tue, 15 Dec 2026 19:13:16 +0000</pubDate>
     </item>
@@ -54,7 +96,7 @@
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
@@ -446,7 +488,7 @@
     <item>
       <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
       <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>361 points, 228 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>362 points, 229 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
@@ -507,25 +549,11 @@
       <pubDate>Mon, 07 Dec 2026 13:58:27 +0000</pubDate>
     </item>
     <item>
-      <title>[security] How I Found an RCE on www.google.com</title>
-      <link>https://simonkoeck.com/writeups/google-formbox-django-template-rce</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/nfuztb</guid>
-      <pubDate>Mon, 07 Dec 2026 11:58:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Economics be damned</title>
       <link>https://blog.happyfellow.dev/economics-be-damned/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/umppdv/economics_be_damned"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/umppdv</guid>
       <pubDate>Mon, 07 Dec 2026 11:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] A Wave of Data Leaks in Japan Comes From a Single Marketing Tool</title>
-      <link>https://unseen-japan.com/karte-data-leak-japan-banks/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/w8bjt1/wave_data_leaks_japan_comes_from_single"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/w8bjt1</guid>
-      <pubDate>Mon, 07 Dec 2026 08:44:45 +0000</pubDate>
     </item>
     <item>
       <title>IRS Identity Protection PIN System: Two month outage starting Nov 15 ("planned")</title>
@@ -610,55 +638,6 @@
       <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50738560'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50738560</guid>
       <pubDate>Thu, 03 Dec 2026 00:02:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Safely set up swap and zswap on Linux, with rollback</title>
-      <link>https://github.com/ashot0907/RamPlus</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50736119'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50736119</guid>
-      <pubDate>Wed, 02 Dec 2026 21:02:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wells Fargo reportedly hit by outage, affecting customer access</title>
-      <link>https://twitter.com/InsiderWire/status/2128188693680722180</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50734630'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50734630</guid>
-      <pubDate>Wed, 02 Dec 2026 19:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Keeper Outage: Passwrd Mnger,App Login,Acct Access,Paswrd Vault, Ect</title>
-      <link>https://sundayguardianlive.com/trending/keeper-outage-today-is-keeper-down-in-the-us-users-report-password-manager-app-login-account-access-password-vault-and-security-service-issues-check-latest-downdetector-status-330873/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50734437'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50734437</guid>
-      <pubDate>Wed, 02 Dec 2026 19:23:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kagi Us-East4 Outage</title>
-      <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
-      <description>109 points, 38 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50733106'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50733106</guid>
-      <pubDate>Wed, 02 Dec 2026 18:17:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kagi Us-East4 Outage</title>
-      <link>https://status.kagi.com/cmx6fthdw0bzr1bp7ivh2eb8w</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50732965'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50732965</guid>
-      <pubDate>Wed, 02 Dec 2026 18:07:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Nexus – Local runtime for AI agents with checkpoint rollback</title>
-      <link>https://github.com/ysunyang4/Nexus</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50729862'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50729862</guid>
-      <pubDate>Wed, 02 Dec 2026 15:00:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Keyfern – Flat-rate licensing API with Ed25519 offline leases</title>
-      <link>https://keyfern.com/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50729129'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50729129</guid>
-      <pubDate>Wed, 02 Dec 2026 14:01:26 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Continuwuity v26.11.0</title>
