@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:44:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:59:11 +0000</lastBuildDate>
+    <item>
+      <title>Allstate Blames Service Outage on AI Cyber Attack</title>
+      <link>https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/</link>
+      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50914218'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50914218</guid>
+      <pubDate>Wed, 16 Dec 2026 02:55:35 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Wordle-style game for debugging prod outages</title>
       <link>https://proddown.io</link>
@@ -103,7 +110,7 @@
     <item>
       <title>Global Azure Outage</title>
       <link>https://azure.status.microsoft/en-us/status</link>
-      <description>269 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>270 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880412</guid>
       <pubDate>Sun, 13 Dec 2026 19:57:19 +0000</pubDate>
     </item>
@@ -372,27 +379,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50729129'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50729129</guid>
       <pubDate>Wed, 02 Dec 2026 14:01:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>FAA's root cause analysis of nationwide ground stop may neglect bigger problem</title>
-      <link>https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50727714'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50727714</guid>
-      <pubDate>Wed, 02 Dec 2026 11:15:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lengthy Outages Hit Insurers Allstate and Prudential</title>
-      <link>https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html</link>
-      <description>5 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50724813'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50724813</guid>
-      <pubDate>Wed, 02 Dec 2026 03:57:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Why is coding "solved", but AI hasn't conquered the software world yet?</title>
-      <link>https://news.ycombinator.com/item?id=50723971</link>
-      <description>5 points, 8 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723971'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723971</guid>
-      <pubDate>Wed, 02 Dec 2026 01:49:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
