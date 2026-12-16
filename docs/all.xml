@@ -8,7 +8,84 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:54:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:44:30 +0000</lastBuildDate>
+    <item>
+      <title>[security] TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime</title>
+      <link>https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/imjpeu</guid>
+      <pubDate>Wed, 16 Dec 2026 01:24:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] The one ring</title>
+      <link>https://joeyh.name/blog/entry/the_one_ring/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yqtvak/one_ring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/yqtvak</guid>
+      <pubDate>Tue, 15 Dec 2026 23:31:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Wordle-style game for debugging prod outages</title>
+      <link>https://proddown.io</link>
+      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50911219'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50911219</guid>
+      <pubDate>Tue, 15 Dec 2026 21:45:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor</title>
+      <link>https://github.com/aamirabid-org/isolyn</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50909334</guid>
+      <pubDate>Tue, 15 Dec 2026 19:13:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Logitech Harmony cloud outage leaves TV remotes unusable for days</title>
+      <link>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</link>
+      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50908658'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50908658</guid>
+      <pubDate>Tue, 15 Dec 2026 18:26:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
+      <link>https://github.com/rajrajak99/kavach-ai</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
+      <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] PSA: Upcoming changes to default text format in Qt</title>
+      <link>https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/esouei</guid>
+      <pubDate>Tue, 15 Dec 2026 13:58:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] MNT Research: AI Policy</title>
+      <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/jtfdpl</guid>
+      <pubDate>Tue, 15 Dec 2026 13:21:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>CoreHostCP – Open-source Linux control panel with 1-click update rollbacks</title>
+      <link>https://corehostcp.com/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50904162'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50904162</guid>
+      <pubDate>Tue, 15 Dec 2026 12:50:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your Postmortems Are Your Best Eval Set</title>
+      <link>https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50903571'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50903571</guid>
+      <pubDate>Tue, 15 Dec 2026 11:34:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[devops] I Already Had OpenSSH</title>
+      <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ag8brs/i_already_had_openssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ag8brs</guid>
+      <pubDate>Tue, 15 Dec 2026 09:23:00 +0000</pubDate>
+    </item>
     <item>
       <title>[security] RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key</title>
       <link>https://rustsec.org/advisories/RUSTSEC-2026-0675.html</link>
@@ -33,7 +110,7 @@
     <item>
       <title>Microsoft Breaks Its Own Cloud Again: Azure Storage Outage Hits a Dozen Services</title>
       <link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
-      <description>8 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50888975'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>9 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50888975'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50888975</guid>
       <pubDate>Mon, 14 Dec 2026 12:37:30 +0000</pubDate>
     </item>
@@ -89,7 +166,7 @@
     <item>
       <title>Global Azure Outage</title>
       <link>https://azure.status.microsoft/en-us/status</link>
-      <description>267 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>269 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880412</guid>
       <pubDate>Sun, 13 Dec 2026 19:57:19 +0000</pubDate>
     </item>
@@ -479,20 +556,6 @@
       <pubDate>Sat, 05 Dec 2026 16:20:55 +0000</pubDate>
     </item>
     <item>
-      <title>[security] My second-hand 5G router came with a Tailscale backdoor named after me</title>
-      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/zr7ndo</guid>
-      <pubDate>Sat, 05 Dec 2026 13:59:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta</title>
-      <link>https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/3uef4o</guid>
-      <pubDate>Fri, 04 Dec 2026 21:30:04 +0000</pubDate>
-    </item>
-    <item>
       <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
       <link>https://github.com/oliver-zehentleitner/maity</link>
       <description>2 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50759243'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -619,13 +682,6 @@
       <pubDate>Wed, 02 Dec 2026 01:49:45 +0000</pubDate>
     </item>
     <item>
-      <title>Oracle Cloud Outage: Multiple Services – US East (Ashburn)</title>
-      <link>https://ocistatus.oraclecloud.com/#/incidents/ocid1.oraclecloudincident.oc1.phx.amaaaaaavwew44aa4lurjdbzv5wjdavxqegna7d6vpgptsd46ahjqeivnpra</link>
-      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723489'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723489</guid>
-      <pubDate>Wed, 02 Dec 2026 00:50:14 +0000</pubDate>
-    </item>
-    <item>
       <title>[devops] Advent of Sysadmin 2026</title>
       <link>https://sadservers.com/advent2026</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7fwlip/advent_sysadmin_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -633,32 +689,11 @@
       <pubDate>Wed, 02 Dec 2026 00:02:31 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver</title>
-      <link>https://github.com/stageproof/stageproof</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50721854'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50721854</guid>
-      <pubDate>Tue, 01 Dec 2026 22:18:50 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] DuckDB Scales: DuckDB for the Long-Tail of Workloads</title>
       <link>https://ducklabs.com/news/2026/12/01/duckdb-scales</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/aqpucu</guid>
       <pubDate>Tue, 01 Dec 2026 17:50:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenGov Experiencing Major Outages Across Multiple Services</title>
-      <link>https://www.opengovstatus.com</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50718136'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50718136</guid>
-      <pubDate>Tue, 01 Dec 2026 17:38:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>More Blatant FAA Fraud</title>
-      <link>https://news.ycombinator.com/item?id=50718066</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50718066'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50718066</guid>
-      <pubDate>Tue, 01 Dec 2026 17:34:11 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The Big List of Slop</title>
@@ -1100,25 +1135,11 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Fri, 30 Oct 2026 15:19:16 +0000</pubDate>
     </item>
     <item>
-      <title>[practices] An open format for writing agent-native software requirements</title>
-      <link>https://slcr.dev/announcements#2026-10-29-slcr-launches</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nexvnc/open_format_for_writing_agent_native"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/nexvnc</guid>
-      <pubDate>Thu, 29 Oct 2026 16:17:42 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Phorge</title>
       <link>https://www.phorge.it/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tw3rsp/phorge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/tw3rsp</guid>
       <pubDate>Thu, 29 Oct 2026 16:08:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] A Little Bit of Slope Makes Up For a Lot of Y-Intercept</title>
-      <link>https://www.youtube.com/watch?v=mE98Is1quwY</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gqo17p/little_bit_slope_makes_up_for_lot_y"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/gqo17p</guid>
-      <pubDate>Wed, 28 Oct 2026 10:56:21 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Preliminary Report: Oct 21st Security Incident</title>
@@ -1238,14 +1259,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/asoxjl/gvisor_is_being_donated_cncf"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/asoxjl</guid>
       <pubDate>Sat, 03 Oct 2026 02:41:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[devops] Introducing Luxir</title>
-      <link>https://yonik.com/blog/introducing-luxir/</link>
-      <description>&lt;p&gt;The creator of Apache Solr announced a new high-performance search engine. Open Source, written in C++, featuring full-text search, vector search, faceting, and analytics.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/rndct1/introducing_luxir"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/rndct1</guid>
-      <pubDate>Tue, 22 Sep 2026 15:15:48 +0000</pubDate>
     </item>
   </channel>
 </rss>

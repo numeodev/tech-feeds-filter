@@ -8,11 +8,53 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:54:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:44:29 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Wordle-style game for debugging prod outages</title>
+      <link>https://proddown.io</link>
+      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50911219'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50911219</guid>
+      <pubDate>Tue, 15 Dec 2026 21:45:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor</title>
+      <link>https://github.com/aamirabid-org/isolyn</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50909334</guid>
+      <pubDate>Tue, 15 Dec 2026 19:13:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Logitech Harmony cloud outage leaves TV remotes unusable for days</title>
+      <link>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</link>
+      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50908658'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50908658</guid>
+      <pubDate>Tue, 15 Dec 2026 18:26:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
+      <link>https://github.com/rajrajak99/kavach-ai</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
+      <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>CoreHostCP – Open-source Linux control panel with 1-click update rollbacks</title>
+      <link>https://corehostcp.com/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50904162'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50904162</guid>
+      <pubDate>Tue, 15 Dec 2026 12:50:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your Postmortems Are Your Best Eval Set</title>
+      <link>https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50903571'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50903571</guid>
+      <pubDate>Tue, 15 Dec 2026 11:34:29 +0000</pubDate>
+    </item>
     <item>
       <title>Microsoft Breaks Its Own Cloud Again: Azure Storage Outage Hits a Dozen Services</title>
       <link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
-      <description>8 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50888975'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>9 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50888975'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50888975</guid>
       <pubDate>Mon, 14 Dec 2026 12:37:30 +0000</pubDate>
     </item>
@@ -61,7 +103,7 @@
     <item>
       <title>Global Azure Outage</title>
       <link>https://azure.status.microsoft/en-us/status</link>
-      <description>267 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>269 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880412</guid>
       <pubDate>Sun, 13 Dec 2026 19:57:19 +0000</pubDate>
     </item>
@@ -351,34 +393,6 @@
       <description>5 points, 8 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723971'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723971</guid>
       <pubDate>Wed, 02 Dec 2026 01:49:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oracle Cloud Outage: Multiple Services – US East (Ashburn)</title>
-      <link>https://ocistatus.oraclecloud.com/#/incidents/ocid1.oraclecloudincident.oc1.phx.amaaaaaavwew44aa4lurjdbzv5wjdavxqegna7d6vpgptsd46ahjqeivnpra</link>
-      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50723489'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50723489</guid>
-      <pubDate>Wed, 02 Dec 2026 00:50:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver</title>
-      <link>https://github.com/stageproof/stageproof</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50721854'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50721854</guid>
-      <pubDate>Tue, 01 Dec 2026 22:18:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenGov Experiencing Major Outages Across Multiple Services</title>
-      <link>https://www.opengovstatus.com</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50718136'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50718136</guid>
-      <pubDate>Tue, 01 Dec 2026 17:38:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>More Blatant FAA Fraud</title>
-      <link>https://news.ycombinator.com/item?id=50718066</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50718066'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50718066</guid>
-      <pubDate>Tue, 01 Dec 2026 17:34:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
