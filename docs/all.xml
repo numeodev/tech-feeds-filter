@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:56 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Credroster – Self hosted governance solution for secrets</title>
+      <link>https://credroster.io/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50930844'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50930844</guid>
+      <pubDate>Thu, 17 Dec 2026 04:47:43 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Upcoming Critical PHP Security Release</title>
       <link>https://www.php.net/archive/2026.php#2026-12-16-1</link>
@@ -26,7 +33,7 @@
     <item>
       <title>Cutting power to data centers may be only way to prevent summer rolling outages</title>
       <link>https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927689</guid>
       <pubDate>Wed, 16 Dec 2026 23:14:34 +0000</pubDate>
     </item>
@@ -61,7 +68,7 @@
     <item>
       <title>Resy experiencing global outage due to suspicious activity</title>
       <link>https://status.resy.com/</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50922163'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50922163'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50922163</guid>
       <pubDate>Wed, 16 Dec 2026 16:48:06 +0000</pubDate>
     </item>
@@ -71,13 +78,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
       <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Fund for Project Maintainers to Make Security Patches</title>
-      <link>https://www.herodevs.com/sustainability-fund</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/9pq9yh</guid>
-      <pubDate>Wed, 16 Dec 2026 15:15:11 +0000</pubDate>
     </item>
     <item>
       <title>IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+</title>
@@ -159,7 +159,7 @@
     <item>
       <title>Your Postmortems Are Your Best Eval Set</title>
       <link>https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50903571'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>15 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50903571'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50903571</guid>
       <pubDate>Tue, 15 Dec 2026 11:34:29 +0000</pubDate>
     </item>
@@ -540,6 +540,13 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50802133'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50802133</guid>
       <pubDate>Mon, 07 Dec 2026 23:26:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Unprivileged Linux TCP port hijack (CVE-2026-143532)</title>
+      <link>https://agus.red/writeups/tcp-port-hijack/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/cwtdvk</guid>
+      <pubDate>Mon, 07 Dec 2026 22:03:33 +0000</pubDate>
     </item>
     <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
