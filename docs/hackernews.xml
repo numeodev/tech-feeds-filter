@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:29:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:09:08 +0000</lastBuildDate>
+    <item>
+      <title>What Are You Doing to Prepare for Microsoft's Next Outage?</title>
+      <link>https://aztechsol.com/cybersecurity/prepare-for-microsofts-next-outage/</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937799'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937799</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:43 +0000</pubDate>
+    </item>
     <item>
       <title>Ask HN: Can You Sign into Icloud.com?</title>
       <link>https://news.ycombinator.com/item?id=50937154</link>
@@ -358,20 +365,6 @@
       <description>2 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50759243'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50759243</guid>
       <pubDate>Fri, 04 Dec 2026 11:08:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Get notified when an outage happens</title>
-      <link>https://pushout.app/@outages</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50752706'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50752706</guid>
-      <pubDate>Thu, 03 Dec 2026 21:27:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Delta Air Lines hit by second technology outage in two weeks</title>
-      <link>https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50747978'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50747978</guid>
-      <pubDate>Thu, 03 Dec 2026 16:11:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

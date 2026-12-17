@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:29:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:09:09 +0000</lastBuildDate>
+    <item>
+      <title>[security] Technical analysis of the November 2026 security incident</title>
+      <link>https://1password.com/blog/security-incident-technical-analysis-nov-2026</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ww4um6/technical_analysis_november_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ww4um6</guid>
+      <pubDate>Thu, 17 Dec 2026 17:29:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Are You Doing to Prepare for Microsoft's Next Outage?</title>
+      <link>https://aztechsol.com/cybersecurity/prepare-for-microsofts-next-outage/</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937799'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937799</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:43 +0000</pubDate>
+    </item>
     <item>
       <title>Ask HN: Can You Sign into Icloud.com?</title>
       <link>https://news.ycombinator.com/item?id=50937154</link>
@@ -556,13 +570,6 @@
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Finding a zero-day RCE in Zoom's custom video codec</title>
-      <link>https://mrbruh.com/zoom/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/8fy0mt</guid>
-      <pubDate>Tue, 08 Dec 2026 01:29:41 +0000</pubDate>
-    </item>
-    <item>
       <title>&gt;24 Hour outage on Granicus (US Gov websites, esp municpal)</title>
       <link>https://status.granicus.com</link>
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50802133'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -645,20 +652,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7agpby/workerd_self_hosted_distributed_durable"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/7agpby</guid>
       <pubDate>Thu, 03 Dec 2026 21:27:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Get notified when an outage happens</title>
-      <link>https://pushout.app/@outages</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50752706'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50752706</guid>
-      <pubDate>Thu, 03 Dec 2026 21:27:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Delta Air Lines hit by second technology outage in two weeks</title>
-      <link>https://www.foxbusiness.com/lifestyle/delta-air-lines-hit-second-technology-outage-two-weeks-early-morning-flights-delayed</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50747978'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50747978</guid>
-      <pubDate>Thu, 03 Dec 2026 16:11:28 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Continuwuity v26.11.0</title>
