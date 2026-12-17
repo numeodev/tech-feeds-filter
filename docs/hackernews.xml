@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:29:45 +0000</lastBuildDate>
+    <item>
+      <title>Ask HN: Can You Sign into Icloud.com?</title>
+      <link>https://news.ycombinator.com/item?id=50937154</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937154'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937154</guid>
+      <pubDate>Thu, 17 Dec 2026 15:23:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tell HN: Apple's password reset is still broken 3 days after the 503 outage</title>
+      <link>https://news.ycombinator.com/item?id=50934785</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50934785'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50934785</guid>
+      <pubDate>Thu, 17 Dec 2026 12:30:40 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Credroster – Self hosted governance solution for secrets</title>
       <link>https://credroster.io/</link>
@@ -358,20 +372,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50747978'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50747978</guid>
       <pubDate>Thu, 03 Dec 2026 16:11:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>BNY eaccountservices.com multi-day outage impacts GM, Toyota, MetLife, others</title>
-      <link>https://www.reddit.com/r/GeneralMotors/comments/1yb2pt9/comment/19tj16d9fhn0j/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50746361'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50746361</guid>
-      <pubDate>Thu, 03 Dec 2026 14:36:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra</title>
-      <link>https://locally.build/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50746036'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50746036</guid>
-      <pubDate>Thu, 03 Dec 2026 14:17:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

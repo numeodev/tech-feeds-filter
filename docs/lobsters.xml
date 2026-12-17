@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:29:45 +0000</lastBuildDate>
+    <item>
+      <title>[practices] Correct Software II: What Went Wrong</title>
+      <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/7c6klc</guid>
+      <pubDate>Thu, 17 Dec 2026 14:30:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Oracle24Shell</title>
+      <link>https://oracle24shell.com/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fqsjuw/oracle24shell"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/fqsjuw</guid>
+      <pubDate>Thu, 17 Dec 2026 10:21:53 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Upcoming Critical PHP Security Release</title>
       <link>https://www.php.net/archive/2026.php#2026-12-16-1</link>
@@ -246,13 +260,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/8fy0mt</guid>
       <pubDate>Tue, 08 Dec 2026 01:29:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Unprivileged Linux TCP port hijack (CVE-2026-143532)</title>
-      <link>https://agus.red/writeups/tcp-port-hijack/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/cwtdvk</guid>
-      <pubDate>Mon, 07 Dec 2026 22:03:33 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Document Everything</title>
@@ -741,13 +748,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cctbcu/building_fine_grained_version_control"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/cctbcu</guid>
       <pubDate>Fri, 30 Oct 2026 16:50:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] Reviewing vs Doing</title>
-      <link>https://youtu.be/www4Q-EbD_4</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/srnmml/reviewing_vs_doing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/srnmml</guid>
-      <pubDate>Fri, 30 Oct 2026 15:19:16 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Phorge</title>
