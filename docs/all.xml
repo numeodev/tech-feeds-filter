@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:32:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:59:00 +0000</lastBuildDate>
+    <item>
+      <title>[security] Upcoming Critical PHP Security Release</title>
+      <link>https://www.php.net/archive/2026.php#2026-12-16-1</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ir1lv5</guid>
+      <pubDate>Wed, 16 Dec 2026 23:51:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] MariaDB Post-Auth RCE</title>
+      <link>https://brosu.dev/posts/mariadb-postauth-rce/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/j1j1k4</guid>
+      <pubDate>Wed, 16 Dec 2026 23:22:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cutting power to data centers may be only way to prevent summer rolling outages</title>
+      <link>https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927689</guid>
+      <pubDate>Wed, 16 Dec 2026 23:14:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/vimp76</guid>
+      <pubDate>Wed, 16 Dec 2026 22:54:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Shared Postgres Outages to &lt;270ms ML Streaming</title>
+      <link>https://datanautical.com/case-studies/zero-db-streaming-ml.html</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50926976'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50926976</guid>
+      <pubDate>Wed, 16 Dec 2026 22:09:46 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Own Your Phone initiative</title>
       <link>https://www.ownyourphone.org/</link>
@@ -507,20 +542,6 @@
       <pubDate>Mon, 07 Dec 2026 23:26:02 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Unprivileged Linux TCP port hijack (CVE-2026-143532)</title>
-      <link>https://agus.red/writeups/tcp-port-hijack/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/cwtdvk</guid>
-      <pubDate>Mon, 07 Dec 2026 22:03:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies</title>
-      <link>https://arxiv.org/abs/2612.07426</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/9m3mpu</guid>
-      <pubDate>Mon, 07 Dec 2026 21:41:47 +0000</pubDate>
-    </item>
-    <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
       <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
       <description>9 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -533,13 +554,6 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50797878'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50797878</guid>
       <pubDate>Mon, 07 Dec 2026 17:29:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Security incident follow-up</title>
-      <link>https://hex.pm/blog/security-incident-follow-up</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kyajp0/security_incident_follow_up"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/kyajp0</guid>
-      <pubDate>Mon, 07 Dec 2026 16:25:49 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Document Everything</title>
@@ -631,13 +645,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50746036'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50746036</guid>
       <pubDate>Thu, 03 Dec 2026 14:17:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump administration blames contractor L3Harris for air traffic outage</title>
-      <link>https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50738560'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50738560</guid>
-      <pubDate>Thu, 03 Dec 2026 00:02:05 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Continuwuity v26.11.0</title>

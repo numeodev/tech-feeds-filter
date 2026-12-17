@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:32:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:58:59 +0000</lastBuildDate>
+    <item>
+      <title>Cutting power to data centers may be only way to prevent summer rolling outages</title>
+      <link>https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927689</guid>
+      <pubDate>Wed, 16 Dec 2026 23:14:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Shared Postgres Outages to &lt;270ms ML Streaming</title>
+      <link>https://datanautical.com/case-studies/zero-db-streaming-ml.html</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50926976'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50926976</guid>
+      <pubDate>Wed, 16 Dec 2026 22:09:46 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions</title>
       <link>https://github.com/vmskonakanchi/stepci</link>
@@ -351,13 +365,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50746036'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50746036</guid>
       <pubDate>Thu, 03 Dec 2026 14:17:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump administration blames contractor L3Harris for air traffic outage</title>
-      <link>https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50738560'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50738560</guid>
-      <pubDate>Thu, 03 Dec 2026 00:02:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
