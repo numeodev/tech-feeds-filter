@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:30:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:30:59 +0000</lastBuildDate>
+    <item>
+      <title>Ask HN: Freshbooks Outage, and Alternatives</title>
+      <link>https://news.ycombinator.com/item?id=50955234</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50955234</guid>
+      <pubDate>Fri, 18 Dec 2026 18:21:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outages Aren't Going Down</title>
+      <link>https://superlog.sh/blog/are-software-incidents-falling</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50954536'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50954536</guid>
+      <pubDate>Fri, 18 Dec 2026 17:29:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50953830'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50953830</guid>
+      <pubDate>Fri, 18 Dec 2026 16:48:10 +0000</pubDate>
+    </item>
     <item>
       <title>Moneris Outage</title>
       <link>https://status.moneris.com</link>
@@ -110,7 +131,7 @@
     <item>
       <title>Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor</title>
       <link>https://github.com/aamirabid-org/isolyn</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50909334</guid>
       <pubDate>Tue, 15 Dec 2026 19:13:16 +0000</pubDate>
     </item>
@@ -124,7 +145,7 @@
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
@@ -351,20 +372,6 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50797878'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50797878</guid>
       <pubDate>Mon, 07 Dec 2026 17:29:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>IRS Identity Protection PIN System: Two month outage starting Nov 15 ("planned")</title>
-      <link>https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin</link>
-      <description>7 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50788416'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50788416</guid>
-      <pubDate>Sun, 06 Dec 2026 22:17:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Were Nov outages insider companies updating cryptography?</title>
-      <link>https://news.ycombinator.com/item?id=50782906</link>
-      <description>14 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50782906</guid>
-      <pubDate>Sun, 06 Dec 2026 11:09:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

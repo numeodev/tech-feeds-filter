@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:30:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:30:59 +0000</lastBuildDate>
+    <item>
+      <title>Ask HN: Freshbooks Outage, and Alternatives</title>
+      <link>https://news.ycombinator.com/item?id=50955234</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50955234</guid>
+      <pubDate>Fri, 18 Dec 2026 18:21:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outages Aren't Going Down</title>
+      <link>https://superlog.sh/blog/are-software-incidents-falling</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50954536'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50954536</guid>
+      <pubDate>Fri, 18 Dec 2026 17:29:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] Git prepares for its 3.0 release</title>
+      <link>https://lwn.net/SubscriberLink/1113183/274435b7696666a2/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/irw4qu</guid>
+      <pubDate>Fri, 18 Dec 2026 17:15:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50953830'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50953830</guid>
+      <pubDate>Fri, 18 Dec 2026 16:48:10 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
       <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
@@ -228,7 +256,7 @@ recommended window sizes with a large security margin.&lt;/p&gt;
     <item>
       <title>Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor</title>
       <link>https://github.com/aamirabid-org/isolyn</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50909334'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50909334</guid>
       <pubDate>Tue, 15 Dec 2026 19:13:16 +0000</pubDate>
     </item>
@@ -242,7 +270,7 @@ recommended window sizes with a large security margin.&lt;/p&gt;
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
@@ -644,20 +672,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/umppdv/economics_be_damned"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/umppdv</guid>
       <pubDate>Mon, 07 Dec 2026 11:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>IRS Identity Protection PIN System: Two month outage starting Nov 15 ("planned")</title>
-      <link>https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin</link>
-      <description>7 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50788416'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50788416</guid>
-      <pubDate>Sun, 06 Dec 2026 22:17:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Were Nov outages insider companies updating cryptography?</title>
-      <link>https://news.ycombinator.com/item?id=50782906</link>
-      <description>14 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50782906'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50782906</guid>
-      <pubDate>Sun, 06 Dec 2026 11:09:45 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Why we fail to build software</title>
@@ -1202,13 +1216,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o0ixth/haxy_net_is_live_haxy_git_forge_devlog"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/o0ixth</guid>
       <pubDate>Thu, 15 Oct 2026 07:47:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Anthropic's Scion is heavily inspired by Mononoke</title>
-      <link>https://sunshowers.io/posts/anthropic-mononoke/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/plcgps/anthropic_s_scion_is_heavily_inspired_by"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/plcgps</guid>
-      <pubDate>Wed, 14 Oct 2026 20:56:59 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>
