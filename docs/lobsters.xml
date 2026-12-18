@@ -8,7 +8,41 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:02:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:30:59 +0000</lastBuildDate>
+    <item>
+      <title>[distributed] Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
+      <link>https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/fqd4br</guid>
+      <pubDate>Fri, 18 Dec 2026 13:07:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Formally Verifying Signal's Security at the Machine-Code Level</title>
+      <link>https://arxiv.org/abs/2612.26424</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/oqgcfc</guid>
+      <pubDate>Fri, 18 Dec 2026 10:58:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] ObfusCache: Fast and Secure LLC Caches via Spatial Windows</title>
+      <link>https://gruss.cc/files/obfuscache.pdf</link>
+      <description>&lt;p&gt;Abstract. We propose a generic technique, ObfusCache, to de-correlate
+cache activity from secret-dependent operations in secure randomized
+last-level caches (LLCs) within configurable spatial windows. We
+reduce the side-channel-observable spatial granularity to the order of
+magnitude of TLB or page cache channels. We show that the randomization window acts as a prefetcher, improving performance by up to 8%
+in the Scimark2 benchmarks compared to ScatterCache, which has no
+prefetching for security reasons. Regarding security, we show that the
+lower bound for the slowdown for Prime+Prune+Probe eviction set generation is at least three orders of magnitude (680x). More importantly,
+the required eviction set is larger than the cache, which makes reliable
+eviction infeasible, e.g., we observe evictions in only 30% of the attempts.
+We show that even an informed adversary with a hypothetical way to
+evict reliably requires linearly more traces in the window size. Our evaluation shows that ObfusCache thwarts state-of-the-art attacks with our
+recommended window sizes with a large security margin.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/5sd25a/obfuscache_fast_secure_llc_caches_via"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/5sd25a</guid>
+      <pubDate>Fri, 18 Dec 2026 08:01:08 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] Enforcing causally-ordered message delivery on the sender’s side</title>
       <link>https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/</link>
@@ -241,25 +275,11 @@
       <pubDate>Thu, 10 Dec 2026 13:45:45 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Why UUIDs won't protect your secrets</title>
-      <link>https://alexsci.com/blog/uuids-and-idor/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ficuzz</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:42 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] What type of UUID should I use? (2025)</title>
       <link>https://owl.billpg.com/what-type-of-uuid-should-i-use/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/qvajns</guid>
       <pubDate>Wed, 09 Dec 2026 22:11:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Et tu .NET?</title>
-      <link>https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uq89wc/et_tu_net"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/uq89wc</guid>
-      <pubDate>Wed, 09 Dec 2026 20:45:37 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Incident Report: Ingestion Outage</title>
@@ -684,13 +704,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wfw32o/how_flink_s_kafka_connector_commits"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/wfw32o</guid>
       <pubDate>Thu, 05 Nov 2026 16:31:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] Designing a planned switchover for minimum disruption</title>
-      <link>https://planetscale.com/blog/designing-a-planned-switchover-for-minimum-disruption</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cwxne0/designing_planned_switchover_for"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/cwxne0</guid>
-      <pubDate>Tue, 03 Nov 2026 08:20:13 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The software industry: annealing, but wrong</title>
