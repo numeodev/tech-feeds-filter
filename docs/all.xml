@@ -8,7 +8,43 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:09:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:03:39 +0000</lastBuildDate>
+    <item>
+      <title>[distributed] Enforcing causally-ordered message delivery on the sender’s side</title>
+      <link>https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/kmf9sr</guid>
+      <pubDate>Thu, 17 Dec 2026 23:59:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] bpath: Span-Independent and Exact Bucket Queues for Bounded Multi-Source Relaxation</title>
+      <link>https://zenodo.org/records/25328478</link>
+      <description>&lt;p&gt;bpath v0.1.0 is faster than Dijkstra. Same exact answers, 1.75x to 2.71x quicker on road and web graphs, no preprocessing. Local queries (delivery maps, k-nearest) run 1500x+ faster. C99, zero deps. &lt;a href="https://github.com/danalec/bpath" rel="ugc"&gt;https://github.com/danalec/bpath&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/tsyvek/bpath_span_independent_exact_bucket"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/tsyvek</guid>
+      <pubDate>Thu, 17 Dec 2026 23:11:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pipedream Workflows will not be restored</title>
+      <link>https://news.ycombinator.com/item?id=50943808</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50943808'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50943808</guid>
+      <pubDate>Thu, 17 Dec 2026 22:24:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] macOS securityd hands the System keychain master key to any process</title>
+      <link>https://seriot.ch/security/macos_securityd_system.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qfliod</guid>
+      <pubDate>Thu, 17 Dec 2026 22:02:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Engineering for Continuity in RPKI Certification</title>
+      <link>https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lvriaw/engineering_for_continuity_rpki"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/lvriaw</guid>
+      <pubDate>Thu, 17 Dec 2026 20:54:21 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Technical analysis of the November 2026 security incident</title>
       <link>https://1password.com/blog/security-incident-technical-analysis-nov-2026</link>
@@ -528,25 +564,11 @@
       <pubDate>Wed, 09 Dec 2026 13:10:39 +0000</pubDate>
     </item>
     <item>
-      <title>[security] What is your personal infosec setup?</title>
-      <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
-      <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/l9iu1f</guid>
-      <pubDate>Wed, 09 Dec 2026 10:38:00 +0000</pubDate>
-    </item>
-    <item>
       <title>National Australia Bank internet banking outage</title>
       <link>https://www.nab.com.au/help-support/service-disruption</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50819983'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50819983</guid>
       <pubDate>Wed, 09 Dec 2026 08:17:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] NemesIIS: The Path to RCE in Microsoft IIS</title>
-      <link>https://www.slcyber.io/research/nemesiis-writeup</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/dqqbh4</guid>
-      <pubDate>Wed, 09 Dec 2026 08:15:30 +0000</pubDate>
     </item>
     <item>
       <title>Ask HN: Is anyone else concerned about online banking these days?</title>
@@ -638,13 +660,6 @@
       <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50775027'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50775027</guid>
       <pubDate>Sat, 05 Dec 2026 16:20:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Maity – Control center and sandboxed runner for coding agent fleets</title>
-      <link>https://github.com/oliver-zehentleitner/maity</link>
-      <description>2 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50759243'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50759243</guid>
-      <pubDate>Fri, 04 Dec 2026 11:08:25 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] workerd — Self-hosted Distributed Durable Objects</title>
@@ -1071,13 +1086,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Mon, 02 Nov 2026 10:33:02 +0000</pubDate>
     </item>
     <item>
-      <title>[practices] Postgres 19 is late, and it's AI's fault</title>
-      <link>http://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0yxkvs/postgres_19_is_late_it_s_ai_s_fault"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/0yxkvs</guid>
-      <pubDate>Mon, 02 Nov 2026 02:19:02 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] An outsider's perspective on Scion and Mononoke</title>
       <link>https://typesanitizer.com/blog/scion.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s2qeww/outsider_s_perspective_on_scion_mononoke"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -1093,7 +1101,7 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Sat, 31 Oct 2026 16:29:45 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed, vcs] The federated code forge</title>
+      <title>[vcs] The federated code forge</title>
       <link>https://tangled.org/blog/forge/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ukj8mm/federated_code_forge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ukj8mm</guid>
