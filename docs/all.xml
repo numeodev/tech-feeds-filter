@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:54:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:39:17 +0000</lastBuildDate>
+    <item>
+      <title>[security] Nitrokey is now  FIDO Level 2 certified</title>
+      <link>https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20</link>
+      <description>&lt;p&gt;Very nice to have this in open hardware. That means you can really build and inspect this from scratch.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/3miz8j</guid>
+      <pubDate>Sat, 19 Dec 2026 21:14:39 +0000</pubDate>
+    </item>
     <item>
       <title>Microsoft's latest outage is mostly over</title>
       <link>https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267</link>
@@ -555,13 +563,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Thu, 10 Dec 2026 23:30:14 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Blue Collar Security in the Quantum Age</title>
-      <link>https://fly.io/blog/post-quantum-blue-collar-security/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pbjnym/blue_collar_security_quantum_age"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/pbjnym</guid>
-      <pubDate>Thu, 10 Dec 2026 22:56:40 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] The More Dependencies, the Better</title>
       <link>https://home.expurple.me/posts/the-more-dependencies-the-better/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/6iac9q/more_dependencies_better"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -658,13 +659,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/trcolx/incident_report_ingestion_outage"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/trcolx</guid>
       <pubDate>Tue, 08 Dec 2026 13:53:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
-      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
-      <description>362 points, 229 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
-      <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
     </item>
     <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
