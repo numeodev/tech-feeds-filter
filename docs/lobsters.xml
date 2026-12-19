@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:42:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:58:34 +0000</lastBuildDate>
+    <item>
+      <title>[vcs] Semantic Versioning is Dead</title>
+      <link>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/rzpbu5</guid>
+      <pubDate>Sat, 19 Dec 2026 15:55:05 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
       <link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
@@ -845,13 +852,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bcaopz/haxy_on_haxy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/bcaopz</guid>
       <pubDate>Thu, 15 Oct 2026 07:58:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Haxy.net is live! — HAXY (git forge) devlog</title>
-      <link>https://youtu.be/89yAiqYEwKg</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o0ixth/haxy_net_is_live_haxy_git_forge_devlog"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/o0ixth</guid>
-      <pubDate>Thu, 15 Oct 2026 07:47:41 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>
