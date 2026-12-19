@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:54:02 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft's latest outage is mostly over</title>
+      <link>https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50969230'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50969230</guid>
+      <pubDate>Sat, 19 Dec 2026 19:45:06 +0000</pubDate>
+    </item>
     <item>
       <title>In a future where content could be "perfectly" AI generated, how would we cope?</title>
       <link>https://news.ycombinator.com/item?id=50963622</link>
@@ -26,7 +33,7 @@
     <item>
       <title>Ask HN: Freshbooks Outage, and Alternatives</title>
       <link>https://news.ycombinator.com/item?id=50955234</link>
-      <description>1 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50955234</guid>
       <pubDate>Fri, 18 Dec 2026 18:21:53 +0000</pubDate>
     </item>
@@ -365,13 +372,6 @@
       <description>362 points, 229 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50803268'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50803268</guid>
       <pubDate>Tue, 08 Dec 2026 01:43:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>&gt;24 Hour outage on Granicus (US Gov websites, esp municpal)</title>
-      <link>https://status.granicus.com</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50802133'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50802133</guid>
-      <pubDate>Mon, 07 Dec 2026 23:26:02 +0000</pubDate>
     </item>
     <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
