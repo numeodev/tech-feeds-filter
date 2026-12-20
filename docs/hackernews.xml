@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:01:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:57:35 +0000</lastBuildDate>
     <item>
       <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
@@ -19,7 +19,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50971663</guid>
       <pubDate>Sat, 19 Dec 2026 23:49:09 +0000</pubDate>
     </item>
@@ -365,6 +365,13 @@
       <description>2 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50822157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50822157</guid>
       <pubDate>Wed, 09 Dec 2026 13:10:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Australia Bank internet banking outage</title>
+      <link>https://www.nab.com.au/help-support/service-disruption</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50819983'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50819983</guid>
+      <pubDate>Wed, 09 Dec 2026 08:17:53 +0000</pubDate>
     </item>
     <item>
       <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
