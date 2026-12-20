@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:52:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:57:57 +0000</lastBuildDate>
+    <item>
+      <title>[security] Pwning the Wii: Contentbomb</title>
+      <link>https://layle.me/posts/contentbomb/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/fxzlvy</guid>
+      <pubDate>Sun, 20 Dec 2026 08:49:29 +0000</pubDate>
+    </item>
     <item>
       <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50972795'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50972795'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50972795</guid>
       <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
     </item>
@@ -62,7 +69,7 @@
     <item>
       <title>In a future where content could be "perfectly" AI generated, how would we cope?</title>
       <link>https://news.ycombinator.com/item?id=50963622</link>
-      <description>2 points, 10 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50963622'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 10 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50963622'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50963622</guid>
       <pubDate>Sat, 19 Dec 2026 10:23:34 +0000</pubDate>
     </item>
@@ -348,7 +355,7 @@ recommended window sizes with a large security margin.&lt;/p&gt;
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
@@ -556,13 +563,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Fri, 11 Dec 2026 06:28:21 +0000</pubDate>
     </item>
     <item>
-      <title>[security] GitLab Pushes a Prompt Injection to Every Instance</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ujrfur</guid>
-      <pubDate>Fri, 11 Dec 2026 04:04:41 +0000</pubDate>
-    </item>
-    <item>
       <title>Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)</title>
       <link>https://modakmmo.com/</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50847903'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -652,13 +652,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>2 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50822157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50822157</guid>
       <pubDate>Wed, 09 Dec 2026 13:10:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>National Australia Bank internet banking outage</title>
-      <link>https://www.nab.com.au/help-support/service-disruption</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50819983'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50819983</guid>
-      <pubDate>Wed, 09 Dec 2026 08:17:53 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Incident Report: Ingestion Outage</title>
