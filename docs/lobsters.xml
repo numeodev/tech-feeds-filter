@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:57:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:01:52 +0000</lastBuildDate>
+    <item>
+      <title>[security] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/bqr7fk</guid>
+      <pubDate>Sun, 20 Dec 2026 15:41:11 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Pwning the Wii: Contentbomb</title>
       <link>https://layle.me/posts/contentbomb/</link>
@@ -274,13 +281,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/myzano/update_on_may_2026_github_security"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/myzano</guid>
       <pubDate>Fri, 11 Dec 2026 08:28:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Breaking HDCP 2.x - Keys in the Firmware</title>
-      <link>https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/tzufw2</guid>
-      <pubDate>Fri, 11 Dec 2026 06:28:21 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The More Dependencies, the Better</title>
