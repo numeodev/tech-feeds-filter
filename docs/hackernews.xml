@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:39:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:51:05 +0000</lastBuildDate>
+    <item>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50972795'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50972795</guid>
+      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50971663</guid>
+      <pubDate>Sat, 19 Dec 2026 23:49:09 +0000</pubDate>
+    </item>
     <item>
       <title>Microsoft's latest outage is mostly over</title>
       <link>https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267</link>
@@ -19,7 +33,7 @@
     <item>
       <title>In a future where content could be "perfectly" AI generated, how would we cope?</title>
       <link>https://news.ycombinator.com/item?id=50963622</link>
-      <description>2 points, 8 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50963622'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>2 points, 9 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50963622'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50963622</guid>
       <pubDate>Sat, 19 Dec 2026 10:23:34 +0000</pubDate>
     </item>
@@ -33,7 +47,7 @@
     <item>
       <title>Ask HN: Freshbooks Outage, and Alternatives</title>
       <link>https://news.ycombinator.com/item?id=50955234</link>
-      <description>3 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 6 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50955234</guid>
       <pubDate>Fri, 18 Dec 2026 18:21:53 +0000</pubDate>
     </item>
