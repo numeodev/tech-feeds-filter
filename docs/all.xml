@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:57:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:47:15 +0000</lastBuildDate>
     <item>
       <title>[security] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
@@ -638,27 +638,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50824697'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50824697</guid>
       <pubDate>Wed, 09 Dec 2026 16:28:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Advent of Outages, fix one broken system a day in the browser</title>
-      <link>https://petalformllc.com/apps/infrasim/advent/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50822352'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50822352</guid>
-      <pubDate>Wed, 09 Dec 2026 13:31:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: How concerned should we actually be?</title>
-      <link>https://news.ycombinator.com/item?id=50822157</link>
-      <description>2 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50822157'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50822157</guid>
-      <pubDate>Wed, 09 Dec 2026 13:10:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>National Australia Bank internet banking outage</title>
-      <link>https://www.nab.com.au/help-support/service-disruption</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50819983'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50819983</guid>
-      <pubDate>Wed, 09 Dec 2026 08:17:53 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Incident Report: Ingestion Outage</title>
