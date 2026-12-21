@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:05:27 +0000</lastBuildDate>
+    <item>
+      <title>[security] We're probably looking at the end of running "stable versions"</title>
+      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/y0iwmd</guid>
+      <pubDate>Mon, 21 Dec 2026 02:13:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] yubikey-agent, Now with Post-Quantum SSH Keys</title>
+      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/l1bhmq</guid>
+      <pubDate>Mon, 21 Dec 2026 01:56:05 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
@@ -262,25 +276,11 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Sat, 12 Dec 2026 06:14:37 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Sony's Camera BootROM Backdoor</title>
-      <link>https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ziszxd</guid>
-      <pubDate>Fri, 11 Dec 2026 16:46:39 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Why write engineering blog posts?</title>
       <link>https://writethatblog.substack.com/p/why-write-engineering-blog-posts</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/pcvlmi</guid>
       <pubDate>Fri, 11 Dec 2026 13:12:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Update on the May 2026 GitHub security incident</title>
-      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/myzano/update_on_may_2026_github_security"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/myzano</guid>
-      <pubDate>Fri, 11 Dec 2026 08:28:11 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The More Dependencies, the Better</title>

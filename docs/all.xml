@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:05:27 +0000</lastBuildDate>
+    <item>
+      <title>Realtime Heat Map of Power Outages</title>
+      <link>https://power.report/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50986840'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50986840</guid>
+      <pubDate>Mon, 21 Dec 2026 06:55:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] We're probably looking at the end of running "stable versions"</title>
+      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/y0iwmd</guid>
+      <pubDate>Mon, 21 Dec 2026 02:13:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] yubikey-agent, Now with Post-Quantum SSH Keys</title>
+      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/l1bhmq</guid>
+      <pubDate>Mon, 21 Dec 2026 01:56:05 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
@@ -33,7 +54,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50971663</guid>
       <pubDate>Sat, 19 Dec 2026 23:49:09 +0000</pubDate>
     </item>
@@ -535,13 +556,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Fri, 11 Dec 2026 19:07:16 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Sony's Camera BootROM Backdoor</title>
-      <link>https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ziszxd</guid>
-      <pubDate>Fri, 11 Dec 2026 16:46:39 +0000</pubDate>
-    </item>
-    <item>
       <title>HashiCorp's silence on prolonged outage has customers considering their options</title>
       <link>https://www.thestack.technology/hashicorps-silence-on-prolonged-terraform-outage-has-customers-considering-their-options/</link>
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50854061'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -554,13 +568,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/pcvlmi</guid>
       <pubDate>Fri, 11 Dec 2026 13:12:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Update on the May 2026 GitHub security incident</title>
-      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/myzano/update_on_may_2026_github_security"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/myzano</guid>
-      <pubDate>Fri, 11 Dec 2026 08:28:11 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)</title>
@@ -631,13 +638,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50827568'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50827568</guid>
       <pubDate>Wed, 09 Dec 2026 19:33:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Americans locked out of retirement accounts as major 401(k) provider long outage</title>
-      <link>https://finance.yahoo.com/markets/options/articles/americans-locked-retirement-accounts-major-114152419.html</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50824697'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50824697</guid>
-      <pubDate>Wed, 09 Dec 2026 16:28:19 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Incident Report: Ingestion Outage</title>
