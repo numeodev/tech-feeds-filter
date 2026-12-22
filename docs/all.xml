@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:12:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:19:39 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go</title>
+      <link>https://bento.threedots.tech/</link>
+      <description>5 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51007067'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51007067</guid>
+      <pubDate>Tue, 22 Dec 2026 14:18:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub: Our careers site is temporarily unavailable due to an iCIMS outage</title>
+      <link>https://github.com/github-outreach/careers-site-unavailable</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51006855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51006855</guid>
+      <pubDate>Tue, 22 Dec 2026 14:04:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xbox currently experiencing "major outage"</title>
+      <link>https://support.xbox.com/en-US/xbox-live-status</link>
+      <description>4 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51006776'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51006776</guid>
+      <pubDate>Tue, 22 Dec 2026 13:59:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51005242</guid>
+      <pubDate>Tue, 22 Dec 2026 11:45:09 +0000</pubDate>
+    </item>
     <item>
       <title>[security] How to search documents we can’t read</title>
       <link>https://confer.to/blog/2026/08/private-ai-document-search/</link>
@@ -54,7 +82,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>10 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
       <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
     </item>
@@ -627,25 +655,11 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Fri, 11 Dec 2026 02:48:08 +0000</pubDate>
     </item>
     <item>
-      <title>Allstate's website glitch follows major tech outage</title>
-      <link>https://www.chicagobusiness.com/news/ccb-allstate-website-offline-20261210/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50846279'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50846279</guid>
-      <pubDate>Thu, 10 Dec 2026 23:30:14 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] The More Dependencies, the Better</title>
       <link>https://home.expurple.me/posts/the-more-dependencies-the-better/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/6iac9q/more_dependencies_better"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/6iac9q</guid>
       <pubDate>Thu, 10 Dec 2026 21:06:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mercury.com money movement outage (day 3)</title>
-      <link>https://status.mercury.com</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50843366'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50843366</guid>
-      <pubDate>Thu, 10 Dec 2026 19:52:23 +0000</pubDate>
     </item>
     <item>
       <title>SSH-tx: change sshd and firewall rules over SSH with server-side auto-rollback</title>
