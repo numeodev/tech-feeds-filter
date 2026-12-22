@@ -8,11 +8,39 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:06:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:12:00 +0000</lastBuildDate>
+    <item>
+      <title>[security] How to search documents we can’t read</title>
+      <link>https://confer.to/blog/2026/08/private-ai-document-search/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qwute8</guid>
+      <pubDate>Tue, 22 Dec 2026 06:41:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>The worst Internet outages: what broke, how long for, and was it DNS?</title>
+      <link>https://unresolved.io/museum/</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002587'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002587</guid>
+      <pubDate>Tue, 22 Dec 2026 06:31:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Major eSIM providers Airalo and Saily experience outage</title>
+      <link>https://twitter.com/sailyworld/status/2135016581923238052</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002353'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002353</guid>
+      <pubDate>Tue, 22 Dec 2026 05:53:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] rammux: Why We Wrote Our Own TCP Multiplexer</title>
+      <link>https://metalbear.com/blog/rammux/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/b5710m</guid>
+      <pubDate>Tue, 22 Dec 2026 04:54:52 +0000</pubDate>
+    </item>
     <item>
       <title>Ask HN: Best AI tools for red-teaming a website?</title>
       <link>https://news.ycombinator.com/item?id=50997985</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50997985</guid>
       <pubDate>Mon, 21 Dec 2026 21:50:22 +0000</pubDate>
     </item>
@@ -550,13 +578,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Sun, 13 Dec 2026 13:04:37 +0000</pubDate>
     </item>
     <item>
-      <title>[security] MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/jcu79h</guid>
-      <pubDate>Sun, 13 Dec 2026 07:51:39 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] From MLIR Primitives to LLVM Commit Access</title>
       <link>https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -627,25 +648,11 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Thu, 10 Dec 2026 19:52:23 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub – Dec 10th 2026 outage</title>
-      <link>https://news.ycombinator.com/item?id=50839855</link>
-      <description>20 points, 13 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50839855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50839855</guid>
-      <pubDate>Thu, 10 Dec 2026 15:50:39 +0000</pubDate>
-    </item>
-    <item>
       <title>SSH-tx: change sshd and firewall rules over SSH with server-side auto-rollback</title>
       <link>https://github.com/manassesbinga/ssh-tx</link>
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50836812'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50836812</guid>
       <pubDate>Thu, 10 Dec 2026 11:37:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is Outlook down? Microsoft reports Outlook outage, email errors</title>
-      <link>https://mashable.com/tech/microsoft-outlook-outage-dec-9</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50835135'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50835135</guid>
-      <pubDate>Thu, 10 Dec 2026 08:09:41 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] What type of UUID should I use? (2025)</title>
@@ -1084,13 +1091,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vwkurz/i_go_olympics_4kb_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vwkurz</guid>
       <pubDate>Thu, 05 Nov 2026 23:33:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] How Flink's Kafka connector commits offsets to Kafka</title>
-      <link>https://dalelane.co.uk/blog/?p=6161</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wfw32o/how_flink_s_kafka_connector_commits"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/wfw32o</guid>
-      <pubDate>Thu, 05 Nov 2026 16:31:51 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The software industry: annealing, but wrong</title>

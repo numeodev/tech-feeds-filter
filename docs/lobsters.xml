@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:06:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:12:00 +0000</lastBuildDate>
+    <item>
+      <title>[security] How to search documents we can’t read</title>
+      <link>https://confer.to/blog/2026/08/private-ai-document-search/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qwute8</guid>
+      <pubDate>Tue, 22 Dec 2026 06:41:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] rammux: Why We Wrote Our Own TCP Multiplexer</title>
+      <link>https://metalbear.com/blog/rammux/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/b5710m</guid>
+      <pubDate>Tue, 22 Dec 2026 04:54:52 +0000</pubDate>
+    </item>
     <item>
       <title>[vcs] Highlights from Git 2.98</title>
       <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
@@ -282,13 +296,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/b8yhoi</guid>
       <pubDate>Mon, 14 Dec 2026 08:23:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/jcu79h</guid>
-      <pubDate>Sun, 13 Dec 2026 07:51:39 +0000</pubDate>
     </item>
     <item>
       <title>[practices] From MLIR Primitives to LLVM Commit Access</title>
@@ -734,13 +741,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vwkurz/i_go_olympics_4kb_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vwkurz</guid>
       <pubDate>Thu, 05 Nov 2026 23:33:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] How Flink's Kafka connector commits offsets to Kafka</title>
-      <link>https://dalelane.co.uk/blog/?p=6161</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wfw32o/how_flink_s_kafka_connector_commits"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/wfw32o</guid>
-      <pubDate>Thu, 05 Nov 2026 16:31:51 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The software industry: annealing, but wrong</title>

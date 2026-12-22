@@ -8,11 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:06:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:11:59 +0000</lastBuildDate>
+    <item>
+      <title>The worst Internet outages: what broke, how long for, and was it DNS?</title>
+      <link>https://unresolved.io/museum/</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002587'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002587</guid>
+      <pubDate>Tue, 22 Dec 2026 06:31:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Major eSIM providers Airalo and Saily experience outage</title>
+      <link>https://twitter.com/sailyworld/status/2135016581923238052</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002353'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002353</guid>
+      <pubDate>Tue, 22 Dec 2026 05:53:21 +0000</pubDate>
+    </item>
     <item>
       <title>Ask HN: Best AI tools for red-teaming a website?</title>
       <link>https://news.ycombinator.com/item?id=50997985</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50997985</guid>
       <pubDate>Mon, 21 Dec 2026 21:50:22 +0000</pubDate>
     </item>
@@ -325,25 +339,11 @@
       <pubDate>Thu, 10 Dec 2026 19:52:23 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub – Dec 10th 2026 outage</title>
-      <link>https://news.ycombinator.com/item?id=50839855</link>
-      <description>20 points, 13 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50839855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50839855</guid>
-      <pubDate>Thu, 10 Dec 2026 15:50:39 +0000</pubDate>
-    </item>
-    <item>
       <title>SSH-tx: change sshd and firewall rules over SSH with server-side auto-rollback</title>
       <link>https://github.com/manassesbinga/ssh-tx</link>
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50836812'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50836812</guid>
       <pubDate>Thu, 10 Dec 2026 11:37:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is Outlook down? Microsoft reports Outlook outage, email errors</title>
-      <link>https://mashable.com/tech/microsoft-outlook-outage-dec-9</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50835135'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50835135</guid>
-      <pubDate>Thu, 10 Dec 2026 08:09:41 +0000</pubDate>
     </item>
     <item>
       <title>Incident Ingestion Outage</title>
