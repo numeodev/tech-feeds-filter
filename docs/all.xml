@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:19:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:44:34 +0000</lastBuildDate>
+    <item>
+      <title>[distributed] Addressing Head-of-Line Blocking in Raft</title>
+      <link>https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/jxhvfl</guid>
+      <pubDate>Tue, 22 Dec 2026 19:48:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] The Rising Cost of Securing hyper</title>
+      <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/pejtxv</guid>
+      <pubDate>Tue, 22 Dec 2026 18:05:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xbox Live Is Experiencing a Major Outage</title>
+      <link>https://gizmodo.com/cant-sign-into-your-xbox-profile-live-is-experiencing-a-major-outage-2000855179</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51009927'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51009927</guid>
+      <pubDate>Tue, 22 Dec 2026 17:19:37 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go</title>
       <link>https://bento.threedots.tech/</link>
@@ -33,7 +54,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51005242</guid>
       <pubDate>Tue, 22 Dec 2026 11:45:09 +0000</pubDate>
     </item>
@@ -66,13 +87,6 @@
       <pubDate>Tue, 22 Dec 2026 04:54:52 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: Best AI tools for red-teaming a website?</title>
-      <link>https://news.ycombinator.com/item?id=50997985</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50997985</guid>
-      <pubDate>Mon, 21 Dec 2026 21:50:22 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Highlights from Git 2.98</title>
       <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ywqqj1/highlights_from_git_2_98"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -82,7 +96,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>12 points, 4 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
       <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
     </item>
@@ -522,13 +536,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Mon, 14 Dec 2026 23:01:42 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Kill Your Darlings: Your Network Edge Needs to Go</title>
-      <link>https://taggart-tech.com/edge/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/6rpqex</guid>
-      <pubDate>Mon, 14 Dec 2026 22:52:24 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] RFD 801 Technical Review at Oxide</title>
       <link>https://rfd.shared.oxide.computer/rfd/0801</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -653,6 +660,13 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50847903'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50847903</guid>
       <pubDate>Fri, 11 Dec 2026 02:48:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Allstate's website glitch follows major tech outage</title>
+      <link>https://www.chicagobusiness.com/news/ccb-allstate-website-offline-20261210/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50846279'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50846279</guid>
+      <pubDate>Thu, 10 Dec 2026 23:30:14 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The More Dependencies, the Better</title>
@@ -1093,7 +1107,7 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <pubDate>Sat, 07 Nov 2026 03:43:48 +0000</pubDate>
     </item>
     <item>
-      <title>[distributed, vcs] Inside GitHub's new Git storage architecture</title>
+      <title>[vcs] Inside GitHub's new Git storage architecture</title>
       <link>https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y3hvme/inside_github_s_new_git_storage"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/y3hvme</guid>

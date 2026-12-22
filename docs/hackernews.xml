@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:19:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:44:33 +0000</lastBuildDate>
+    <item>
+      <title>Xbox Live Is Experiencing a Major Outage</title>
+      <link>https://gizmodo.com/cant-sign-into-your-xbox-profile-live-is-experiencing-a-major-outage-2000855179</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51009927'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51009927</guid>
+      <pubDate>Tue, 22 Dec 2026 17:19:37 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go</title>
       <link>https://bento.threedots.tech/</link>
@@ -33,7 +40,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51005242</guid>
       <pubDate>Tue, 22 Dec 2026 11:45:09 +0000</pubDate>
     </item>
@@ -52,16 +59,9 @@
       <pubDate>Tue, 22 Dec 2026 05:53:21 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: Best AI tools for red-teaming a website?</title>
-      <link>https://news.ycombinator.com/item?id=50997985</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50997985</guid>
-      <pubDate>Mon, 21 Dec 2026 21:50:22 +0000</pubDate>
-    </item>
-    <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>12 points, 4 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
       <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
     </item>
@@ -351,6 +351,13 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50847903'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50847903</guid>
       <pubDate>Fri, 11 Dec 2026 02:48:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Allstate's website glitch follows major tech outage</title>
+      <link>https://www.chicagobusiness.com/news/ccb-allstate-website-offline-20261210/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50846279'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50846279</guid>
+      <pubDate>Thu, 10 Dec 2026 23:30:14 +0000</pubDate>
     </item>
     <item>
       <title>SSH-tx: change sshd and firewall rules over SSH with server-side auto-rollback</title>
