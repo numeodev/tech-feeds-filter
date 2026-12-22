@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:23:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:06:03 +0000</lastBuildDate>
+    <item>
+      <title>[vcs] Highlights from Git 2.98</title>
+      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ywqqj1/highlights_from_git_2_98"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ywqqj1</guid>
+      <pubDate>Mon, 21 Dec 2026 21:44:53 +0000</pubDate>
+    </item>
     <item>
       <title>[security] GitHub Apps now trust Actions workflows as credentials</title>
       <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
@@ -854,13 +861,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ydo1wi/everyone_is_doing_git_on_s3_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ydo1wi</guid>
       <pubDate>Thu, 15 Oct 2026 09:07:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Haxy on Haxy</title>
-      <link>https://try.haxy.net/haxy:haxy</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bcaopz/haxy_on_haxy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/bcaopz</guid>
-      <pubDate>Thu, 15 Oct 2026 07:58:35 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>

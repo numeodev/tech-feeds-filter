@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:23:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:06:03 +0000</lastBuildDate>
+    <item>
+      <title>Ask HN: Best AI tools for red-teaming a website?</title>
+      <link>https://news.ycombinator.com/item?id=50997985</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50997985'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50997985</guid>
+      <pubDate>Mon, 21 Dec 2026 21:50:22 +0000</pubDate>
+    </item>
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>9 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>10 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
       <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
     </item>
@@ -57,13 +64,6 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50956610'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50956610</guid>
       <pubDate>Fri, 18 Dec 2026 20:04:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Freshbooks Outage, and Alternatives</title>
-      <link>https://news.ycombinator.com/item?id=50955234</link>
-      <description>4 points, 7 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50955234'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50955234</guid>
-      <pubDate>Fri, 18 Dec 2026 18:21:53 +0000</pubDate>
     </item>
     <item>
       <title>Outages Aren't Going Down</title>
@@ -358,13 +358,6 @@
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50827568'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50827568</guid>
       <pubDate>Wed, 09 Dec 2026 19:33:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Performance optimizations led to a 52-minute outage at Honeycomb</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <description>9 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50799664'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50799664</guid>
-      <pubDate>Mon, 07 Dec 2026 19:49:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
