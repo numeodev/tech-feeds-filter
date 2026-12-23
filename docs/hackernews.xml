@@ -8,11 +8,11 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:07:02 +0000</lastBuildDate>
     <item>
       <title>Ask HN: What would happen if AI was blocked in your environment?</title>
       <link>https://news.ycombinator.com/item?id=51019564</link>
-      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51019564'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>5 points, 6 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51019564'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51019564</guid>
       <pubDate>Wed, 23 Dec 2026 07:19:14 +0000</pubDate>
     </item>
@@ -33,7 +33,7 @@
     <item>
       <title>Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go</title>
       <link>https://bento.threedots.tech/</link>
-      <description>5 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51007067'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51007067'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51007067</guid>
       <pubDate>Tue, 22 Dec 2026 14:18:34 +0000</pubDate>
     </item>
@@ -250,7 +250,7 @@
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>8 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>9 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
