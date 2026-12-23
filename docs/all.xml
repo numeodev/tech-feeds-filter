@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:07:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:43:00 +0000</lastBuildDate>
+    <item>
+      <title>[security] Paged Out! Issue #10</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/e22jbw/paged_out_issue_10"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/e22jbw</guid>
+      <pubDate>Wed, 23 Dec 2026 19:59:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] Radicle 1.11.0</title>
+      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q0miir/radicle_1_11_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/q0miir</guid>
+      <pubDate>Wed, 23 Dec 2026 18:58:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Setti – native Windows settings launcher, window in 47 ms</title>
+      <link>https://github.com/Balanov/setti</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51026426'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51026426</guid>
+      <pubDate>Wed, 23 Dec 2026 17:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources</title>
+      <link>https://singularityrecord.com</link>
+      <description>8 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51025861</guid>
+      <pubDate>Wed, 23 Dec 2026 17:11:26 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Please just email me security reports</title>
       <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
@@ -601,13 +629,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
     <item>
-      <title>[security] PSA: Upcoming changes to default text format in Qt</title>
-      <link>https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/esouei</guid>
-      <pubDate>Tue, 15 Dec 2026 13:58:30 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] MNT Research: AI Policy</title>
       <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -741,13 +762,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Fri, 11 Dec 2026 19:07:16 +0000</pubDate>
     </item>
     <item>
-      <title>HashiCorp's silence on prolonged outage has customers considering their options</title>
-      <link>https://www.thestack.technology/hashicorps-silence-on-prolonged-terraform-outage-has-customers-considering-their-options/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50854061'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50854061</guid>
-      <pubDate>Fri, 11 Dec 2026 15:07:30 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Why write engineering blog posts?</title>
       <link>https://writethatblog.substack.com/p/why-write-engineering-blog-posts</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -774,20 +788,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/qvajns</guid>
       <pubDate>Wed, 09 Dec 2026 22:11:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Incident Ingestion Outage</title>
-      <link>https://www.honeycomb.io/blog/incident-report-ingestion-outage</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50828031'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50828031</guid>
-      <pubDate>Wed, 09 Dec 2026 20:03:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Causal Analysis based on System Theory (akin to root cause analysis)</title>
-      <link>https://causal-analysis-based-on-system-theory.github.io/en-001/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50827568'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50827568</guid>
-      <pubDate>Wed, 09 Dec 2026 19:33:58 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Incident Report: Ingestion Outage</title>
@@ -1318,13 +1318,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vemho2/forgejo_v17_0_is_available"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vemho2</guid>
       <pubDate>Thu, 15 Oct 2026 19:43:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Everyone is doing Git on S3 wrong</title>
-      <link>https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ydo1wi/everyone_is_doing_git_on_s3_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ydo1wi</guid>
-      <pubDate>Thu, 15 Oct 2026 09:07:04 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>

@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:07:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:43:00 +0000</lastBuildDate>
+    <item>
+      <title>[security] Paged Out! Issue #10</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/e22jbw/paged_out_issue_10"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/e22jbw</guid>
+      <pubDate>Wed, 23 Dec 2026 19:59:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] Radicle 1.11.0</title>
+      <link>https://radicle.dev/2026/12/23/radicle-1.11.0.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q0miir/radicle_1_11_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/q0miir</guid>
+      <pubDate>Wed, 23 Dec 2026 18:58:47 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Please just email me security reports</title>
       <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
@@ -354,13 +368,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yqtvak/one_ring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/yqtvak</guid>
       <pubDate>Tue, 15 Dec 2026 23:31:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] PSA: Upcoming changes to default text format in Qt</title>
-      <link>https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/esouei</guid>
-      <pubDate>Tue, 15 Dec 2026 13:58:30 +0000</pubDate>
     </item>
     <item>
       <title>[practices] MNT Research: AI Policy</title>
@@ -947,13 +954,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vemho2/forgejo_v17_0_is_available"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vemho2</guid>
       <pubDate>Thu, 15 Oct 2026 19:43:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Everyone is doing Git on S3 wrong</title>
-      <link>https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ydo1wi/everyone_is_doing_git_on_s3_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ydo1wi</guid>
-      <pubDate>Thu, 15 Oct 2026 09:07:04 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>
