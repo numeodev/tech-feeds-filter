@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:44:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:52:36 +0000</lastBuildDate>
+    <item>
+      <title>Incident Report: December 16th Security Incident</title>
+      <link>https://nocodb.com/blog/incident-report-december-16-2026</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51014342'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51014342</guid>
+      <pubDate>Tue, 22 Dec 2026 21:53:36 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] Addressing Head-of-Line Blocking in Raft</title>
       <link>https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html</link>
@@ -96,7 +103,7 @@
     <item>
       <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
       <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>12 points, 4 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>12 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
       <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
     </item>
@@ -660,13 +667,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50847903'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50847903</guid>
       <pubDate>Fri, 11 Dec 2026 02:48:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Allstate's website glitch follows major tech outage</title>
-      <link>https://www.chicagobusiness.com/news/ccb-allstate-website-offline-20261210/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50846279'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50846279</guid>
-      <pubDate>Thu, 10 Dec 2026 23:30:14 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The More Dependencies, the Better</title>
