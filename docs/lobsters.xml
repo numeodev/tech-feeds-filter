@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:03:49 +0000</lastBuildDate>
+    <item>
+      <title>[security] An 8-year-old Linux kernel flaw gives attackers root access</title>
+      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/v6qqea</guid>
+      <pubDate>Wed, 23 Dec 2026 21:50:56 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Paged Out! Issue #10</title>
       <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
@@ -354,13 +361,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/9pq9yh</guid>
       <pubDate>Wed, 16 Dec 2026 15:15:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime</title>
-      <link>https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/imjpeu</guid>
-      <pubDate>Wed, 16 Dec 2026 01:24:12 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>

@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:03:49 +0000</lastBuildDate>
+    <item>
+      <title>Security testing tripped Azure during mid-December Microsoft outages</title>
+      <link>https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51030718'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51030718</guid>
+      <pubDate>Wed, 23 Dec 2026 23:36:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] An 8-year-old Linux kernel flaw gives attackers root access</title>
+      <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/v6qqea</guid>
+      <pubDate>Wed, 23 Dec 2026 21:50:56 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Paged Out! Issue #10</title>
       <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
@@ -33,7 +47,7 @@
     <item>
       <title>Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources</title>
       <link>https://singularityrecord.com</link>
-      <description>8 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>8 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51025861</guid>
       <pubDate>Wed, 23 Dec 2026 17:11:26 +0000</pubDate>
     </item>
@@ -587,13 +601,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Wed, 16 Dec 2026 02:55:35 +0000</pubDate>
     </item>
     <item>
-      <title>[security] TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime</title>
-      <link>https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/imjpeu</guid>
-      <pubDate>Wed, 16 Dec 2026 01:24:12 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] The one ring</title>
       <link>https://joeyh.name/blog/entry/the_one_ring/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yqtvak/one_ring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -746,20 +753,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>7 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50861280'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50861280</guid>
       <pubDate>Sat, 12 Dec 2026 00:37:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>ExamSoft cyber incident and exam platform outage</title>
-      <link>https://dysruptionhub.com/incidents/profiles/examsoft-2026-01/</link>
-      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50859782'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50859782</guid>
-      <pubDate>Fri, 11 Dec 2026 21:50:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>FCC Amateur Radio License Processing Outage</title>
-      <link>https://www.arrl.org/news/fcc-amateur-radio-license-processing-delays</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50857580'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50857580</guid>
-      <pubDate>Fri, 11 Dec 2026 19:07:16 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Why write engineering blog posts?</title>
