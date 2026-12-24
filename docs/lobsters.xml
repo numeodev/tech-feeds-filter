@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:03:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:38:50 +0000</lastBuildDate>
+    <item>
+      <title>[security] Lock SSH keys to your laptop by using its Trusted Platform Module</title>
+      <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/wtxxgm</guid>
+      <pubDate>Thu, 24 Dec 2026 08:18:22 +0000</pubDate>
+    </item>
     <item>
       <title>[security] An 8-year-old Linux kernel flaw gives attackers root access</title>
       <link>https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/</link>
@@ -354,13 +361,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/m1joiz</guid>
       <pubDate>Wed, 16 Dec 2026 19:08:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Fund for Project Maintainers to Make Security Patches</title>
-      <link>https://www.herodevs.com/sustainability-fund</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/9pq9yh</guid>
-      <pubDate>Wed, 16 Dec 2026 15:15:11 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
