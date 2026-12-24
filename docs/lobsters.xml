@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:55:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:44:35 +0000</lastBuildDate>
+    <item>
+      <title>[security] backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/4fbd1w</guid>
+      <pubDate>Thu, 24 Dec 2026 20:11:52 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Lock SSH keys to your laptop by using its Trusted Platform Module</title>
       <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
@@ -354,13 +361,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vimp76</guid>
       <pubDate>Wed, 16 Dec 2026 22:54:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Own Your Phone initiative</title>
-      <link>https://www.ownyourphone.org/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/m1joiz</guid>
-      <pubDate>Wed, 16 Dec 2026 19:08:26 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>

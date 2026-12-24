@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:55:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:44:35 +0000</lastBuildDate>
+    <item>
+      <title>llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve</title>
+      <link>https://www.vidarholen.net/contents/blog/llm-xmas-pit/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51042786'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51042786</guid>
+      <pubDate>Thu, 24 Dec 2026 21:08:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/4fbd1w</guid>
+      <pubDate>Thu, 24 Dec 2026 20:11:52 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Causality – A System Design Simulator</title>
       <link>https://causality-lab.vercel.app/</link>
@@ -61,7 +75,7 @@
     <item>
       <title>Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources</title>
       <link>https://singularityrecord.com</link>
-      <description>9 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>10 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51025861</guid>
       <pubDate>Wed, 23 Dec 2026 17:11:26 +0000</pubDate>
     </item>
@@ -564,13 +578,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50926976'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50926976</guid>
       <pubDate>Wed, 16 Dec 2026 22:09:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Own Your Phone initiative</title>
-      <link>https://www.ownyourphone.org/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/m1joiz</guid>
-      <pubDate>Wed, 16 Dec 2026 19:08:26 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions</title>
