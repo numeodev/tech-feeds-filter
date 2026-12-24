@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:38:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:55:33 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Causality – A System Design Simulator</title>
+      <link>https://causality-lab.vercel.app/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51038456'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51038456</guid>
+      <pubDate>Thu, 24 Dec 2026 14:59:24 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Lock SSH keys to your laptop by using its Trusted Platform Module</title>
       <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
@@ -741,13 +748,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Sat, 12 Dec 2026 06:14:37 +0000</pubDate>
     </item>
     <item>
-      <title>Companies disclose 401(k) disruptions as Principal Financial outage drags on</title>
-      <link>https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/</link>
-      <description>7 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50861280'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50861280</guid>
-      <pubDate>Sat, 12 Dec 2026 00:37:18 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Why write engineering blog posts?</title>
       <link>https://writethatblog.substack.com/p/why-write-engineering-blog-posts</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -760,13 +760,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/6iac9q/more_dependencies_better"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/6iac9q</guid>
       <pubDate>Thu, 10 Dec 2026 21:06:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>SSH-tx: change sshd and firewall rules over SSH with server-side auto-rollback</title>
-      <link>https://github.com/manassesbinga/ssh-tx</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50836812'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50836812</guid>
-      <pubDate>Thu, 10 Dec 2026 11:37:06 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] What type of UUID should I use? (2025)</title>

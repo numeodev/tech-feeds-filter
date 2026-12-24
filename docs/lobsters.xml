@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:38:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:55:33 +0000</lastBuildDate>
     <item>
       <title>[security] Lock SSH keys to your laptop by using its Trusted Platform Module</title>
       <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
