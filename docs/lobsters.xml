@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:58:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:39:01 +0000</lastBuildDate>
+    <item>
+      <title>[security] ZeroTier data security incident</title>
+      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/folnqa/zerotier_data_security_incident"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/folnqa</guid>
+      <pubDate>Fri, 25 Dec 2026 07:32:57 +0000</pubDate>
+    </item>
     <item>
       <title>[distributed] What if I told you Matrix can be 100% metadata private?</title>
       <link>https://matrix.org/blog/2026/12/24/metadata-private-matrix/</link>
@@ -361,13 +368,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ir1lv5</guid>
       <pubDate>Wed, 16 Dec 2026 23:51:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] MariaDB Post-Auth RCE</title>
-      <link>https://brosu.dev/posts/mariadb-postauth-rce/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/j1j1k4</guid>
-      <pubDate>Wed, 16 Dec 2026 23:22:38 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
