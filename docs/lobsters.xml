@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:44:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:58:57 +0000</lastBuildDate>
+    <item>
+      <title>[distributed] What if I told you Matrix can be 100% metadata private?</title>
+      <link>https://matrix.org/blog/2026/12/24/metadata-private-matrix/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/aawbfo</guid>
+      <pubDate>Thu, 24 Dec 2026 22:39:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] AirDrop Me If You Can</title>
+      <link>https://calif.io/research/airdrop</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vzghrd/airdrop_me_if_you_can"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/vzghrd</guid>
+      <pubDate>Thu, 24 Dec 2026 22:22:00 +0000</pubDate>
+    </item>
     <item>
       <title>[security] backdoor in upstream anacron since Dec 2025</title>
       <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
@@ -354,13 +368,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/j1j1k4</guid>
       <pubDate>Wed, 16 Dec 2026 23:22:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/vimp76</guid>
-      <pubDate>Wed, 16 Dec 2026 22:54:22 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
@@ -806,13 +813,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nft1s2/workflow_dependency_lockfiles"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/nft1s2</guid>
       <pubDate>Sat, 07 Nov 2026 20:27:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] Just how far can the FOR UPDATE SKIP LOCKED Postgres queue go?</title>
-      <link>https://garbagecollected.io/posts/postgres-task-queue-where-it-breaks/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y8i714/just_how_far_can_for_update_skip_locked"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/y8i714</guid>
-      <pubDate>Sat, 07 Nov 2026 15:20:23 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Two Dimensional Version Control</title>
