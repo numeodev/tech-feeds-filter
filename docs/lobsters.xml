@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:45:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:55:23 +0000</lastBuildDate>
+    <item>
+      <title>[practices] How to influence your coworker’s agents</title>
+      <link>https://sitong.dev/writing/how-to-influence-your-coworkers-agents</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v3au4k/how_influence_your_coworker_s_agents"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/v3au4k</guid>
+      <pubDate>Sat, 26 Dec 2026 01:18:35 +0000</pubDate>
+    </item>
     <item>
       <title>[security] ZeroTier data security incident</title>
       <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
@@ -855,13 +862,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bpnooq/scaling_git_at_openai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/bpnooq</guid>
       <pubDate>Tue, 03 Nov 2026 02:18:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] Stop Hardcoding Your Timeouts</title>
-      <link>https://alfy.blog/2026/04/23/stop-hardcoding-your-timeouts.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qa0owz/stop_hardcoding_your_timeouts"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/qa0owz</guid>
-      <pubDate>Mon, 02 Nov 2026 19:22:32 +0000</pubDate>
     </item>
     <item>
       <title>[devops] My reflex of assuming our servers need ever-growing amounts of RAM</title>
