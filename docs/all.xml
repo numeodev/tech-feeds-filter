@@ -8,11 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:26:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:50:06 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Atomic Punch – Curated CLI tool installer with offline rollback</title>
+      <link>https://github.com/glsorre/atomic-punch</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072482'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072482</guid>
+      <pubDate>Sun, 27 Dec 2026 10:44:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] Rust’s LLM policy doesn’t work</title>
+      <link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/e7py4w</guid>
+      <pubDate>Sun, 27 Dec 2026 08:19:01 +0000</pubDate>
+    </item>
     <item>
       <title>Global Blackboard service outage due to security incident</title>
       <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-      <description>108 points, 45 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>108 points, 49 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51062716</guid>
       <pubDate>Sat, 26 Dec 2026 16:09:16 +0000</pubDate>
     </item>
@@ -1219,13 +1233,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bpnooq/scaling_git_at_openai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/bpnooq</guid>
       <pubDate>Tue, 03 Nov 2026 02:18:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] Stop Hardcoding Your Timeouts</title>
-      <link>https://alfy.blog/2026/04/23/stop-hardcoding-your-timeouts.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qa0owz/stop_hardcoding_your_timeouts"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/qa0owz</guid>
-      <pubDate>Mon, 02 Nov 2026 19:22:32 +0000</pubDate>
     </item>
     <item>
       <title>[devops] My reflex of assuming our servers need ever-growing amounts of RAM</title>
