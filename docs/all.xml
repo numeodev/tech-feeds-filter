@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:50:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:11:21 +0000</lastBuildDate>
+    <item>
+      <title>[vcs] Adventures in hipsterland: trying out JJ</title>
+      <link>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/jtabwc</guid>
+      <pubDate>Sun, 27 Dec 2026 13:48:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Springer Nature Outage Has Reached 72 Hours</title>
+      <link>https://bsky.app/profile/carlbergstrom.com/post/3n5nfa3hrj22g</link>
+      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072760'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072760</guid>
+      <pubDate>Sun, 27 Dec 2026 11:33:35 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Atomic Punch – Curated CLI tool installer with offline rollback</title>
       <link>https://github.com/glsorre/atomic-punch</link>
@@ -26,7 +40,7 @@
     <item>
       <title>Global Blackboard service outage due to security incident</title>
       <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-      <description>108 points, 49 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>110 points, 49 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51062716</guid>
       <pubDate>Sat, 26 Dec 2026 16:09:16 +0000</pubDate>
     </item>
@@ -673,7 +687,7 @@ recommended window sizes with a large security margin.&lt;/p&gt;
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>11 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>12 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
@@ -760,27 +774,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50881515'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50881515</guid>
       <pubDate>Sun, 13 Dec 2026 21:25:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Giant 401(k) Provider's Tech Outage Has Blocked Customer Access for Nine Days</title>
-      <link>https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50881511'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50881511</guid>
-      <pubDate>Sun, 13 Dec 2026 21:25:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global Azure Outage</title>
-      <link>https://azure.status.microsoft/en-us/status</link>
-      <description>270 points, 64 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50880412'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880412</guid>
-      <pubDate>Sun, 13 Dec 2026 19:57:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Forkrail, Open-source Vercel alternative for hosting websites</title>
-      <link>https://www.forkrail.com/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50875948'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50875948</guid>
-      <pubDate>Sun, 13 Dec 2026 13:04:37 +0000</pubDate>
     </item>
     <item>
       <title>[practices] From MLIR Primitives to LLVM Commit Access</title>
@@ -1311,13 +1304,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q0wobg/my_self_hosted_infrastructure_with_incus"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/q0wobg</guid>
       <pubDate>Fri, 16 Oct 2026 03:25:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] GitHub Actions workflow lockfiles in public preview</title>
-      <link>https://github.blog/changelog/2026-10-14-github-actions-workflow-lockfiles-in-public-preview/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fi9d4c/github_actions_workflow_lockfiles"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fi9d4c</guid>
-      <pubDate>Thu, 15 Oct 2026 21:00:32 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>

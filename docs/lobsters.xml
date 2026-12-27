@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:50:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:11:21 +0000</lastBuildDate>
+    <item>
+      <title>[vcs] Adventures in hipsterland: trying out JJ</title>
+      <link>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/jtabwc</guid>
+      <pubDate>Sun, 27 Dec 2026 13:48:43 +0000</pubDate>
+    </item>
     <item>
       <title>[practices] Rust’s LLM policy doesn’t work</title>
       <link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
@@ -947,13 +954,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q0wobg/my_self_hosted_infrastructure_with_incus"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/q0wobg</guid>
       <pubDate>Fri, 16 Oct 2026 03:25:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] GitHub Actions workflow lockfiles in public preview</title>
-      <link>https://github.blog/changelog/2026-10-14-github-actions-workflow-lockfiles-in-public-preview/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fi9d4c/github_actions_workflow_lockfiles"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fi9d4c</guid>
-      <pubDate>Thu, 15 Oct 2026 21:00:32 +0000</pubDate>
     </item>
     <item>
       <title>[devops] What I Self-Host</title>
