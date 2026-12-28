@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:02:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:28:11 +0000</lastBuildDate>
+    <item>
+      <title>Dealing with outages and chaos during chess tournaments</title>
+      <link>https://chessicahq.com/stories/the-pairings-went-live-the-directors-laptop-timed-out</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51089249'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51089249</guid>
+      <pubDate>Mon, 28 Dec 2026 15:39:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]</title>
+      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/rq5n6j</guid>
+      <pubDate>Mon, 28 Dec 2026 15:29:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Insecure RSA Keys in China's Passport-issuing certificates</title>
+      <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/tkka8h</guid>
+      <pubDate>Mon, 28 Dec 2026 11:08:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] Game of Trees moves into OpenBSD base, port removed</title>
+      <link>https://www.undeadly.org/cgi?action=article;sid=20261227194742</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/v5nvh5</guid>
+      <pubDate>Mon, 28 Dec 2026 10:19:54 +0000</pubDate>
+    </item>
     <item>
       <title>[vcs] Adventures in hipsterland: trying out JJ</title>
       <link>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</link>
@@ -40,7 +68,7 @@
     <item>
       <title>Global Blackboard service outage due to security incident</title>
       <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-      <description>112 points, 50 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>115 points, 50 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51062716</guid>
       <pubDate>Sat, 26 Dec 2026 16:09:16 +0000</pubDate>
     </item>
@@ -89,7 +117,7 @@
     <item>
       <title>Show HN: Causality – A System Design Simulator</title>
       <link>https://causality-lab.vercel.app/</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51038456'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51038456'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51038456</guid>
       <pubDate>Thu, 24 Dec 2026 14:59:24 +0000</pubDate>
     </item>
@@ -601,20 +629,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Thu, 17 Dec 2026 04:47:43 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Upcoming Critical PHP Security Release</title>
-      <link>https://www.php.net/archive/2026.php#2026-12-16-1</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ir1lv5</guid>
-      <pubDate>Wed, 16 Dec 2026 23:51:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] MariaDB Post-Auth RCE</title>
-      <link>https://brosu.dev/posts/mariadb-postauth-rce/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/j1j1k4</guid>
-      <pubDate>Wed, 16 Dec 2026 23:22:38 +0000</pubDate>
-    </item>
-    <item>
       <title>Cutting power to data centers may be only way to prevent summer rolling outages</title>
       <link>https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00</link>
       <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -687,7 +701,7 @@ recommended window sizes with a large security margin.&lt;/p&gt;
     <item>
       <title>Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches</title>
       <link>https://github.com/rajrajak99/kavach-ai</link>
-      <description>12 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>13 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50906837'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906837</guid>
       <pubDate>Tue, 15 Dec 2026 16:23:46 +0000</pubDate>
     </item>
@@ -725,13 +739,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/eyhqyo</guid>
       <pubDate>Mon, 14 Dec 2026 20:18:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Breaks Its Own Cloud Again: Azure Storage Outage Hits a Dozen Services</title>
-      <link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
-      <description>9 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50888975'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50888975</guid>
-      <pubDate>Mon, 14 Dec 2026 12:37:30 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Analyzing the Buildkite incident on Nov 11, 2026</title>
@@ -1255,13 +1262,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wi4nnl/railway_security_disclosure_wednesday"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/wi4nnl</guid>
       <pubDate>Wed, 21 Oct 2026 22:31:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] GitLab Critical Patch Release</title>
-      <link>https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pnpcso/gitlab_critical_patch_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/pnpcso</guid>
-      <pubDate>Wed, 21 Oct 2026 20:48:24 +0000</pubDate>
     </item>
     <item>
       <title>[devops] My self-hosted infrastructure with Incus OS</title>

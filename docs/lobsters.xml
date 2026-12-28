@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:02:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:28:11 +0000</lastBuildDate>
+    <item>
+      <title>[security] Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]</title>
+      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/rq5n6j</guid>
+      <pubDate>Mon, 28 Dec 2026 15:29:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Insecure RSA Keys in China's Passport-issuing certificates</title>
+      <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/tkka8h</guid>
+      <pubDate>Mon, 28 Dec 2026 11:08:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] Game of Trees moves into OpenBSD base, port removed</title>
+      <link>https://www.undeadly.org/cgi?action=article;sid=20261227194742</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/v5nvh5</guid>
+      <pubDate>Mon, 28 Dec 2026 10:19:54 +0000</pubDate>
+    </item>
     <item>
       <title>[vcs] Adventures in hipsterland: trying out JJ</title>
       <link>https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/</link>
@@ -375,20 +396,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fqsjuw/oracle24shell"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/fqsjuw</guid>
       <pubDate>Thu, 17 Dec 2026 10:21:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Upcoming Critical PHP Security Release</title>
-      <link>https://www.php.net/archive/2026.php#2026-12-16-1</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ir1lv5</guid>
-      <pubDate>Wed, 16 Dec 2026 23:51:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] MariaDB Post-Auth RCE</title>
-      <link>https://brosu.dev/posts/mariadb-postauth-rce/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/j1j1k4</guid>
-      <pubDate>Wed, 16 Dec 2026 23:22:38 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
@@ -940,13 +947,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wi4nnl/railway_security_disclosure_wednesday"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/wi4nnl</guid>
       <pubDate>Wed, 21 Oct 2026 22:31:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] GitLab Critical Patch Release</title>
-      <link>https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pnpcso/gitlab_critical_patch_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/pnpcso</guid>
-      <pubDate>Wed, 21 Oct 2026 20:48:24 +0000</pubDate>
     </item>
     <item>
       <title>[devops] My self-hosted infrastructure with Incus OS</title>
