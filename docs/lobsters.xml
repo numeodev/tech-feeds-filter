@@ -8,7 +8,43 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:24:10 +0000</lastBuildDate>
+    <item>
+      <title>[security] When a Google AI Overview sends you to Baidu URLs and… there's something “strange”</title>
+      <link>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/vsnifk</guid>
+      <pubDate>Tue, 29 Dec 2026 17:59:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/4tosum</guid>
+      <pubDate>Tue, 29 Dec 2026 17:48:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] The rising threat of destructive embedded wiper malware against critical infrastructure</title>
+      <link>https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760</link>
+      <description>&lt;p&gt;I've cut off the initial stanza from the tile as it was kind of too long already. I believe the leftover part carries more information.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/wgkmho</guid>
+      <pubDate>Tue, 29 Dec 2026 16:46:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/gr2lrw</guid>
+      <pubDate>Tue, 29 Dec 2026 15:03:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>[vcs] deployhut: Deploy configs for sourcehut pages</title>
+      <link>https://deployhut.site/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/dkuutk</guid>
+      <pubDate>Tue, 29 Dec 2026 13:33:45 +0000</pubDate>
+    </item>
     <item>
       <title>[vcs] Tips for git e-mail patch workflows in meli</title>
       <link>https://meli-email.org/posts/2026-12-28-Patch-workflow.html</link>
@@ -357,52 +393,11 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Fri, 18 Dec 2026 13:07:48 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Formally Verifying Signal's Security at the Machine-Code Level</title>
-      <link>https://arxiv.org/abs/2612.26424</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/oqgcfc</guid>
-      <pubDate>Fri, 18 Dec 2026 10:58:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] ObfusCache: Fast and Secure LLC Caches via Spatial Windows</title>
-      <link>https://gruss.cc/files/obfuscache.pdf</link>
-      <description>&lt;p&gt;Abstract. We propose a generic technique, ObfusCache, to de-correlate
-cache activity from secret-dependent operations in secure randomized
-last-level caches (LLCs) within configurable spatial windows. We
-reduce the side-channel-observable spatial granularity to the order of
-magnitude of TLB or page cache channels. We show that the randomization window acts as a prefetcher, improving performance by up to 8%
-in the Scimark2 benchmarks compared to ScatterCache, which has no
-prefetching for security reasons. Regarding security, we show that the
-lower bound for the slowdown for Prime+Prune+Probe eviction set generation is at least three orders of magnitude (680x). More importantly,
-the required eviction set is larger than the cache, which makes reliable
-eviction infeasible, e.g., we observe evictions in only 30% of the attempts.
-We show that even an informed adversary with a hypothetical way to
-evict reliably requires linearly more traces in the window size. Our evaluation shows that ObfusCache thwarts state-of-the-art attacks with our
-recommended window sizes with a large security margin.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/5sd25a/obfuscache_fast_secure_llc_caches_via"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/5sd25a</guid>
-      <pubDate>Fri, 18 Dec 2026 08:01:08 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Enforcing causally-ordered message delivery on the sender’s side</title>
       <link>https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/kmf9sr</guid>
       <pubDate>Thu, 17 Dec 2026 23:59:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] macOS securityd hands the System keychain master key to any process</title>
-      <link>https://seriot.ch/security/macos_securityd_system.html</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/qfliod</guid>
-      <pubDate>Thu, 17 Dec 2026 22:02:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Engineering for Continuity in RPKI Certification</title>
-      <link>https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lvriaw/engineering_for_continuity_rpki"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/lvriaw</guid>
-      <pubDate>Thu, 17 Dec 2026 20:54:21 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Correct Software II: What Went Wrong</title>
@@ -919,13 +914,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ukj8mm/federated_code_forge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ukj8mm</guid>
       <pubDate>Fri, 30 Oct 2026 17:57:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Building fine-grained version control for agents with Rust and Durable Objects</title>
-      <link>https://delta.dev/blog/fine-grained-version-control-for-agents</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cctbcu/building_fine_grained_version_control"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/cctbcu</guid>
-      <pubDate>Fri, 30 Oct 2026 16:50:44 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Preliminary Report: Oct 21st Security Incident</title>
