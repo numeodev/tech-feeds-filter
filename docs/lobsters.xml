@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:18:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:51:00 +0000</lastBuildDate>
+    <item>
+      <title>[vcs] Tips for git e-mail patch workflows in meli</title>
+      <link>https://meli-email.org/posts/2026-12-28-Patch-workflow.html</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/m2bjb4</guid>
+      <pubDate>Tue, 29 Dec 2026 08:43:37 +0000</pubDate>
+    </item>
     <item>
       <title>[security] The recovery of the Morris Worm's original source code, after 38 years</title>
       <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
@@ -919,13 +926,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cctbcu/building_fine_grained_version_control"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/cctbcu</guid>
       <pubDate>Fri, 30 Oct 2026 16:50:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>[vcs] Phorge</title>
-      <link>https://www.phorge.it/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tw3rsp/phorge"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/tw3rsp</guid>
-      <pubDate>Thu, 29 Oct 2026 16:08:47 +0000</pubDate>
     </item>
     <item>
       <title>[devops] Railway Preliminary Report: Oct 21st Security Incident</title>
