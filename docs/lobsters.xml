@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:18:57 +0000</lastBuildDate>
+    <item>
+      <title>[security] The recovery of the Morris Worm's original source code, after 38 years</title>
+      <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/gjg1w9</guid>
+      <pubDate>Tue, 29 Dec 2026 02:54:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Using Merkle trees as a final line of defense (and a challenge!)</title>
+      <link>https://blog.magnolia-ca.eu/signer/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qr10vj</guid>
+      <pubDate>Tue, 29 Dec 2026 02:09:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://arxiv.org/abs/2612.17672</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/046wo4</guid>
+      <pubDate>Tue, 29 Dec 2026 00:19:08 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]</title>
       <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
@@ -377,25 +398,11 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Thu, 17 Dec 2026 20:54:21 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Technical analysis of the November 2026 security incident</title>
-      <link>https://1password.com/blog/security-incident-technical-analysis-nov-2026</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ww4um6/technical_analysis_november_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ww4um6</guid>
-      <pubDate>Thu, 17 Dec 2026 17:29:52 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Correct Software II: What Went Wrong</title>
       <link>https://brooker.co.za/blog/2026/12/08/incorrectness.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/7c6klc</guid>
       <pubDate>Thu, 17 Dec 2026 14:30:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Oracle24Shell</title>
-      <link>https://oracle24shell.com/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fqsjuw/oracle24shell"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fqsjuw</guid>
-      <pubDate>Thu, 17 Dec 2026 10:21:53 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
@@ -813,13 +820,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/za1r6h/i_dislike_pull_requests_2020"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/za1r6h</guid>
       <pubDate>Sun, 08 Nov 2026 23:10:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] Message Queues</title>
-      <link>https://blog.alexewerlof.com/p/message-queues</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/deutqp/message_queues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/deutqp</guid>
-      <pubDate>Sun, 08 Nov 2026 21:52:21 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Optimizing reference deletions in Git</title>

@@ -8,7 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:18:57 +0000</lastBuildDate>
+    <item>
+      <title>[security] The recovery of the Morris Worm's original source code, after 38 years</title>
+      <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/gjg1w9</guid>
+      <pubDate>Tue, 29 Dec 2026 02:54:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Using Merkle trees as a final line of defense (and a challenge!)</title>
+      <link>https://blog.magnolia-ca.eu/signer/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qr10vj</guid>
+      <pubDate>Tue, 29 Dec 2026 02:09:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[distributed] ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+      <link>https://arxiv.org/abs/2612.17672</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/046wo4</guid>
+      <pubDate>Tue, 29 Dec 2026 00:19:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>How do you handle outages and billing across sandbox providers?</title>
+      <link>https://unifiedcompute.dev/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51093777'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51093777</guid>
+      <pubDate>Mon, 28 Dec 2026 20:32:52 +0000</pubDate>
+    </item>
     <item>
       <title>Dealing with outages and chaos during chess tournaments</title>
       <link>https://chessicahq.com/stories/the-pairings-went-live-the-directors-laptop-timed-out</link>
@@ -47,7 +75,7 @@
     <item>
       <title>Springer Nature Outage Has Reached 72 Hours</title>
       <link>https://bsky.app/profile/carlbergstrom.com/post/3n5nfa3hrj22g</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072760'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072760'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072760</guid>
       <pubDate>Sun, 27 Dec 2026 11:33:35 +0000</pubDate>
     </item>
@@ -580,13 +608,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <pubDate>Thu, 17 Dec 2026 20:54:21 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Technical analysis of the November 2026 security incident</title>
-      <link>https://1password.com/blog/security-incident-technical-analysis-nov-2026</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ww4um6/technical_analysis_november_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ww4um6</guid>
-      <pubDate>Thu, 17 Dec 2026 17:29:52 +0000</pubDate>
-    </item>
-    <item>
       <title>What Are You Doing to Prepare for Microsoft's Next Outage?</title>
       <link>https://aztechsol.com/cybersecurity/prepare-for-microsofts-next-outage/</link>
       <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937799'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -613,13 +634,6 @@ recommended window sizes with a large security margin.&lt;/p&gt;
       <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50934785'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50934785</guid>
       <pubDate>Thu, 17 Dec 2026 12:30:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Oracle24Shell</title>
-      <link>https://oracle24shell.com/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fqsjuw/oracle24shell"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fqsjuw</guid>
-      <pubDate>Thu, 17 Dec 2026 10:21:53 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Credroster – Self hosted governance solution for secrets</title>
@@ -1128,13 +1142,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/za1r6h/i_dislike_pull_requests_2020"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/za1r6h</guid>
       <pubDate>Sun, 08 Nov 2026 23:10:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[distributed] Message Queues</title>
-      <link>https://blog.alexewerlof.com/p/message-queues</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/deutqp/message_queues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/deutqp</guid>
-      <pubDate>Sun, 08 Nov 2026 21:52:21 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Optimizing reference deletions in Git</title>
