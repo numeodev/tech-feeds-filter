@@ -8,20 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:39:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:44:05 +0000</lastBuildDate>
+    <item>
+      <title>[practices] Break or die</title>
+      <link>https://fzakaria.com/2026/12/30/break-or-die</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/volb7w/break_die"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/volb7w</guid>
+      <pubDate>Wed, 30 Dec 2026 20:01:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Fonts can do WHAT?</title>
+      <link>https://techiavellian.com/fonts-can-do-what/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/fzmi8w</guid>
+      <pubDate>Wed, 30 Dec 2026 17:38:27 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Fingerprinting the Terminally Online: Lies, Damned Lies, and TERM=xterm-256color</title>
       <link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gfchzk/fingerprinting_terminally_online_lies"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gfchzk</guid>
       <pubDate>Wed, 30 Dec 2026 14:34:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] are we anacron-attack safe?</title>
-      <link>https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/azxatm/are_we_anacron_attack_safe"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/azxatm</guid>
-      <pubDate>Wed, 30 Dec 2026 14:05:00 +0000</pubDate>
     </item>
     <item>
       <title>[security] Upgrading SSH keys</title>
@@ -877,13 +884,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vwkurz/i_go_olympics_4kb_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vwkurz</guid>
       <pubDate>Thu, 05 Nov 2026 23:33:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] The software industry: annealing, but wrong</title>
-      <link>https://apenwarr.ca/log/20260531-the-software-industry-annealing-but-wrong</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/z8wvkd/software_industry_annealing_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/z8wvkd</guid>
-      <pubDate>Tue, 03 Nov 2026 07:39:47 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Scaling Git at OpenAI</title>

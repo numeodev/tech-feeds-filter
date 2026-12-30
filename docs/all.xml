@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:39:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:44:05 +0000</lastBuildDate>
+    <item>
+      <title>[practices] Break or die</title>
+      <link>https://fzakaria.com/2026/12/30/break-or-die</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/volb7w/break_die"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/volb7w</guid>
+      <pubDate>Wed, 30 Dec 2026 20:01:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Blackboard confirms security breach behind global LMS outage</title>
+      <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51122995'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51122995</guid>
+      <pubDate>Wed, 30 Dec 2026 19:26:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Goodbye Rosetta – Analyzer and Migration CLI for Rosetta 2 Deprecation</title>
+      <link>https://github.com/nickaustinlee/goodbye-rosetta</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51122289'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51122289</guid>
+      <pubDate>Wed, 30 Dec 2026 18:36:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Simpac – 56 KB zero-dep SQLite causal memory ledger with taint rollback</title>
+      <link>https://github.com/jimiejosh/Simpac</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51121697'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51121697</guid>
+      <pubDate>Wed, 30 Dec 2026 17:48:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Fonts can do WHAT?</title>
+      <link>https://techiavellian.com/fonts-can-do-what/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/fzmi8w</guid>
+      <pubDate>Wed, 30 Dec 2026 17:38:27 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Telepane – Mix local and remote tmux panes without nested tmux</title>
       <link>https://github.com/danhper/telepane</link>
@@ -29,13 +64,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gfchzk/fingerprinting_terminally_online_lies"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gfchzk</guid>
       <pubDate>Wed, 30 Dec 2026 14:34:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] are we anacron-attack safe?</title>
-      <link>https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/azxatm/are_we_anacron_attack_safe"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/azxatm</guid>
-      <pubDate>Wed, 30 Dec 2026 14:05:00 +0000</pubDate>
     </item>
     <item>
       <title>[security] Upgrading SSH keys</title>
@@ -68,7 +96,7 @@
     <item>
       <title>Show HN: Live California utility outage scoreboard and 24h storm replay</title>
       <link>https://utilityscoreboard.com/</link>
-      <description>10 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51111203'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51111203'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51111203</guid>
       <pubDate>Tue, 29 Dec 2026 22:31:35 +0000</pubDate>
     </item>
@@ -581,13 +609,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Sat, 19 Dec 2026 10:23:34 +0000</pubDate>
     </item>
     <item>
-      <title>Undo for WP-CLI: revert the database changes of one command</title>
-      <link>https://github.com/marceltannich/undo-command</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50956610'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50956610</guid>
-      <pubDate>Fri, 18 Dec 2026 20:04:03 +0000</pubDate>
-    </item>
-    <item>
       <title>Outages Aren't Going Down</title>
       <link>https://superlog.sh/blog/are-software-incidents-falling</link>
       <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50954536'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -684,27 +705,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50926976'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50926976</guid>
       <pubDate>Wed, 16 Dec 2026 22:09:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions</title>
-      <link>https://github.com/vmskonakanchi/stepci</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50923297'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50923297</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Resy experiencing global outage due to suspicious activity</title>
-      <link>https://status.resy.com/</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50922163'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50922163</guid>
-      <pubDate>Wed, 16 Dec 2026 16:48:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Testpilot – Run CI on your own Macs, PCs and Linux boxes, any Git host</title>
-      <link>https://github.com/testpilot-ci/testpilot</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
-      <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
@@ -1171,13 +1171,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vwkurz/i_go_olympics_4kb_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vwkurz</guid>
       <pubDate>Thu, 05 Nov 2026 23:33:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] The software industry: annealing, but wrong</title>
-      <link>https://apenwarr.ca/log/20260531-the-software-industry-annealing-but-wrong</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/z8wvkd/software_industry_annealing_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/z8wvkd</guid>
-      <pubDate>Tue, 03 Nov 2026 07:39:47 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Scaling Git at OpenAI</title>
