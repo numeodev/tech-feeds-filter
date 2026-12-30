@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:24:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:03:38 +0000</lastBuildDate>
+    <item>
+      <title>[security] oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/0jq2xi</guid>
+      <pubDate>Tue, 29 Dec 2026 22:02:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] glibc local privilege escalation bug</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/ldpnxo</guid>
+      <pubDate>Tue, 29 Dec 2026 20:41:35 +0000</pubDate>
+    </item>
     <item>
       <title>[security] When a Google AI Overview sends you to Baidu URLs and… there's something “strange”</title>
       <link>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</link>
@@ -32,9 +46,9 @@
       <pubDate>Tue, 29 Dec 2026 16:46:41 +0000</pubDate>
     </item>
     <item>
-      <title>[security] Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
+      <title>[security] Unauthorized exfiltration from a testing environment</title>
       <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/gr2lrw</guid>
       <pubDate>Tue, 29 Dec 2026 15:03:43 +0000</pubDate>
     </item>
@@ -74,20 +88,6 @@
       <pubDate>Tue, 29 Dec 2026 00:19:08 +0000</pubDate>
     </item>
     <item>
-      <title>How do you handle outages and billing across sandbox providers?</title>
-      <link>https://unifiedcompute.dev/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51093777'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51093777</guid>
-      <pubDate>Mon, 28 Dec 2026 20:32:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dealing with outages and chaos during chess tournaments</title>
-      <link>https://chessicahq.com/stories/the-pairings-went-live-the-directors-laptop-timed-out</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51089249'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51089249</guid>
-      <pubDate>Mon, 28 Dec 2026 15:39:52 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]</title>
       <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -116,32 +116,11 @@
       <pubDate>Sun, 27 Dec 2026 13:48:43 +0000</pubDate>
     </item>
     <item>
-      <title>Springer Nature Outage Has Reached 72 Hours</title>
-      <link>https://bsky.app/profile/carlbergstrom.com/post/3n5nfa3hrj22g</link>
-      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072760'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072760</guid>
-      <pubDate>Sun, 27 Dec 2026 11:33:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Atomic Punch – Curated CLI tool installer with offline rollback</title>
-      <link>https://github.com/glsorre/atomic-punch</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072482'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072482</guid>
-      <pubDate>Sun, 27 Dec 2026 10:44:01 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] Rust’s LLM policy doesn’t work</title>
       <link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/e7py4w</guid>
       <pubDate>Sun, 27 Dec 2026 08:19:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global Blackboard service outage due to security incident</title>
-      <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-      <description>116 points, 50 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51062716</guid>
-      <pubDate>Sat, 26 Dec 2026 16:09:16 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Publishing Git repos with a static site generator</title>
@@ -172,13 +151,6 @@
       <pubDate>Thu, 24 Dec 2026 22:22:00 +0000</pubDate>
     </item>
     <item>
-      <title>llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve</title>
-      <link>https://www.vidarholen.net/contents/blog/llm-xmas-pit/</link>
-      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51042786'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51042786</guid>
-      <pubDate>Thu, 24 Dec 2026 21:08:17 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] backdoor in upstream anacron since Dec 2025</title>
       <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -186,25 +158,11 @@
       <pubDate>Thu, 24 Dec 2026 20:11:52 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: Causality – A System Design Simulator</title>
-      <link>https://causality-lab.vercel.app/</link>
-      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51038456'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51038456</guid>
-      <pubDate>Thu, 24 Dec 2026 14:59:24 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] Lock SSH keys to your laptop by using its Trusted Platform Module</title>
       <link>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/wtxxgm</guid>
       <pubDate>Thu, 24 Dec 2026 08:18:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Security testing tripped Azure during mid-December Microsoft outages</title>
-      <link>https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51030718'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51030718</guid>
-      <pubDate>Wed, 23 Dec 2026 23:36:46 +0000</pubDate>
     </item>
     <item>
       <title>[security] Paged Out! Issue #10</title>
@@ -219,20 +177,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q0miir/radicle_1_11_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/q0miir</guid>
       <pubDate>Wed, 23 Dec 2026 18:58:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Setti – native Windows settings launcher, window in 47 ms</title>
-      <link>https://github.com/Balanov/setti</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51026426'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51026426</guid>
-      <pubDate>Wed, 23 Dec 2026 17:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources</title>
-      <link>https://singularityrecord.com</link>
-      <description>10 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51025861</guid>
-      <pubDate>Wed, 23 Dec 2026 17:11:26 +0000</pubDate>
     </item>
     <item>
       <title>[security] Please just email me security reports</title>
@@ -328,20 +272,6 @@ Tags: $HasAttachment&lt;/p&gt;
       <pubDate>Wed, 23 Dec 2026 14:38:59 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: What would happen if AI was blocked in your environment?</title>
-      <link>https://news.ycombinator.com/item?id=51019564</link>
-      <description>5 points, 6 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51019564'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51019564</guid>
-      <pubDate>Wed, 23 Dec 2026 07:19:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Incident Report: December 16th Security Incident</title>
-      <link>https://nocodb.com/blog/incident-report-december-16-2026</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51014342'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51014342</guid>
-      <pubDate>Tue, 22 Dec 2026 21:53:36 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Addressing Head-of-Line Blocking in Raft</title>
       <link>https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
@@ -356,60 +286,11 @@ Tags: $HasAttachment&lt;/p&gt;
       <pubDate>Tue, 22 Dec 2026 18:05:54 +0000</pubDate>
     </item>
     <item>
-      <title>Xbox Live Is Experiencing a Major Outage</title>
-      <link>https://gizmodo.com/cant-sign-into-your-xbox-profile-live-is-experiencing-a-major-outage-2000855179</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51009927'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51009927</guid>
-      <pubDate>Tue, 22 Dec 2026 17:19:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go</title>
-      <link>https://bento.threedots.tech/</link>
-      <description>6 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51007067'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51007067</guid>
-      <pubDate>Tue, 22 Dec 2026 14:18:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub: Our careers site is temporarily unavailable due to an iCIMS outage</title>
-      <link>https://github.com/github-outreach/careers-site-unavailable</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51006855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51006855</guid>
-      <pubDate>Tue, 22 Dec 2026 14:04:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xbox currently experiencing "major outage"</title>
-      <link>https://support.xbox.com/en-US/xbox-live-status</link>
-      <description>4 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51006776'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51006776</guid>
-      <pubDate>Tue, 22 Dec 2026 13:59:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51005242</guid>
-      <pubDate>Tue, 22 Dec 2026 11:45:09 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] How to search documents we can’t read</title>
       <link>https://confer.to/blog/2026/08/private-ai-document-search/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/qwute8</guid>
       <pubDate>Tue, 22 Dec 2026 06:41:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>The worst Internet outages: what broke, how long for, and was it DNS?</title>
-      <link>https://unresolved.io/museum/</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002587'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002587</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Major eSIM providers Airalo and Saily experience outage</title>
-      <link>https://twitter.com/sailyworld/status/2135016581923238052</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002353'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002353</guid>
-      <pubDate>Tue, 22 Dec 2026 05:53:21 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] rammux: Why We Wrote Our Own TCP Multiplexer</title>
@@ -424,13 +305,6 @@ Tags: $HasAttachment&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ywqqj1/highlights_from_git_2_98"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/ywqqj1</guid>
       <pubDate>Mon, 21 Dec 2026 21:44:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>12 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
-      <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
     </item>
     <item>
       <title>[security] GitHub Apps now trust Actions workflows as credentials</title>
@@ -453,13 +327,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vcymlg</guid>
       <pubDate>Mon, 21 Dec 2026 09:56:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Realtime Heat Map of Power Outages</title>
-      <link>https://power.report/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50986840'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50986840</guid>
-      <pubDate>Mon, 21 Dec 2026 06:55:32 +0000</pubDate>
     </item>
     <item>
       <title>[security] We're probably looking at the end of running "stable versions"</title>
@@ -490,33 +357,12 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Sun, 20 Dec 2026 08:49:29 +0000</pubDate>
     </item>
     <item>
-      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
-      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50972795'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50972795</guid>
-      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>6 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50971663</guid>
-      <pubDate>Sat, 19 Dec 2026 23:49:09 +0000</pubDate>
-    </item>
-    <item>
       <title>[security] Nitrokey is now  FIDO Level 2 certified</title>
       <link>https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20</link>
       <description>&lt;p&gt;Very nice to have this in open hardware. That means you can really build and inspect this from scratch.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/3miz8j</guid>
       <pubDate>Sat, 19 Dec 2026 21:14:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft's latest outage is mostly over</title>
-      <link>https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50969230'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50969230</guid>
-      <pubDate>Sat, 19 Dec 2026 19:45:06 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Semantic Versioning is Dead</title>
@@ -533,53 +379,11 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Sat, 19 Dec 2026 11:09:47 +0000</pubDate>
     </item>
     <item>
-      <title>[security] XMPP Channel Binding</title>
-      <link>https://blog.prosody.im/channel-binding/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vvvp9q/xmpp_channel_binding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/vvvp9q</guid>
-      <pubDate>Sat, 19 Dec 2026 10:50:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>In a future where content could be "perfectly" AI generated, how would we cope?</title>
-      <link>https://news.ycombinator.com/item?id=50963622</link>
-      <description>3 points, 10 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50963622'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50963622</guid>
-      <pubDate>Sat, 19 Dec 2026 10:23:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] OpenWrt: Changes to the Security Support Policy</title>
-      <link>https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/okzh0p</guid>
-      <pubDate>Sat, 19 Dec 2026 02:05:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Undo for WP-CLI: revert the database changes of one command</title>
-      <link>https://github.com/marceltannich/undo-command</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50956610'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50956610</guid>
-      <pubDate>Fri, 18 Dec 2026 20:04:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Outages Aren't Going Down</title>
-      <link>https://superlog.sh/blog/are-software-incidents-falling</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50954536'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50954536</guid>
-      <pubDate>Fri, 18 Dec 2026 17:29:32 +0000</pubDate>
-    </item>
-    <item>
       <title>[vcs] Git prepares for its 3.0 release</title>
       <link>https://lwn.net/SubscriberLink/1113183/274435b7696666a2/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/irw4qu</guid>
       <pubDate>Fri, 18 Dec 2026 17:15:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Observing BGP during an RPKI outage</title>
-      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50953830'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50953830</guid>
-      <pubDate>Fri, 18 Dec 2026 16:48:10 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong</title>
@@ -589,39 +393,11 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Fri, 18 Dec 2026 13:07:48 +0000</pubDate>
     </item>
     <item>
-      <title>Moneris Outage</title>
-      <link>https://status.moneris.com</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50945138'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50945138</guid>
-      <pubDate>Fri, 18 Dec 2026 00:17:51 +0000</pubDate>
-    </item>
-    <item>
       <title>[distributed] Enforcing causally-ordered message delivery on the sender’s side</title>
       <link>https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/kmf9sr</guid>
       <pubDate>Thu, 17 Dec 2026 23:59:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pipedream Workflows will not be restored</title>
-      <link>https://news.ycombinator.com/item?id=50943808</link>
-      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50943808'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50943808</guid>
-      <pubDate>Thu, 17 Dec 2026 22:24:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Are You Doing to Prepare for Microsoft's Next Outage?</title>
-      <link>https://aztechsol.com/cybersecurity/prepare-for-microsofts-next-outage/</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937799'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937799</guid>
-      <pubDate>Thu, 17 Dec 2026 15:57:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask HN: Can You Sign into Icloud.com?</title>
-      <link>https://news.ycombinator.com/item?id=50937154</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937154'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937154</guid>
-      <pubDate>Thu, 17 Dec 2026 15:23:24 +0000</pubDate>
     </item>
     <item>
       <title>[practices] Correct Software II: What Went Wrong</title>
@@ -631,81 +407,11 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Thu, 17 Dec 2026 14:30:04 +0000</pubDate>
     </item>
     <item>
-      <title>Tell HN: Apple's password reset is still broken 3 days after the 503 outage</title>
-      <link>https://news.ycombinator.com/item?id=50934785</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50934785'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50934785</guid>
-      <pubDate>Thu, 17 Dec 2026 12:30:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Credroster – Self hosted governance solution for secrets</title>
-      <link>https://credroster.io/</link>
-      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50930844'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50930844</guid>
-      <pubDate>Thu, 17 Dec 2026 04:47:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cutting power to data centers may be only way to prevent summer rolling outages</title>
-      <link>https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927689</guid>
-      <pubDate>Wed, 16 Dec 2026 23:14:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Shared Postgres Outages to &lt;270ms ML Streaming</title>
-      <link>https://datanautical.com/case-studies/zero-db-streaming-ml.html</link>
-      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50926976'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50926976</guid>
-      <pubDate>Wed, 16 Dec 2026 22:09:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions</title>
-      <link>https://github.com/vmskonakanchi/stepci</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50923297'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50923297</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Resy experiencing global outage due to suspicious activity</title>
-      <link>https://status.resy.com/</link>
-      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50922163'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50922163</guid>
-      <pubDate>Wed, 16 Dec 2026 16:48:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Testpilot – Run CI on your own Macs, PCs and Linux boxes, any Git host</title>
-      <link>https://github.com/testpilot-ci/testpilot</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
-      <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+</title>
-      <link>https://www.cybrsecmedia.com/ibms-hashicorp-locks-cloud-customers-out-for-fifth-day-after-breach/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50919969'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50919969</guid>
-      <pubDate>Wed, 16 Dec 2026 14:14:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Allstate Blames Service Outage on AI Cyber Attack</title>
-      <link>https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/</link>
-      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50914218'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50914218</guid>
-      <pubDate>Wed, 16 Dec 2026 02:55:35 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] The one ring</title>
       <link>https://joeyh.name/blog/entry/the_one_ring/</link>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yqtvak/one_ring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/yqtvak</guid>
       <pubDate>Tue, 15 Dec 2026 23:31:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Show HN: Wordle-style game for debugging prod outages</title>
-      <link>https://proddown.io</link>
-      <description>1 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50911219'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50911219</guid>
-      <pubDate>Tue, 15 Dec 2026 21:45:32 +0000</pubDate>
     </item>
     <item>
       <title>[practices] MNT Research: AI Policy</title>
