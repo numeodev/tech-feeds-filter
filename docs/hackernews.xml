@@ -8,6 +8,293 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:03:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:43:45 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Live California utility outage scoreboard and 24h storm replay</title>
+      <link>https://utilityscoreboard.com/</link>
+      <description>10 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51111203'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51111203</guid>
+      <pubDate>Tue, 29 Dec 2026 22:31:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>How do you handle outages and billing across sandbox providers?</title>
+      <link>https://unifiedcompute.dev/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51093777'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51093777</guid>
+      <pubDate>Mon, 28 Dec 2026 20:32:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dealing with outages and chaos during chess tournaments</title>
+      <link>https://chessicahq.com/stories/the-pairings-went-live-the-directors-laptop-timed-out</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51089249'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51089249</guid>
+      <pubDate>Mon, 28 Dec 2026 15:39:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Springer Nature Outage Has Reached 72 Hours</title>
+      <link>https://bsky.app/profile/carlbergstrom.com/post/3n5nfa3hrj22g</link>
+      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072760'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072760</guid>
+      <pubDate>Sun, 27 Dec 2026 11:33:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Atomic Punch – Curated CLI tool installer with offline rollback</title>
+      <link>https://github.com/glsorre/atomic-punch</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51072482'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51072482</guid>
+      <pubDate>Sun, 27 Dec 2026 10:44:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Global Blackboard service outage due to security incident</title>
+      <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
+      <description>116 points, 50 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51062716'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51062716</guid>
+      <pubDate>Sat, 26 Dec 2026 16:09:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve</title>
+      <link>https://www.vidarholen.net/contents/blog/llm-xmas-pit/</link>
+      <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51042786'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51042786</guid>
+      <pubDate>Thu, 24 Dec 2026 21:08:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Causality – A System Design Simulator</title>
+      <link>https://causality-lab.vercel.app/</link>
+      <description>3 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51038456'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51038456</guid>
+      <pubDate>Thu, 24 Dec 2026 14:59:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Security testing tripped Azure during mid-December Microsoft outages</title>
+      <link>https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51030718'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51030718</guid>
+      <pubDate>Wed, 23 Dec 2026 23:36:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Setti – native Windows settings launcher, window in 47 ms</title>
+      <link>https://github.com/Balanov/setti</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51026426'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51026426</guid>
+      <pubDate>Wed, 23 Dec 2026 17:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources</title>
+      <link>https://singularityrecord.com</link>
+      <description>10 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51025861'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51025861</guid>
+      <pubDate>Wed, 23 Dec 2026 17:11:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: What would happen if AI was blocked in your environment?</title>
+      <link>https://news.ycombinator.com/item?id=51019564</link>
+      <description>5 points, 6 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51019564'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51019564</guid>
+      <pubDate>Wed, 23 Dec 2026 07:19:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Incident Report: December 16th Security Incident</title>
+      <link>https://nocodb.com/blog/incident-report-december-16-2026</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51014342'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51014342</guid>
+      <pubDate>Tue, 22 Dec 2026 21:53:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xbox Live Is Experiencing a Major Outage</title>
+      <link>https://gizmodo.com/cant-sign-into-your-xbox-profile-live-is-experiencing-a-major-outage-2000855179</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51009927'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51009927</guid>
+      <pubDate>Tue, 22 Dec 2026 17:19:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go</title>
+      <link>https://bento.threedots.tech/</link>
+      <description>7 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51007067'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51007067</guid>
+      <pubDate>Tue, 22 Dec 2026 14:18:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub: Our careers site is temporarily unavailable due to an iCIMS outage</title>
+      <link>https://github.com/github-outreach/careers-site-unavailable</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51006855'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51006855</guid>
+      <pubDate>Tue, 22 Dec 2026 14:04:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xbox currently experiencing "major outage"</title>
+      <link>https://support.xbox.com/en-US/xbox-live-status</link>
+      <description>4 points, 2 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51006776'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51006776</guid>
+      <pubDate>Tue, 22 Dec 2026 13:59:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51005242'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51005242</guid>
+      <pubDate>Tue, 22 Dec 2026 11:45:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>The worst Internet outages: what broke, how long for, and was it DNS?</title>
+      <link>https://unresolved.io/museum/</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002587'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002587</guid>
+      <pubDate>Tue, 22 Dec 2026 06:31:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Major eSIM providers Airalo and Saily experience outage</title>
+      <link>https://twitter.com/sailyworld/status/2135016581923238052</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51002353'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51002353</guid>
+      <pubDate>Tue, 22 Dec 2026 05:53:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <description>12 points, 5 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50989944'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50989944</guid>
+      <pubDate>Mon, 21 Dec 2026 12:54:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Realtime Heat Map of Power Outages</title>
+      <link>https://power.report/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50986840'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50986840</guid>
+      <pubDate>Mon, 21 Dec 2026 06:55:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50972795'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50972795</guid>
+      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+      <description>6 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50971663'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50971663</guid>
+      <pubDate>Sat, 19 Dec 2026 23:49:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft's latest outage is mostly over</title>
+      <link>https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50969230'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50969230</guid>
+      <pubDate>Sat, 19 Dec 2026 19:45:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>In a future where content could be "perfectly" AI generated, how would we cope?</title>
+      <link>https://news.ycombinator.com/item?id=50963622</link>
+      <description>3 points, 10 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50963622'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50963622</guid>
+      <pubDate>Sat, 19 Dec 2026 10:23:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Undo for WP-CLI: revert the database changes of one command</title>
+      <link>https://github.com/marceltannich/undo-command</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50956610'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50956610</guid>
+      <pubDate>Fri, 18 Dec 2026 20:04:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outages Aren't Going Down</title>
+      <link>https://superlog.sh/blog/are-software-incidents-falling</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50954536'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50954536</guid>
+      <pubDate>Fri, 18 Dec 2026 17:29:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50953830'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50953830</guid>
+      <pubDate>Fri, 18 Dec 2026 16:48:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moneris Outage</title>
+      <link>https://status.moneris.com</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50945138'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50945138</guid>
+      <pubDate>Fri, 18 Dec 2026 00:17:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pipedream Workflows will not be restored</title>
+      <link>https://news.ycombinator.com/item?id=50943808</link>
+      <description>4 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50943808'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50943808</guid>
+      <pubDate>Thu, 17 Dec 2026 22:24:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Are You Doing to Prepare for Microsoft's Next Outage?</title>
+      <link>https://aztechsol.com/cybersecurity/prepare-for-microsofts-next-outage/</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937799'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937799</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: Can You Sign into Icloud.com?</title>
+      <link>https://news.ycombinator.com/item?id=50937154</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50937154'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50937154</guid>
+      <pubDate>Thu, 17 Dec 2026 15:23:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tell HN: Apple's password reset is still broken 3 days after the 503 outage</title>
+      <link>https://news.ycombinator.com/item?id=50934785</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50934785'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50934785</guid>
+      <pubDate>Thu, 17 Dec 2026 12:30:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Credroster – Self hosted governance solution for secrets</title>
+      <link>https://credroster.io/</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50930844'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50930844</guid>
+      <pubDate>Thu, 17 Dec 2026 04:47:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cutting power to data centers may be only way to prevent summer rolling outages</title>
+      <link>https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00</link>
+      <description>5 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50927689'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927689</guid>
+      <pubDate>Wed, 16 Dec 2026 23:14:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Shared Postgres Outages to &lt;270ms ML Streaming</title>
+      <link>https://datanautical.com/case-studies/zero-db-streaming-ml.html</link>
+      <description>2 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50926976'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50926976</guid>
+      <pubDate>Wed, 16 Dec 2026 22:09:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Stepci – A GDB-style step-debugger with rollback for GitHub Actions</title>
+      <link>https://github.com/vmskonakanchi/stepci</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50923297'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50923297</guid>
+      <pubDate>Wed, 16 Dec 2026 18:02:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Resy experiencing global outage due to suspicious activity</title>
+      <link>https://status.resy.com/</link>
+      <description>5 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50922163'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50922163</guid>
+      <pubDate>Wed, 16 Dec 2026 16:48:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Testpilot – Run CI on your own Macs, PCs and Linux boxes, any Git host</title>
+      <link>https://github.com/testpilot-ci/testpilot</link>
+      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
+      <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+</title>
+      <link>https://www.cybrsecmedia.com/ibms-hashicorp-locks-cloud-customers-out-for-fifth-day-after-breach/</link>
+      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50919969'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50919969</guid>
+      <pubDate>Wed, 16 Dec 2026 14:14:55 +0000</pubDate>
+    </item>
   </channel>
 </rss>
