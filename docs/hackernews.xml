@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:43:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:39:58 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Telepane – Mix local and remote tmux panes without nested tmux</title>
+      <link>https://github.com/danhper/telepane</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51119533'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51119533</guid>
+      <pubDate>Wed, 30 Dec 2026 14:54:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>'Immortal' Jellyfish Reverts to Younger Self When Stressed</title>
+      <link>https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/</link>
+      <description>4 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51119461'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51119461</guid>
+      <pubDate>Wed, 30 Dec 2026 14:47:27 +0000</pubDate>
+    </item>
     <item>
       <title>Show HN: Live California utility outage scoreboard and 24h storm replay</title>
       <link>https://utilityscoreboard.com/</link>
@@ -288,13 +302,6 @@
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
       <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+</title>
-      <link>https://www.cybrsecmedia.com/ibms-hashicorp-locks-cloud-customers-out-for-fifth-day-after-breach/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50919969'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50919969</guid>
-      <pubDate>Wed, 16 Dec 2026 14:14:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

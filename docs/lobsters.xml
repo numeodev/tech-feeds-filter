@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:43:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:39:59 +0000</lastBuildDate>
+    <item>
+      <title>[security] Fingerprinting the Terminally Online: Lies, Damned Lies, and TERM=xterm-256color</title>
+      <link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gfchzk/fingerprinting_terminally_online_lies"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/gfchzk</guid>
+      <pubDate>Wed, 30 Dec 2026 14:34:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] are we anacron-attack safe?</title>
+      <link>https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/azxatm/are_we_anacron_attack_safe"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/azxatm</guid>
+      <pubDate>Wed, 30 Dec 2026 14:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Upgrading SSH keys</title>
+      <link>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cyikc0/upgrading_ssh_keys"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/cyikc0</guid>
+      <pubDate>Wed, 30 Dec 2026 12:03:40 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Troomi Wireless: "Military-Grade Security" for Kids, Zero-Grade Security in Practice</title>
       <link>https://pentester.ca/blog/troomi</link>
@@ -355,27 +376,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/y0iwmd</guid>
       <pubDate>Mon, 21 Dec 2026 02:13:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] yubikey-agent, Now with Post-Quantum SSH Keys</title>
-      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/l1bhmq</guid>
-      <pubDate>Mon, 21 Dec 2026 01:56:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/bqr7fk</guid>
-      <pubDate>Sun, 20 Dec 2026 15:41:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Pwning the Wii: Contentbomb</title>
-      <link>https://layle.me/posts/contentbomb/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fxzlvy</guid>
-      <pubDate>Sun, 20 Dec 2026 08:49:29 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Semantic Versioning is Dead</title>

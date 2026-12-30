@@ -8,7 +8,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:43:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:39:59 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Telepane – Mix local and remote tmux panes without nested tmux</title>
+      <link>https://github.com/danhper/telepane</link>
+      <description>1 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51119533'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51119533</guid>
+      <pubDate>Wed, 30 Dec 2026 14:54:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>'Immortal' Jellyfish Reverts to Younger Self When Stressed</title>
+      <link>https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/</link>
+      <description>4 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51119461'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51119461</guid>
+      <pubDate>Wed, 30 Dec 2026 14:47:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Fingerprinting the Terminally Online: Lies, Damned Lies, and TERM=xterm-256color</title>
+      <link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/gfchzk/fingerprinting_terminally_online_lies"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/gfchzk</guid>
+      <pubDate>Wed, 30 Dec 2026 14:34:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] are we anacron-attack safe?</title>
+      <link>https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/azxatm/are_we_anacron_attack_safe"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/azxatm</guid>
+      <pubDate>Wed, 30 Dec 2026 14:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] Upgrading SSH keys</title>
+      <link>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cyikc0/upgrading_ssh_keys"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/cyikc0</guid>
+      <pubDate>Wed, 30 Dec 2026 12:03:40 +0000</pubDate>
+    </item>
     <item>
       <title>[security] Troomi Wireless: "Military-Grade Security" for Kids, Zero-Grade Security in Practice</title>
       <link>https://pentester.ca/blog/troomi</link>
@@ -511,27 +546,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <pubDate>Mon, 21 Dec 2026 02:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>[security] yubikey-agent, Now with Post-Quantum SSH Keys</title>
-      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/l1bhmq</guid>
-      <pubDate>Mon, 21 Dec 2026 01:56:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
-      <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/bqr7fk</guid>
-      <pubDate>Sun, 20 Dec 2026 15:41:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] Pwning the Wii: Contentbomb</title>
-      <link>https://layle.me/posts/contentbomb/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/fxzlvy</guid>
-      <pubDate>Sun, 20 Dec 2026 08:49:29 +0000</pubDate>
-    </item>
-    <item>
       <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
       <description>6 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50972795'&gt;discussion sur Hacker News&lt;/a&gt;</description>
@@ -691,13 +705,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50921964'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50921964</guid>
       <pubDate>Wed, 16 Dec 2026 16:34:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>IBM HashiCorp Breach: HCP Terraform Outage Hits Day Five+</title>
-      <link>https://www.cybrsecmedia.com/ibms-hashicorp-locks-cloud-customers-out-for-fifth-day-after-breach/</link>
-      <description>3 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50919969'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50919969</guid>
-      <pubDate>Wed, 16 Dec 2026 14:14:55 +0000</pubDate>
     </item>
     <item>
       <title>[practices] The one ring</title>
