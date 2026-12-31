@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:42:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:57:28 +0000</lastBuildDate>
     <item>
       <title>[security] What the new US guidance on cryptography means for your SSH Keys ·</title>
       <link>https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers</link>
@@ -64,6 +64,13 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/oycu6b</guid>
       <pubDate>Wed, 30 Dec 2026 23:09:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[practices] Break or die</title>
+      <link>https://fzakaria.com/2026/12/30/break-or-die</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/volb7w/break_die"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/volb7w</guid>
+      <pubDate>Wed, 30 Dec 2026 20:01:03 +0000</pubDate>
     </item>
     <item>
       <title>[security] Fonts can do WHAT?</title>
@@ -798,13 +805,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vwkurz/i_go_olympics_4kb_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vwkurz</guid>
       <pubDate>Thu, 05 Nov 2026 23:33:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[practices] The software industry: annealing, but wrong</title>
-      <link>https://apenwarr.ca/log/20260531-the-software-industry-annealing-but-wrong</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/z8wvkd/software_industry_annealing_wrong"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/z8wvkd</guid>
-      <pubDate>Tue, 03 Nov 2026 07:39:47 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Scaling Git at OpenAI</title>
