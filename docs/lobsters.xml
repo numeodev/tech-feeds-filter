@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:44:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:03:19 +0000</lastBuildDate>
+    <item>
+      <title>[security] Cryptographic Algorithm Transitions</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/pos6bh</guid>
+      <pubDate>Thu, 31 Dec 2026 00:47:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] I just stole $960 from the lemmy.1095.me spambots</title>
+      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/qx84tq</guid>
+      <pubDate>Thu, 31 Dec 2026 00:07:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[devops] How to install Anubis on SteamOS</title>
+      <link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/oycu6b</guid>
+      <pubDate>Wed, 30 Dec 2026 23:09:34 +0000</pubDate>
+    </item>
     <item>
       <title>[practices] Break or die</title>
       <link>https://fzakaria.com/2026/12/30/break-or-die</link>
@@ -356,13 +377,6 @@ Tags: $HasAttachment&lt;/p&gt;
       <pubDate>Mon, 21 Dec 2026 21:44:53 +0000</pubDate>
     </item>
     <item>
-      <title>[security] GitHub Apps now trust Actions workflows as credentials</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/ov89nc</guid>
-      <pubDate>Mon, 21 Dec 2026 12:23:37 +0000</pubDate>
-    </item>
-    <item>
       <title>[practices] I want to write good documentation, how do I become a better technical writer?</title>
       <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
       <description>&lt;p&gt;As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.
@@ -376,13 +390,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/vcymlg</guid>
       <pubDate>Mon, 21 Dec 2026 09:56:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[security] We're probably looking at the end of running "stable versions"</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/y0iwmd</guid>
-      <pubDate>Mon, 21 Dec 2026 02:13:03 +0000</pubDate>
     </item>
     <item>
       <title>[vcs] Semantic Versioning is Dead</title>
@@ -969,13 +976,6 @@ the 2106 horizon treated as a long-tail consideration (collectively referred to 
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dcrosf/64_day_certificate_lifetimes_coming_feb"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/dcrosf</guid>
       <pubDate>Thu, 08 Oct 2026 19:06:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[devops] Using docker-compose with Podman rootless</title>
-      <link>https://elou.world/en/tutorial/podman-docker-compose</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tpxwfe/using_docker_compose_with_podman"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/tpxwfe</guid>
-      <pubDate>Mon, 05 Oct 2026 09:51:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
