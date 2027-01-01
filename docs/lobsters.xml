@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:57:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:29:37 +0000</lastBuildDate>
     <item>
       <title>[security] What the new US guidance on cryptography means for your SSH Keys ·</title>
       <link>https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers</link>

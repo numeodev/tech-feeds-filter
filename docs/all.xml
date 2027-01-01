@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:57:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:29:37 +0000</lastBuildDate>
     <item>
       <title>[security] What the new US guidance on cryptography means for your SSH Keys ·</title>
       <link>https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers</link>
@@ -173,7 +173,7 @@
     <item>
       <title>Show HN: Live California utility outage scoreboard and 24h storm replay</title>
       <link>https://utilityscoreboard.com/</link>
-      <description>11 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51111203'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>12 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51111203'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51111203</guid>
       <pubDate>Tue, 29 Dec 2026 22:31:35 +0000</pubDate>
     </item>
@@ -570,13 +570,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">https://lobste.rs/s/fqd4br</guid>
       <pubDate>Fri, 18 Dec 2026 13:07:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Moneris Outage</title>
-      <link>https://status.moneris.com</link>
-      <description>2 points, 0 commentaires — &lt;a href='https://news.ycombinator.com/item?id=50945138'&gt;discussion sur Hacker News&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50945138</guid>
-      <pubDate>Fri, 18 Dec 2026 00:17:51 +0000</pubDate>
     </item>
     <item>
       <title>[distributed] Enforcing causally-ordered message delivery on the sender’s side</title>
