@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:29:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:59:51 +0000</lastBuildDate>
     <item>
-      <title>[security] Keeping SSH keys off my laptop</title>
-      <link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qythxe/keeping_ssh_keys_off_my_laptop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://lobste.rs/s/qythxe</guid>
-      <pubDate>Fri, 01 Jan 2027 08:25:07 +0000</pubDate>
+      <title>Gandi.net outage, looks to be a security incident</title>
+      <link>https://status.gandi.net</link>
+      <description>17 points, 3 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51153254'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51153254</guid>
+      <pubDate>Fri, 01 Jan 2027 22:43:48 +0000</pubDate>
     </item>
     <item>
       <title>[security] What the new US guidance on cryptography means for your SSH Keys ·</title>
@@ -61,7 +61,7 @@
     <item>
       <title>Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert</title>
       <link>https://twitter.com/j_ebbinghaus/status/2138333613267837086</link>
-      <description>58 points, 9 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51127867'&gt;discussion sur Hacker News&lt;/a&gt;</description>
+      <description>59 points, 9 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51127867'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51127867</guid>
       <pubDate>Thu, 31 Dec 2026 02:36:19 +0000</pubDate>
     </item>
@@ -352,6 +352,13 @@
       <description>3 points, 1 commentaires — &lt;a href='https://news.ycombinator.com/item?id=51042786'&gt;discussion sur Hacker News&lt;/a&gt;</description>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51042786</guid>
       <pubDate>Thu, 24 Dec 2026 21:08:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[security] backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://lobste.rs/s/4fbd1w</guid>
+      <pubDate>Thu, 24 Dec 2026 20:11:52 +0000</pubDate>
     </item>
     <item>
       <title>Show HN: Causality – A System Design Simulator</title>
